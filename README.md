@@ -29,12 +29,6 @@ consolidate.py         — merges all transcripts → output/consolidated/consol
 archive.py             — moves raw MP4s and MP3s to output/archive/
 ```
 
-Run the full pipeline with a single command:
-
-```bash
-python run_pipeline.py <youtube_playlist_url>
-```
-
 A timestamped log is written to `output/process_logs/`.
 
 ## Analysis
@@ -49,15 +43,42 @@ python build_analysis_notebook.py
 
 The notebook is saved to `results/` and executed automatically.
 
-## Requirements
+## Install
 
-- Python 3.11+
-- `ffmpeg` on `PATH`
-- Python packages: `yt-dlp`, `faster-whisper`, `nbformat`, `yfinance`, `mplfinance`, `matplotlib`
+**Prerequisites:** Python 3.11+, `ffmpeg` on `PATH`.
 
 ```bash
 python -m venv venv && source venv/bin/activate
 pip install yt-dlp faster-whisper nbformat yfinance mplfinance matplotlib nbconvert
+pip install -e .
+```
+
+The last step registers the `uov` command inside the venv.
+
+## Using `uov`
+
+Run the full pipeline:
+
+```bash
+uov run <youtube_playlist_url>
+```
+
+Or run individual steps:
+
+```bash
+uov download <youtube_playlist_url>   # download MP4s
+uov extract                           # extract audio
+uov transcribe                        # transcribe audio → JSON
+uov frames                            # extract video frames
+uov rename                            # rename folders to TICKER-DD-MM-YYYY
+uov consolidate                       # merge transcripts into one JSON
+uov archive                           # archive raw MP4s and MP3s
+uov notebook                          # build analysis notebook
+```
+
+```bash
+uov --help          # list all commands
+uov run --help      # help for a specific command
 ```
 
 ## Directory layout
