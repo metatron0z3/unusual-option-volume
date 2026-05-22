@@ -1,0 +1,64 @@
+{
+  "source_folder": "ALK-28-05-25",
+  "ticker": "ALK",
+  "underlying": "Alaska Air",
+  "trade_datetime": "2025-05-23T10:36:29",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "closing_trade",
+      "instrument": {
+        "expiration_date": "2025-06-20",
+        "strike": 57.5,
+        "type": "call",
+        "symbol_text": "20 JUN 25 57.5 C"
+      },
+      "quantity_contracts": 5265,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": null
+    },
+    {
+      "role": "rolled_to_trade",
+      "instrument": {
+        "expiration_date": "2025-10-17",
+        "strike": 57.5,
+        "type": "call",
+        "symbol_text": "17 OCT 25 57.5 C"
+      },
+      "quantity_contracts": 5265,
+      "price_per_share": 3.4,
+      "price_per_contract": 340,
+      "notional_value_usd": 1790100
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "roll",
+      "opening",
+      "closing"
+    ],
+    "summary": "The video concludes the June 20 57.5 calls were closed and the position was rolled to the October 17 57.5 calls. The October calls are described as newly opened and bought, creating a long bullish ALK position.",
+    "payoff_timeline": "longer than three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        57.92,
+        81.6
+      ],
+      "note": "Transcript identifies May 23 10:36:29, June and October 57.5 calls, and 5,265 contracts."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        199.64,
+        258.36
+      ],
+      "note": "Transcript says the June calls were closed, October calls were opened, and value was about $1.7M."
+    }
+  ]
+}

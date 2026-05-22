@@ -1,0 +1,57 @@
+{
+  "source_folder": "EXPE-13-07-2025",
+  "ticker": "EXPE",
+  "underlying": "Expedia Group",
+  "trade_datetime": "2025-07-10T00:00:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2026-01-16",
+        "strike": 185,
+        "type": "call",
+        "symbol_text": "16 JAN 26 185 C"
+      },
+      "quantity_contracts": 5000,
+      "price_per_share": 22.35,
+      "price_per_contract": 2235,
+      "notional_value_usd": 11175000
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "A wealthy investor bought 5,000 January 2026 $185 strike calls on Expedia for $11M total on July 10, 2025. Open interest jumped from 200 to 5,200, confirming new opening positions ahead of earnings on August 7, 2025. Break-even at expiration is $207 per share.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        0,
+        80
+      ],
+      "note": "Trade July 10. Jan 16 2026 $185 calls. 5,000 contracts at $22.35/share."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        80,
+        160
+      ],
+      "note": "OI from 200 to 5,200 confirming new opening. Total $11M."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        160,
+        250
+      ],
+      "note": "Earnings August 7. Break-even $207 at expiration."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "source_folder": "FTAI-11-07-2025",
+  "ticker": "FTAI",
+  "underlying": "FTAI Aviation",
+  "trade_datetime": "2025-07-09T14:38:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-08-15",
+        "strike": 95,
+        "type": "put",
+        "symbol_text": "15 AUG 25 95 P"
+      },
+      "quantity_contracts": 6250,
+      "price_per_share": 9.5,
+      "price_per_contract": 950,
+      "notional_value_usd": 59375000
+    },
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-08-15",
+        "strike": 120,
+        "type": "call",
+        "symbol_text": "15 AUG 25 120 C"
+      },
+      "quantity_contracts": null,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": null
+    },
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-08-15",
+        "strike": 135,
+        "type": "call",
+        "symbol_text": "15 AUG 25 135 C"
+      },
+      "quantity_contracts": null,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": null
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "A wealthy investor executed a complex bullish structure on FTAI Aviation on July 9, 2025 at 2:38 PM ahead of July 29 earnings: sold 6,250 August $95 cash-secured puts (requiring $59M in capital) to generate premium, while simultaneously buying $120 calls and selling $135 calls as a vertical spread at $338/contract. The combined structure is bullish and profits if FTAI stays above $95 and rises toward the $120\u2013$135 range.",
+    "payoff_timeline": "a week to a month",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        0,
+        100
+      ],
+      "note": "Trade July 9 at 2:38 PM. Aug 15 $95 puts sold (cash-secured), $120/$135 call vertical spread bought."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        100,
+        200
+      ],
+      "note": "6,250 puts at $9.50 = $59M capital at risk. Vertical spread at $338/contract."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        200,
+        300
+      ],
+      "note": "Earnings July 29. Bullish structure, profits if stock holds above $95 and moves higher."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "source_folder": "RIOT-08-06-25",
+  "ticker": "RIOT",
+  "underlying": "Riot Platforms",
+  "trade_datetime": "2025-06-05T10:59:23",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-12-19",
+        "strike": 13,
+        "type": "call",
+        "symbol_text": "19 DEC 25 13 C"
+      },
+      "quantity_contracts": 22579,
+      "price_per_share": 1.21,
+      "price_per_contract": 121,
+      "notional_value_usd": 2732059
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "The video says the December 19 13 calls were new opening buys because open interest was only 574 before rising to about 30,000. It describes the trade as long bullish on RIOT.",
+    "payoff_timeline": "longer than three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        81,
+        157
+      ],
+      "note": "Transcript identifies June 5 10:59:23, December 19 13 calls, 22,579 contracts, $121 per contract, and $2.7M value."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        221,
+        352
+      ],
+      "note": "Transcript classifies the calls as new opening buys."
+    }
+  ]
+}

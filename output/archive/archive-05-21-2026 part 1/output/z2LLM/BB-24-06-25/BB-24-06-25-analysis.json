@@ -1,0 +1,49 @@
+{
+  "source_folder": "BB-24-06-25",
+  "ticker": "BB",
+  "underlying": "BlackBerry",
+  "trade_datetime": "2025-06-24T13:33:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-12-19",
+        "strike": 6,
+        "type": "call",
+        "symbol_text": "19 DEC 25 6 C"
+      },
+      "quantity_contracts": 10000,
+      "price_per_share": 0.31,
+      "price_per_contract": 31,
+      "notional_value_usd": 310000
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "The video says the December 19 6 calls were new opening trades because volume was 10,000 contracts while open interest was only 516. The investor is described as buying the calls before earnings, making the setup bullish but higher risk.",
+    "payoff_timeline": "longer than three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        53.48,
+        73.72
+      ],
+      "note": "Transcript identifies about 1:33 PM, December 19 6 calls, 4,000-contract print, and about $31 per contract."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        89.44,
+        123.96
+      ],
+      "note": "Transcript states 10,000 total volume, 516 open interest, and $310K trade value."
+    }
+  ]
+}

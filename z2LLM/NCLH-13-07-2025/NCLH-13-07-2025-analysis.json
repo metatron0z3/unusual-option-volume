@@ -1,0 +1,71 @@
+{
+  "source_folder": "NCLH-13-07-2025",
+  "ticker": "NCLH",
+  "underlying": "Norwegian Cruise Line Holdings",
+  "trade_datetime": "2025-07-10T10:20:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "rolled_from_trade",
+      "instrument": {
+        "expiration_date": "2025-09-19",
+        "strike": 22,
+        "type": "call",
+        "symbol_text": "19 SEP 25 22 C"
+      },
+      "quantity_contracts": 12500,
+      "price_per_share": 2.42,
+      "price_per_contract": 242,
+      "notional_value_usd": null
+    },
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-09-19",
+        "strike": 24,
+        "type": "call",
+        "symbol_text": "19 SEP 25 24 C"
+      },
+      "quantity_contracts": 12500,
+      "price_per_share": 1.49,
+      "price_per_contract": 149,
+      "notional_value_usd": 1862500
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "roll",
+      "opening"
+    ],
+    "summary": "A wealthy investor rolled a bullish Norwegian Cruise Line position on July 10, 2025 at 10:20 AM: closing 12,500 September $22 calls originally opened July 2 at $1.65 (closed at $2.42 = ~46% profit) and rolling into 12,500 September $24 calls at $1.49 each = $1.86M. Break-even moves to $25.49. Earnings are July 31, 2025.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        0,
+        100
+      ],
+      "note": "Roll July 10 at 10:20 AM. Closing Sep $22 calls (opened July 2 at $1.65, closed $2.42 = 46% profit)."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        100,
+        200
+      ],
+      "note": "Opening 12,500 Sep $24 calls at $1.49 = $1.86M. Earnings July 31."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        200,
+        300
+      ],
+      "note": "Break-even $25.49 at expiration."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "source_folder": "MP-19-07-2025",
+  "ticker": "MP",
+  "underlying": "MP Materials",
+  "trade_datetime": "2025-05-28",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 25,
+        "type": "call",
+        "symbol_text": "18 JUL 25 25 C"
+      },
+      "quantity_contracts": 36000,
+      "price_per_share": 0.7,
+      "price_per_contract": 70,
+      "notional_value_usd": 2520000
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "This video is a follow-up on an unusual bullish MP call trade first detected on May 28. The transcript says a wealthy investor bought 36,000 July 18 2025 $25 calls at $70 per contract. By the July 18 expiration discussed in the video, MP had risen from the $19.60 area to $63.22 after major Department of Defense and Apple deal news, and the calls were described as worth roughly $3,780 to $3,930 per contract with substantial open interest still present.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        30.56,
+        74.04
+      ],
+      "note": "Transcript says unusual option activity on MP was detected May 28 and describes the analysis as long bullish when MP traded at $19.60."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        182.08,
+        222.56
+      ],
+      "note": "Transcript identifies July 18 $25 calls, 36,000 contracts bought at $70 per contract, and notes the options expired on July 18."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        223.56,
+        317.08
+      ],
+      "note": "Transcript gives the expiration-day option value range and states the trade produced about 5,400% profit."
+    }
+  ]
+}

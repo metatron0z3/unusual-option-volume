@@ -1,0 +1,76 @@
+{
+  "source_folder": "QBTS-24-05-25",
+  "ticker": "QBTS",
+  "underlying": "D-Wave Quantum",
+  "trade_datetime": "2025-05-24",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "closing_trade",
+      "instrument": {
+        "expiration_date": "2025-06-13",
+        "strike": 11,
+        "type": "call",
+        "symbol_text": "13 JUN 25 11 C"
+      },
+      "quantity_contracts": null,
+      "price_per_share": 8.2,
+      "price_per_contract": 820,
+      "notional_value_usd": null
+    },
+    {
+      "role": "rolled_to_trade",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 20,
+        "type": "call",
+        "symbol_text": "18 JUL 25 20 C"
+      },
+      "quantity_contracts": 12000,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": null
+    },
+    {
+      "role": "prior_trade",
+      "instrument": {
+        "expiration_date": "2025-06-13",
+        "strike": 11,
+        "type": "call",
+        "symbol_text": "13 JUN 25 11 C"
+      },
+      "quantity_contracts": null,
+      "price_per_share": 1.8,
+      "price_per_contract": 180,
+      "notional_value_usd": null
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "roll",
+      "exit"
+    ],
+    "summary": "This follow-up says the prior June 13 11 calls rose from $180 to about $820-$850 per contract. The position was closed to lock profits and rolled into July 18 20 calls, described as a risk-managed bullish continuation trade.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        247.12,
+        255.4
+      ],
+      "note": "Transcript identifies the original June 13 11 calls bought at $180."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        421.54,
+        540.34
+      ],
+      "note": "Transcript describes closing the 11C and rolling to July 18 20C, with a 12,000-contract volume spike."
+    }
+  ]
+}

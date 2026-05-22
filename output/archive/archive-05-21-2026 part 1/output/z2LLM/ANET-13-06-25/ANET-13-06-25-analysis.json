@@ -1,0 +1,49 @@
+{
+  "source_folder": "ANET-13-06-25",
+  "ticker": "ANET",
+  "underlying": "Arista Networks",
+  "trade_datetime": "2025-06-11T15:50:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-11-21",
+        "strike": 125,
+        "type": "call",
+        "symbol_text": "21 NOV 25 125 C"
+      },
+      "quantity_contracts": 5471,
+      "price_per_share": 3.7,
+      "price_per_contract": 370,
+      "notional_value_usd": 2024270
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "The video uses the open interest increase from 627 to 6,098 contracts to classify the November 125 calls as new opening buys. It describes the position as long bullish with positive delta.",
+    "payoff_timeline": "longer than three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        61.6,
+        83.64
+      ],
+      "note": "Transcript identifies June 11 15:50, November 21 125 calls, and about $3.70 price."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        102.24,
+        164.44
+      ],
+      "note": "Transcript calculates 5,471 new contracts and about $2M cost."
+    }
+  ]
+}

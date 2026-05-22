@@ -1,0 +1,49 @@
+{
+  "source_folder": "ORCL-25-06-25",
+  "ticker": "ORCL",
+  "underlying": "Oracle",
+  "trade_datetime": "2025-06-23T10:45:31",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-10-17",
+        "strike": 180,
+        "type": "call",
+        "symbol_text": "17 OCT 25 180 C"
+      },
+      "quantity_contracts": 28846,
+      "price_per_share": 32.5,
+      "price_per_contract": 3250,
+      "notional_value_usd": 93749500
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "The video says the October 17 180 calls were new opening buys because current open interest was around 29,000 contracts versus about 1,200 previously. It describes the trade as long bullish on Oracle.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        46.84,
+        98.6
+      ],
+      "note": "Transcript identifies June 23 10:45:31, October 17 180 calls, 28,846 contracts, $32.50 option price, and about $93M value."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        180.68,
+        229.24
+      ],
+      "note": "Transcript classifies the calls as new opening buys."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Video
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.wmv
+*.flv
+*.webm
+*.m4v
+*.mpeg
+*.mpg
+*.3gp
+*.ogv
+*.ts
+*.mts
+*.m2ts
+
+# Audio
+*.mp3
+*.wav
+*.aac
+*.flac
+*.ogg
+*.m4a
+*.wma
+*.opus
+*.aiff
+*.aif
+
+# Other media
+*.srt
+*.vtt

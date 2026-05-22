@@ -1,0 +1,76 @@
+{
+  "source_folder": "RUN-22-05-25",
+  "ticker": "RUN",
+  "underlying": "Sunrun",
+  "trade_datetime": "2025-05-19T11:06:42",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "closing_trade",
+      "instrument": {
+        "expiration_date": "2025-06-20",
+        "strike": 9,
+        "type": "call",
+        "symbol_text": "20 JUN 25 9 C"
+      },
+      "quantity_contracts": null,
+      "price_per_share": 2.7,
+      "price_per_contract": 270,
+      "notional_value_usd": null
+    },
+    {
+      "role": "rolled_to_trade",
+      "instrument": {
+        "expiration_date": "2025-06-20",
+        "strike": 11,
+        "type": "call",
+        "symbol_text": "20 JUN 25 11 C"
+      },
+      "quantity_contracts": 81832,
+      "price_per_share": 1.44,
+      "price_per_contract": 144,
+      "notional_value_usd": 11783808
+    },
+    {
+      "role": "prior_trade",
+      "instrument": {
+        "expiration_date": "2025-06-20",
+        "strike": 9,
+        "type": "call",
+        "symbol_text": "20 JUN 25 9 C"
+      },
+      "quantity_contracts": 30000,
+      "price_per_share": 0.59,
+      "price_per_contract": 59,
+      "notional_value_usd": 1770000
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "roll",
+      "exit"
+    ],
+    "summary": "The video says the prior June 20 9 calls produced a large profit, then the investor closed those calls and rolled to June 20 11 calls. The 11 calls are treated as the new bullish open trade.",
+    "payoff_timeline": "a week to a month",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        68.96,
+        88.4
+      ],
+      "note": "Transcript identifies May 19 11:06:42 and June 20 11C/10C/9C activity."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        302.18,
+        370.26
+      ],
+      "note": "Transcript says the investor rolled from 9C to 11C and calculates about $11M for the new trade."
+    }
+  ]
+}

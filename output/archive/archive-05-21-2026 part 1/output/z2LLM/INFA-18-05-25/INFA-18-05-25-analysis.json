@@ -1,0 +1,49 @@
+{
+  "source_folder": "INFA-18-05-25",
+  "ticker": "INFA",
+  "underlying": "Informatica",
+  "trade_datetime": "2025-05-15T15:20:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 22.5,
+        "type": "call",
+        "symbol_text": "18 JUL 25 22.5 C"
+      },
+      "quantity_contracts": 11954,
+      "price_per_share": 0.35,
+      "price_per_contract": 35,
+      "notional_value_usd": 418390
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "The video says the July 18 22.5 calls were new opening buys because open interest rose from 287 to 12,241 contracts. It describes the position as long bullish on INFA.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        78.24,
+        120.56
+      ],
+      "note": "Transcript identifies May 15 around 15:20, July 18 22.5 calls, and $35 per contract."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        149.28,
+        232.92
+      ],
+      "note": "Transcript calculates 11,954 new contracts and $418K total value."
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+[
+  {
+    "start": 0.0,
+    "end": 10.44,
+    "text": "We detected an unusual trade worth $418,000 on Informatica stock, ticker symbol INFA."
+  },
+  {
+    "start": 10.44,
+    "end": 16.04,
+    "text": "So if you're looking to invest in artificial intelligence, this AI stock might be one"
+  },
+  {
+    "start": 16.04,
+    "end": 17.6,
+    "text": "to keep an eye on."
+  },
+  {
+    "start": 17.6,
+    "end": 20.28,
+    "text": "But here's what makes it even more interesting."
+  },
+  {
+    "start": 20.28,
+    "end": 26.56,
+    "text": "A few months ago, the stock dropped sharply, leaving a large gap on the chart."
+  },
+  {
+    "start": 26.56,
+    "end": 31.36,
+    "text": "And so in this video, we'll break down the unusual option activity to figure out whether"
+  },
+  {
+    "start": 31.36,
+    "end": 37.32,
+    "text": "this while the investor is bullish and buying, expecting the stock to move higher and fill"
+  },
+  {
+    "start": 37.32,
+    "end": 43.88,
+    "text": "this gap or bearish and selling, expecting the price to reject at the gap and push the"
+  },
+  {
+    "start": 43.88,
+    "end": 45.48,
+    "text": "stock lower."
+  },
+  {
+    "start": 45.48,
+    "end": 50.8,
+    "text": "Because as we all know, the rich have more access to exclusive research and information,"
+  },
+  {
+    "start": 50.8,
+    "end": 56.64,
+    "text": "sometimes even leaked insider information, giving them an edge to make better, smarter"
+  },
+  {
+    "start": 56.64,
+    "end": 58.6,
+    "text": "financial decisions."
+  },
+  {
+    "start": 58.6,
+    "end": 63.8,
+    "text": "This is how smart money always stays one step ahead, well before the rest of the market"
+  },
+  {
+    "start": 63.8,
+    "end": 65.04,
+    "text": "catches on."
+  },
+  {
+    "start": 65.04,
+    "end": 67.36,
+    "text": "No wonder the rich get richer."
+  },
+  {
+    "start": 67.36,
+    "end": 72.32,
+    "text": "And so to level the playing field, let's dive into our analysis to gain insights from"
+  },
+  {
+    "start": 72.32,
+    "end": 78.24,
+    "text": "the rich so that our subscribers and members can profit from this deep knowledge too."
+  },
+  {
+    "start": 78.24,
+    "end": 83.84,
+    "text": "As we can see here on the options time in sales tape, the most unusual trades happened"
+  },
+  {
+    "start": 83.84,
+    "end": 92.48,
+    "text": "on May 15 in the final hour of the market at around 3.20 pm for these July 18 options"
+  },
+  {
+    "start": 92.48,
+    "end": 95.68,
+    "text": "at the 22.5 strike calls."
+  },
+  {
+    "start": 95.68,
+    "end": 101.72,
+    "text": "Multiple trades were being entered for the same call options and at about the same price"
+  },
+  {
+    "start": 101.72,
+    "end": 104.52,
+    "text": "of 35 per contract."
+  },
+  {
+    "start": 104.52,
+    "end": 109.72,
+    "text": "Keep in mind that options are priced per share and each options contract represents 100"
+  },
+  {
+    "start": 109.72,
+    "end": 116.6,
+    "text": "shares of stock, so we multiply by 100 or simply move the decimal to places to the right."
+  },
+  {
+    "start": 116.6,
+    "end": 120.56,
+    "text": "That means each contract costs 35 dollars."
+  },
+  {
+    "start": 120.56,
+    "end": 125.56,
+    "text": "And so to calculate the total cost this wealthy investor spent, we multiplied the price"
+  },
+  {
+    "start": 125.56,
+    "end": 129.12,
+    "text": "per contract by the total number of contracts traded."
+  },
+  {
+    "start": 129.12,
+    "end": 131.6,
+    "text": "And so how many contracts is that?"
+  },
+  {
+    "start": 132.16,
+    "end": 139.0,
+    "text": "We can start by checking how many open contracts existed before this unusual option activity."
+  },
+  {
+    "start": 139.0,
+    "end": 143.8,
+    "text": "And so let's take a look at the historical data from May 14."
+  },
+  {
+    "start": 143.8,
+    "end": 149.28,
+    "text": "The day before these unusual trades showed up on May 15."
+  },
+  {
+    "start": 149.28,
+    "end": 156.72,
+    "text": "And we can see here for the July 18 options at the 22.5 strike calls, the open interest"
+  },
+  {
+    "start": 156.72,
+    "end": 160.6,
+    "text": "was 287 open contracts."
+  },
+  {
+    "start": 160.6,
+    "end": 166.84,
+    "text": "Now let's examine the current data on the option chain for the same July 18 options"
+  },
+  {
+    "start": 166.84,
+    "end": 169.8,
+    "text": "at the 22.5 strike calls."
+  },
+  {
+    "start": 169.8,
+    "end": 176.24,
+    "text": "And we can see that the open interest has now jumped to 12,000 open contracts at the"
+  },
+  {
+    "start": 176.24,
+    "end": 177.72,
+    "text": "open interest."
+  },
+  {
+    "start": 177.72,
+    "end": 185.84,
+    "text": "So this increase also tells us that this wealthy investor opened new contracts on May 15."
+  },
+  {
+    "start": 185.84,
+    "end": 191.88,
+    "text": "Because it would not be possible to close out thousands of contracts if only 200 open"
+  },
+  {
+    "start": 191.88,
+    "end": 195.52,
+    "text": "contracts existed the day before."
+  },
+  {
+    "start": 195.52,
+    "end": 205.32,
+    "text": "And so to calculate the change in new opening contracts, we take 12,241 subtract by the 287"
+  },
+  {
+    "start": 205.32,
+    "end": 214.24,
+    "text": "contracts opened previously, and we have 11,954 new contracts opened."
+  },
+  {
+    "start": 214.24,
+    "end": 219.4,
+    "text": "So to calculate the cost of this new unusual trade, we multiplied this total contract by"
+  },
+  {
+    "start": 219.4,
+    "end": 225.68,
+    "text": "the price we saw earlier on the options time in sales tape of $35 per contract."
+  },
+  {
+    "start": 225.68,
+    "end": 232.92,
+    "text": "And we get a total value of $418,000 for this unusual option activity."
+  },
+  {
+    "start": 232.92,
+    "end": 239.64,
+    "text": "But keep in mind, AI stocks like this one often trade more on hype and future potential"
+  },
+  {
+    "start": 239.64,
+    "end": 246.08,
+    "text": "than on solid fundamentals which can lead to sharp price swings and unpredictable moves."
+  },
+  {
+    "start": 246.08,
+    "end": 251.04,
+    "text": "So this is a higher risk trade in comparison to the trades that we share on our website."
+  },
+  {
+    "start": 251.04,
+    "end": 256.6,
+    "text": "And so if you want to get access to the lower risk trades with a higher probability of profit,"
+  },
+  {
+    "start": 256.6,
+    "end": 258.2,
+    "text": "then head over to our website."
+  },
+  {
+    "start": 258.2,
+    "end": 263.32,
+    "text": "We'll put a link up here where you can see exactly which stocks wealthy investors are"
+  },
+  {
+    "start": 263.32,
+    "end": 264.88,
+    "text": "trading on Wall Street."
+  },
+  {
+    "start": 264.88,
+    "end": 270.0,
+    "text": "And when they're doing it, so that you can have the same opportunities as the rich."
+  },
+  {
+    "start": 270.0,
+    "end": 273.36,
+    "text": "Because if the rich get richer, why shouldn't you?"
+  },
+  {
+    "start": 273.36,
+    "end": 279.4,
+    "text": "With that said, even though this is higher risk, we still took it, but we used position sizing"
+  },
+  {
+    "start": 279.4,
+    "end": 281.36,
+    "text": "to manage our risk."
+  },
+  {
+    "start": 281.36,
+    "end": 286.72,
+    "text": "As we can see here, we also traded these call options and got into the same position."
+  },
+  {
+    "start": 286.72,
+    "end": 292.4,
+    "text": "POS stands for our position and the green color means a buy position."
+  },
+  {
+    "start": 292.4,
+    "end": 297.24,
+    "text": "This is based on our deep research across multiple variables and data sets."
+  },
+  {
+    "start": 297.24,
+    "end": 303.84,
+    "text": "This wealthy investor bought these 22.5 strike calls for $35 each."
+  },
+  {
+    "start": 303.84,
+    "end": 309.6,
+    "text": "The same price as we calculated and saw earlier on the options time in sales tape."
+  },
+  {
+    "start": 309.6,
+    "end": 315.44,
+    "text": "And so when we analyze this trade, we can see here on the risk profile graph where the"
+  },
+  {
+    "start": 315.44,
+    "end": 322.08,
+    "text": "profit or loss shows up here and the x-axis represents the share price of the stock, which"
+  },
+  {
+    "start": 322.08,
+    "end": 324.04,
+    "text": "is currently trading over here."
+  },
+  {
+    "start": 324.04,
+    "end": 331.24,
+    "text": "And the y-axis represents the amount of profit or loss, note the zero-break even line here."
+  },
+  {
+    "start": 331.24,
+    "end": 335.84,
+    "text": "And so when the purple line represents the current date and the blue line, which represents"
+  },
+  {
+    "start": 335.84,
+    "end": 341.44,
+    "text": "the options expiration date, are trading below this zero-break even line as the share price"
+  },
+  {
+    "start": 341.44,
+    "end": 345.72,
+    "text": "goes down, this trade becomes more negative loss."
+  },
+  {
+    "start": 345.72,
+    "end": 351.44,
+    "text": "And as the share price goes up, this trade becomes more positive, more profitable."
+  },
+  {
+    "start": 351.44,
+    "end": 358.16,
+    "text": "As this wealthy investor is going long bullish on Informatica stock, we can also confirm"
+  },
+  {
+    "start": 358.16,
+    "end": 364.0,
+    "text": "that by checking the options Greeks, this trade has a positive delta, which means it's"
+  },
+  {
+    "start": 364.0,
+    "end": 366.44,
+    "text": "positioned long in bullish."
+  },
+  {
+    "start": 366.44,
+    "end": 371.4,
+    "text": "If it was a short bearish trade, we would see a negative delta instead."
+  },
+  {
+    "start": 371.4,
+    "end": 376.6,
+    "text": "But keep in mind, the risk with this trade, it has a negative theta, which means it loses"
+  },
+  {
+    "start": 376.6,
+    "end": 379.88,
+    "text": "value over time due to time decay."
+  },
+  {
+    "start": 379.88,
+    "end": 385.16,
+    "text": "And that is why you can see here, the purple line drops down lower to the blue line as"
+  },
+  {
+    "start": 385.16,
+    "end": 388.2,
+    "text": "we approach the options expiration date."
+  },
+  {
+    "start": 388.2,
+    "end": 393.52,
+    "text": "Since these options lose value through time, the break even on this trade moves higher"
+  },
+  {
+    "start": 393.52,
+    "end": 395.28,
+    "text": "as time goes on."
+  },
+  {
+    "start": 395.28,
+    "end": 400.32,
+    "text": "And so you can see here, even though the call options we bought have a strike price of"
+  },
+  {
+    "start": 400.32,
+    "end": 409.84,
+    "text": "$22.50, the stock needs to trade above $22.85 per share for this trade to be"
+  },
+  {
+    "start": 409.84,
+    "end": 412.76,
+    "text": "profitable at expiration."
+  },
+  {
+    "start": 412.76,
+    "end": 417.84,
+    "text": "Because of this added risk, along with other factors, we only took a small position"
+  },
+  {
+    "start": 417.84,
+    "end": 419.04,
+    "text": "in this trade."
+  },
+  {
+    "start": 419.04,
+    "end": 423.48,
+    "text": "We don't invest a lot of capital into these higher risk trades."
+  },
+  {
+    "start": 423.48,
+    "end": 429.56,
+    "text": "Instead, we focus most of our capital on lower risk higher probability of profit trades."
+  },
+  {
+    "start": 429.56,
+    "end": 433.92,
+    "text": "The kind of trades we share on our website, we'll put a link to our website here where"
+  },
+  {
+    "start": 433.92,
+    "end": 437.84,
+    "text": "you can also learn more strategies to increase your profits."
+  },
+  {
+    "start": 437.84,
+    "end": 439.36,
+    "text": "Let us know in the comments."
+  },
+  {
+    "start": 439.36,
+    "end": 443.96,
+    "text": "Do you think Informatica stock will move higher or crash lower?"
+  },
+  {
+    "start": 443.96,
+    "end": 448.92,
+    "text": "As always, please like, subscribe, and until next time, let's keep tracking the trades"
+  },
+  {
+    "start": 448.92,
+    "end": 452.68,
+    "text": "of the rich so everyday investors can profit too."
+  },
+  {
+    "start": 452.68,
+    "end": 455.24,
+    "text": "Take care and have a wonderful day."
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "source_folder": "SLAB-13-06-25",
+  "ticker": "SLAB",
+  "underlying": "Silicon Laboratories",
+  "trade_datetime": "2025-06-12",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 150,
+        "type": "call",
+        "symbol_text": "18 JUL 25 150 C"
+      },
+      "quantity_contracts": 12000,
+      "price_per_share": 6.0,
+      "price_per_contract": 600,
+      "notional_value_usd": 7200000
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "The video says the July 18 150 calls were new opening buys because 12,000 contracts were open versus only 51 the prior day. It describes the trade as long bullish on Silicon Labs.",
+    "payoff_timeline": "a week to a month",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        53.44,
+        86.2
+      ],
+      "note": "Transcript identifies June 12, July 18 150 calls, and $600 per contract."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        168.52,
+        233.28
+      ],
+      "note": "Transcript states 12,000 new opening contracts and $7.2M total cost."
+    }
+  ]
+}

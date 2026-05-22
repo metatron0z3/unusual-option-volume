@@ -1,0 +1,57 @@
+{
+  "source_folder": "ORCL-25-06-2025",
+  "ticker": "ORCL",
+  "underlying": "Oracle Corporation",
+  "trade_datetime": "2025-06-23T10:45:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-10-17",
+        "strike": 180,
+        "type": "call",
+        "symbol_text": "17 OCT 25 180 C"
+      },
+      "quantity_contracts": 28846,
+      "price_per_share": 32.5,
+      "price_per_contract": 3250,
+      "notional_value_usd": 93749500
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "A wealthy investor bought 28,846 October 17 $180 strike calls on Oracle for $93.7M total on June 23, 2025 at 10:45 AM. Open interest jumped from 1,200 to 29,000 contracts, confirming new opening positions. Break-even at expiration is $212 per share.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        0,
+        80
+      ],
+      "note": "Trade June 23 at 10:45 AM. Oct 17 $180 calls. 28,846 contracts at $32.50/share."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        80,
+        160
+      ],
+      "note": "OI from 1,200 to 29,000 confirming new opening. Total ~$93.7M."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        160,
+        240
+      ],
+      "note": "Break-even at expiration $212."
+    }
+  ]
+}

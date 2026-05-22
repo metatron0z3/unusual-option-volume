@@ -1,0 +1,89 @@
+{
+  "source_folder": "APLD-07-06-25",
+  "ticker": "APLD",
+  "underlying": "Applied Digital",
+  "trade_datetime": "2025-06-04T11:51:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "closing_trade",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 12,
+        "type": "call",
+        "symbol_text": "18 JUL 25 12 C"
+      },
+      "quantity_contracts": null,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": null
+    },
+    {
+      "role": "rolled_to_trade",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 15,
+        "type": "call",
+        "symbol_text": "18 JUL 25 15 C"
+      },
+      "quantity_contracts": null,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": null
+    },
+    {
+      "role": "hedge",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 20,
+        "type": "call",
+        "symbol_text": "18 JUL 25 20 C"
+      },
+      "quantity_contracts": null,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": null
+    },
+    {
+      "role": "prior_trade",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 12,
+        "type": "call",
+        "symbol_text": "18 JUL 25 12 C"
+      },
+      "quantity_contracts": null,
+      "price_per_share": 1.15,
+      "price_per_contract": 115,
+      "notional_value_usd": null
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "roll",
+      "exit"
+    ],
+    "summary": "The video says the earlier July 18 12 calls produced a 160% profit, then the investor closed those calls and rolled into a 15/20 vertical call spread. The speaker describes the new spread as funded by locked-in gains and still bullish if APLD continues rising.",
+    "payoff_timeline": "a week to a month",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        127.12,
+        135.84
+      ],
+      "note": "Transcript identifies the earlier July 18 12C at $115 per contract."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        308.04,
+        470.16
+      ],
+      "note": "Transcript describes June 4 activity, closing 12C, buying 15C, selling 20C, and the vertical call spread."
+    }
+  ]
+}

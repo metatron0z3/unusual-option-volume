@@ -1,0 +1,63 @@
+{
+  "source_folder": "PLTR-18-06-25",
+  "ticker": "PLTR",
+  "underlying": "Palantir",
+  "trade_datetime": "2025-06-16T11:25:22",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "closing_trade",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 115,
+        "type": "call",
+        "symbol_text": "18 JUL 25 115 C"
+      },
+      "quantity_contracts": 42057,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": null
+    },
+    {
+      "role": "rolled_to_trade",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 140,
+        "type": "call",
+        "symbol_text": "18 JUL 25 140 C"
+      },
+      "quantity_contracts": 42057,
+      "price_per_share": 10.6,
+      "price_per_contract": 1060,
+      "notional_value_usd": 44580420
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "roll",
+      "exit"
+    ],
+    "summary": "The video says the investor closed July 18 115 calls to lock in gains and rolled into July 18 140 calls. The 140 calls are described as the new open bullish trade.",
+    "payoff_timeline": "a week to a month",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        137.72,
+        161.28
+      ],
+      "note": "Transcript identifies June 16 11:25:22, July 18 115C and 140C, and 42,057 contracts."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        203.2,
+        258.44
+      ],
+      "note": "Transcript says 115C was closed, 140C was opened, and calculates trade value."
+    }
+  ]
+}

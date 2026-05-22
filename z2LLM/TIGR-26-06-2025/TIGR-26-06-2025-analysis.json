@@ -1,0 +1,57 @@
+{
+  "source_folder": "TIGR-26-06-2025",
+  "ticker": "TIGR",
+  "underlying": "UP Fintech Holding (Tiger Brokers)",
+  "trade_datetime": "2025-06-25T00:00:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2026-01-16",
+        "strike": 9,
+        "type": "call",
+        "symbol_text": "16 JAN 26 9 C"
+      },
+      "quantity_contracts": 96766,
+      "price_per_share": 2.34,
+      "price_per_contract": 234,
+      "notional_value_usd": 22643244
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "A wealthy investor bought 96,766 new January 2026 $9 strike calls on UP Fintech (Tiger Trade brokerage) for approximately $22.6M on June 25, 2025. Open interest jumped from 1,199 to 97,965, confirming entirely new opening contracts. Break-even at expiration is $11 per share.",
+    "payoff_timeline": "longer than three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        0,
+        80
+      ],
+      "note": "Trade June 25. Jan 16 2026 $9 calls. 96,766 contracts at $2.34/share."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        80,
+        160
+      ],
+      "note": "OI from 1,199 to 97,965 confirming 96,766 new opening contracts. Total ~$22.6M."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        160,
+        240
+      ],
+      "note": "Break-even $11. UP Fintech operates Tiger Trade brokerage."
+    }
+  ]
+}

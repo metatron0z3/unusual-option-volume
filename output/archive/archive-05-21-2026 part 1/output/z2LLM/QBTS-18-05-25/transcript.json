@@ -1,0 +1,447 @@
+[
+  {
+    "start": 0.0,
+    "end": 10.92,
+    "text": "We detected an unusual trade worth $799,000 on D-Wave Quantum Stock, ticker symbol QBTS."
+  },
+  {
+    "start": 10.92,
+    "end": 15.72,
+    "text": "So if you're thinking about investing in quantum computing, this might be a trade you'll"
+  },
+  {
+    "start": 15.72,
+    "end": 17.76,
+    "text": "want to pay attention to."
+  },
+  {
+    "start": 17.76,
+    "end": 20.0,
+    "text": "But here's what makes it more interesting."
+  },
+  {
+    "start": 20.0,
+    "end": 23.04,
+    "text": "The stock just hit a new high."
+  },
+  {
+    "start": 23.04,
+    "end": 27.68,
+    "text": "And so in this video, we'll break down the unusual option activity to figure out whether"
+  },
+  {
+    "start": 27.68,
+    "end": 34.24,
+    "text": "this wealthy investor is bullish and buying, expecting the stock to make even higher highs"
+  },
+  {
+    "start": 34.24,
+    "end": 39.72,
+    "text": "or bearish and positioning for a sell-off after the recent move."
+  },
+  {
+    "start": 39.72,
+    "end": 45.16,
+    "text": "Because as we all know, the rich have more access to exclusive research and information,"
+  },
+  {
+    "start": 45.16,
+    "end": 51.76,
+    "text": "sometimes even leaked insider information, giving them an edge to make better, smarter financial"
+  },
+  {
+    "start": 51.76,
+    "end": 53.08,
+    "text": "decisions."
+  },
+  {
+    "start": 53.08,
+    "end": 58.44,
+    "text": "This is how smart money always stays one step ahead, well before the rest of the market"
+  },
+  {
+    "start": 58.44,
+    "end": 59.8,
+    "text": "catches on."
+  },
+  {
+    "start": 59.8,
+    "end": 62.32,
+    "text": "No wonder the rich get richer."
+  },
+  {
+    "start": 62.32,
+    "end": 67.32,
+    "text": "And so to level the playing field, let's dive into our analysis to gain insights from"
+  },
+  {
+    "start": 67.32,
+    "end": 73.52,
+    "text": "the rich so that our subscribers and members can profit from this deep knowledge too."
+  },
+  {
+    "start": 73.52,
+    "end": 79.16,
+    "text": "As we can see here, on the options time and sales tape, the most unusual trade happened"
+  },
+  {
+    "start": 79.16,
+    "end": 89.6,
+    "text": "on May 15th at 9.32 at the 52nd mark for these June 13 options at the 11 strike calls."
+  },
+  {
+    "start": 89.6,
+    "end": 98.48,
+    "text": "We can see a quantity of 4,443 contracts were being traded for a price of 180 each."
+  },
+  {
+    "start": 98.48,
+    "end": 104.08,
+    "text": "Keep in mind that options are priced per share and each options contract represents 100 shares"
+  },
+  {
+    "start": 104.08,
+    "end": 111.08,
+    "text": "of stock, so we multiply by 100 or simply move the decimal two places to the right."
+  },
+  {
+    "start": 111.08,
+    "end": 116.08,
+    "text": "That means each contract costs $180."
+  },
+  {
+    "start": 116.08,
+    "end": 122.24,
+    "text": "And so to calculate the total cost, this wealthy investor spent, we multiply the price per"
+  },
+  {
+    "start": 122.24,
+    "end": 133.08,
+    "text": "contract by the total number of contracts traded, so $180 multiplied by 4,443 contracts gives"
+  },
+  {
+    "start": 133.08,
+    "end": 141.6,
+    "text": "us a total trade value of approximately $799,000 for this unusual option activity."
+  },
+  {
+    "start": 141.6,
+    "end": 148.92,
+    "text": "But keep in mind, quantum computing stocks like this one tend to be highly volatile and speculative,"
+  },
+  {
+    "start": 148.92,
+    "end": 153.96,
+    "text": "so this is a higher risk trade in comparison to the trades that we share on our website."
+  },
+  {
+    "start": 153.96,
+    "end": 159.68,
+    "text": "And so if you want to get access to the lower risk trades with a higher probability of profit,"
+  },
+  {
+    "start": 159.68,
+    "end": 164.16,
+    "text": "and head over to our website, we'll put a link up here where you can see exactly which"
+  },
+  {
+    "start": 164.16,
+    "end": 169.52,
+    "text": "stocks wealthy investors are trading on Wall Street and when they're doing it so that"
+  },
+  {
+    "start": 169.52,
+    "end": 172.98,
+    "text": "you can have the same opportunities as the rich."
+  },
+  {
+    "start": 172.98,
+    "end": 176.48,
+    "text": "Because if the rich get richer, why shouldn't you?"
+  },
+  {
+    "start": 176.48,
+    "end": 182.0,
+    "text": "With that said, even though this is higher risk, we still took it because it was a new opening"
+  },
+  {
+    "start": 182.0,
+    "end": 186.44,
+    "text": "trade but we used position sizing to manage our risk."
+  },
+  {
+    "start": 186.44,
+    "end": 190.0,
+    "text": "Now how do we know these were new opening trades?"
+  },
+  {
+    "start": 190.0,
+    "end": 196.8,
+    "text": "Well, we can start by checking the historical data from May 14, the day before this unusual"
+  },
+  {
+    "start": 196.8,
+    "end": 204.08,
+    "text": "option activity showed up on May 15, because if this wealthy investor was opening new contracts,"
+  },
+  {
+    "start": 204.08,
+    "end": 208.0,
+    "text": "we would expect to see an increase in open interest."
+  },
+  {
+    "start": 208.0,
+    "end": 214.0,
+    "text": "And so let's take a look at the June 13 options at the 11 strike calls."
+  },
+  {
+    "start": 214.0,
+    "end": 218.8,
+    "text": "The open interest was just 212 open contracts."
+  },
+  {
+    "start": 218.8,
+    "end": 225.24,
+    "text": "Now let's examine the current data on the option chain for the same June 13 options at the"
+  },
+  {
+    "start": 225.24,
+    "end": 227.36,
+    "text": "11 strike calls."
+  },
+  {
+    "start": 227.36,
+    "end": 234.0,
+    "text": "And we can see that the open interest has now jumped to 6,000 open contracts, clearly"
+  },
+  {
+    "start": 234.0,
+    "end": 238.04,
+    "text": "the number of open contracts increased significantly."
+  },
+  {
+    "start": 238.04,
+    "end": 243.88,
+    "text": "So this tells us that this wealthy investor opened new contracts on May 15."
+  },
+  {
+    "start": 243.88,
+    "end": 249.4,
+    "text": "Because it would not be possible to close out thousands of contracts if only 200 open"
+  },
+  {
+    "start": 249.4,
+    "end": 252.56,
+    "text": "contracts existed the day before."
+  },
+  {
+    "start": 252.56,
+    "end": 256.92,
+    "text": "This data is very important to figure out, because if a wealthy investor is closing out"
+  },
+  {
+    "start": 256.92,
+    "end": 261.92,
+    "text": "contracts or trades, it could mean they're worried about that stock, so maybe it's not"
+  },
+  {
+    "start": 261.92,
+    "end": 264.52,
+    "text": "the right time for us to jump in."
+  },
+  {
+    "start": 264.52,
+    "end": 269.84,
+    "text": "On the flip side, if a wealthy investor is opening contracts like in this case, it could"
+  },
+  {
+    "start": 269.84,
+    "end": 273.8,
+    "text": "signal an opportunity for us to start a new trade."
+  },
+  {
+    "start": 273.8,
+    "end": 278.92,
+    "text": "And that is why we also traded these call options and got into the same position here."
+  },
+  {
+    "start": 278.92,
+    "end": 284.88,
+    "text": "POS stands for our position and the green color means a buy position."
+  },
+  {
+    "start": 284.88,
+    "end": 290.04,
+    "text": "Because based on our deep research across multiple variables and datasets, this wealthy"
+  },
+  {
+    "start": 290.04,
+    "end": 297.56,
+    "text": "investor bought these 11 strike calls for 180 each, the same price as we calculated and"
+  },
+  {
+    "start": 297.56,
+    "end": 300.96,
+    "text": "saw earlier on the options time in sales tape."
+  },
+  {
+    "start": 300.96,
+    "end": 306.68,
+    "text": "And so when we analyze this trade, we can see here on the risk profile graph where the"
+  },
+  {
+    "start": 306.68,
+    "end": 313.2,
+    "text": "profit or loss shows up here and the x-axis represents the share price of the stock, which"
+  },
+  {
+    "start": 313.2,
+    "end": 319.4,
+    "text": "is currently trading over here and the y-axis represents the amount of profit or loss."
+  },
+  {
+    "start": 319.4,
+    "end": 321.88,
+    "text": "Note the zero break even line here."
+  },
+  {
+    "start": 321.88,
+    "end": 326.8,
+    "text": "And so when the purple line which represents the current date and the blue line which represents"
+  },
+  {
+    "start": 326.8,
+    "end": 332.36,
+    "text": "the option's expiration date are trading below the zero break even line, as the share"
+  },
+  {
+    "start": 332.36,
+    "end": 337.08,
+    "text": "price goes down, this trade becomes more negative loss."
+  },
+  {
+    "start": 337.08,
+    "end": 343.56,
+    "text": "And as the share price goes up, this trade becomes more positive, more profitable because"
+  },
+  {
+    "start": 343.56,
+    "end": 349.52,
+    "text": "this wealthy investor is going long bullish on de-wave quantum stock."
+  },
+  {
+    "start": 349.52,
+    "end": 355.72,
+    "text": "We can also confirm that by checking the option's Greeks, this trade has a positive delta,"
+  },
+  {
+    "start": 355.72,
+    "end": 359.12,
+    "text": "which means it's positioned long and bullish."
+  },
+  {
+    "start": 359.12,
+    "end": 364.24,
+    "text": "If it was a short bearish trade, we would see a negative delta instead."
+  },
+  {
+    "start": 364.24,
+    "end": 369.56,
+    "text": "But keep in mind, the risk with this trade, it has a negative theta, which means it loses"
+  },
+  {
+    "start": 369.56,
+    "end": 372.56,
+    "text": "value over time due to time decay."
+  },
+  {
+    "start": 372.56,
+    "end": 377.88,
+    "text": "And that is why the purple line drops down lower to the blue line as we approach the"
+  },
+  {
+    "start": 377.88,
+    "end": 380.08,
+    "text": "options expiration date."
+  },
+  {
+    "start": 380.08,
+    "end": 385.12,
+    "text": "Since these options lose value through time, the break even on this trade moves higher"
+  },
+  {
+    "start": 385.2,
+    "end": 387.0,
+    "text": "as time goes on."
+  },
+  {
+    "start": 387.0,
+    "end": 392.04,
+    "text": "And so you can see here, even though the call options we bought have a strike price of"
+  },
+  {
+    "start": 392.04,
+    "end": 401.0,
+    "text": "$11, the stock needs to trade above $12 and 80 cents per share for this trade to be profitable"
+  },
+  {
+    "start": 401.0,
+    "end": 402.92,
+    "text": "at expiration."
+  },
+  {
+    "start": 402.92,
+    "end": 408.08,
+    "text": "Because of this added risk, along with other factors, we only took a small position in this"
+  },
+  {
+    "start": 408.08,
+    "end": 409.08,
+    "text": "trade."
+  },
+  {
+    "start": 409.08,
+    "end": 413.76,
+    "text": "We don't invest a lot of capital into these higher risk trades."
+  },
+  {
+    "start": 413.76,
+    "end": 419.68,
+    "text": "Instead, we focus most of our capital on lower risk, higher probability of profit trades."
+  },
+  {
+    "start": 419.68,
+    "end": 424.2,
+    "text": "The kind of trades we share on our website, we'll put a link to our website here where"
+  },
+  {
+    "start": 424.2,
+    "end": 428.52,
+    "text": "you can also learn more strategies to increase your profits."
+  },
+  {
+    "start": 428.52,
+    "end": 429.92,
+    "text": "Let us know in the comments."
+  },
+  {
+    "start": 429.92,
+    "end": 435.08,
+    "text": "Do you think DeWave Quantum Stock will make higher highs or crash down?"
+  },
+  {
+    "start": 435.08,
+    "end": 439.96,
+    "text": "As always, please like, subscribe, and until next time, let's keep tracking the trades"
+  },
+  {
+    "start": 439.96,
+    "end": 443.8,
+    "text": "of the rich so everyday investors can profit too."
+  },
+  {
+    "start": 443.8,
+    "end": 446.28,
+    "text": "Take care and have a wonderful day."
+  }
+]

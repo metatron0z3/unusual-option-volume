@@ -1,0 +1,49 @@
+{
+  "source_folder": "META-25-06-25",
+  "ticker": "META",
+  "underlying": "Meta Platforms",
+  "trade_datetime": "2025-06-23T14:26:51",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 705,
+        "type": "call",
+        "symbol_text": "18 JUL 25 705 C"
+      },
+      "quantity_contracts": 3105,
+      "price_per_share": 17.1,
+      "price_per_contract": 1710,
+      "notional_value_usd": 5309550
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "The video says open interest in the July 18 705 calls rose from 1,259 to 4,364, implying 3,105 new contracts. It classifies the trade as a long bullish call buy.",
+    "payoff_timeline": "a week to a month",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        57.92,
+        99.8
+      ],
+      "note": "Transcript identifies June 23 14:26:51, July 18 705 calls, and about $1,710 per contract."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        145.6,
+        228.16
+      ],
+      "note": "Transcript calculates 3,105 new contracts and about $5.3M value."
+    }
+  ]
+}

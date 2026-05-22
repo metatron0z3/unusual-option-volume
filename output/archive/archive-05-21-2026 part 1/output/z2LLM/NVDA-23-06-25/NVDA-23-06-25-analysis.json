@@ -1,0 +1,76 @@
+{
+  "source_folder": "NVDA-23-06-25",
+  "ticker": "NVDA",
+  "underlying": "NVIDIA",
+  "trade_datetime": "2025-04-07",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "prior_trade",
+      "instrument": {
+        "expiration_date": "2025-06-20",
+        "strike": 85,
+        "type": "call",
+        "symbol_text": "20 JUN 25 85 C"
+      },
+      "quantity_contracts": 25000,
+      "price_per_share": 19.0,
+      "price_per_contract": 1900,
+      "notional_value_usd": 47500000
+    },
+    {
+      "role": "closing_trade",
+      "instrument": {
+        "expiration_date": "2025-06-20",
+        "strike": 85,
+        "type": "call",
+        "symbol_text": "20 JUN 25 85 C"
+      },
+      "quantity_contracts": null,
+      "price_per_share": 58.0,
+      "price_per_contract": 5800,
+      "notional_value_usd": null
+    },
+    {
+      "role": "rolled_to_trade",
+      "instrument": {
+        "expiration_date": "2025-09-19",
+        "strike": 125,
+        "type": "call",
+        "symbol_text": "19 SEP 25 125 C"
+      },
+      "quantity_contracts": 40000,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": null
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "roll",
+      "exit"
+    ],
+    "summary": "This is a follow-up on an NVIDIA bullish call trade from April 7. The video says the June 20 85 calls expired deep in profit, some contracts were assigned, and the remaining position was rolled to September 19 125 calls for continued upside.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        224.04,
+        235.52
+      ],
+      "note": "Transcript identifies the prior June 20 85 calls priced at $1,900."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        424.12,
+        543.56
+      ],
+      "note": "Transcript says 25,000 contracts were bought, the calls later traded near $5,800-$5,900, and the position was rolled to September 19 125 calls."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "source_folder": "META-25-06-2025",
+  "ticker": "META",
+  "underlying": "Meta Platforms",
+  "trade_datetime": "2025-06-23T14:26:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 705,
+        "type": "call",
+        "symbol_text": "18 JUL 25 705 C"
+      },
+      "quantity_contracts": 3105,
+      "price_per_share": 17.1,
+      "price_per_contract": 1710,
+      "notional_value_usd": 5309550
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "A wealthy investor bought 3,105 new July 18 $705 strike calls on Meta Platforms for approximately $5.3M on June 23, 2025 at 2:26 PM. Open interest increased from 1,259 to 4,364, confirming 3,105 new opening contracts. Break-even at expiration is $722 per share.",
+    "payoff_timeline": "less than a week",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        57.92,
+        99.8
+      ],
+      "note": "Trade June 23 at 2:26 PM. Jul 18 $705 calls at $17.10/share ($1,710/contract)."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        135.4,
+        204.2
+      ],
+      "note": "OI from 1,259 to 4,364 = 3,105 new contracts. Total ~$5.3M."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        409.96,
+        427.32
+      ],
+      "note": "Break-even at expiration $722."
+    }
+  ]
+}

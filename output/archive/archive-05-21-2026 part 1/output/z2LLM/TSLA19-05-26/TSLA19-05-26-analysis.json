@@ -1,0 +1,63 @@
+{
+  "source_folder": "TSLA19-05-26",
+  "ticker": "TSLA",
+  "underlying": "Tesla",
+  "trade_datetime": "2026-01-05T10:59:31",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "closing_trade",
+      "instrument": {
+        "expiration_date": "2026-01-16",
+        "strike": 470,
+        "type": "call",
+        "symbol_text": "16 JAN 26 470 C"
+      },
+      "quantity_contracts": 12458,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": null
+    },
+    {
+      "role": "rolled_to_trade",
+      "instrument": {
+        "expiration_date": "2026-03-20",
+        "strike": 455,
+        "type": "call",
+        "symbol_text": "20 MAR 26 455 C"
+      },
+      "quantity_contracts": 12458,
+      "price_per_share": 41.0,
+      "price_per_contract": 4100,
+      "notional_value_usd": 51077800
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "roll",
+      "exit"
+    ],
+    "summary": "The video says the investor closed January 16 470 calls and rolled into March 20 455 calls. The March calls are treated as new opening bullish calls with positive delta.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        51.7,
+        70.32
+      ],
+      "note": "Transcript identifies January 5 10:59:31, January 16 470C, March 20 455C, and 12,458 contracts."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        70.32,
+        115.78
+      ],
+      "note": "Transcript says the investor rolled to March 20 calls and calculates $51M."
+    }
+  ]
+}

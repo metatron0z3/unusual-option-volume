@@ -1,0 +1,49 @@
+{
+  "source_folder": "ZIM-09-06-25",
+  "ticker": "ZIM",
+  "underlying": "ZIM Integrated Shipping Services",
+  "trade_datetime": "2025-06-06T09:58:11",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-10-17",
+        "strike": 22,
+        "type": "call",
+        "symbol_text": "17 OCT 25 22 C"
+      },
+      "quantity_contracts": 4000,
+      "price_per_share": 0.91,
+      "price_per_contract": 91,
+      "notional_value_usd": 364000
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "The video says the October 17 22 calls were new opening buys because only about 181 open contracts existed versus 4,000 traded. It describes the trade as long bullish on ZIM.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        55,
+        109
+      ],
+      "note": "Transcript identifies June 6 09:58:11, October 17 22 calls, 4,000 contracts, $91 per contract, and $364K value."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        140,
+        193
+      ],
+      "note": "Transcript classifies the calls as new opening buys."
+    }
+  ]
+}

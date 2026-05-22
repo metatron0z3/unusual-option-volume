@@ -1,0 +1,49 @@
+{
+  "source_folder": "CNM-09-06-25",
+  "ticker": "CNM",
+  "underlying": "Core & Main",
+  "trade_datetime": "2025-06-09T13:27:03",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 57.5,
+        "type": "call",
+        "symbol_text": "18 JUL 25 57.5 C"
+      },
+      "quantity_contracts": 5037,
+      "price_per_share": 5.2,
+      "price_per_contract": 520,
+      "notional_value_usd": 2619240
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "The video says the July 18 57.5 calls were new opening trades before earnings because 5,000 contracts traded against only 60 open contracts. It describes the investor as buying calls and the setup as long bullish but high risk around earnings.",
+    "payoff_timeline": "a week to a month",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        57.2,
+        94.76
+      ],
+      "note": "Transcript identifies the time, July 18 57.5 calls, 5,037 contracts, 5.20 price, and $2.6M cost."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        131.04,
+        176.54
+      ],
+      "note": "Transcript classifies the contracts as new opening call buys."
+    }
+  ]
+}

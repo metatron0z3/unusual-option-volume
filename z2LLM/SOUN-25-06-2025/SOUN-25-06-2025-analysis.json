@@ -1,0 +1,57 @@
+{
+  "source_folder": "SOUN-25-06-2025",
+  "ticker": "SOUN",
+  "underlying": "SoundHound AI",
+  "trade_datetime": "2025-06-24T00:00:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-08-01",
+        "strike": 12,
+        "type": "call",
+        "symbol_text": "01 AUG 25 12 C"
+      },
+      "quantity_contracts": 11384,
+      "price_per_share": 0.47,
+      "price_per_contract": 47,
+      "notional_value_usd": 535048
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "A wealthy investor bought 11,384 new August 1 $12 strike calls on SoundHound AI for approximately $535K total on June 24, 2025. Open interest jumped from 102 to 11,486 contracts, confirming new opening positions. Break-even at expiration is $12.47 per share.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        0,
+        80
+      ],
+      "note": "Trade June 24. Aug 1 $12 calls. 11,384 contracts at $0.47/share ($47/contract)."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        80,
+        160
+      ],
+      "note": "OI from 102 to 11,486 confirming 11,384 new opening contracts. Total ~$535K."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        160,
+        240
+      ],
+      "note": "Break-even $12.47 at expiration."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "source_folder": "GOOG-11-06-25",
+  "ticker": "GOOG",
+  "underlying": "Alphabet",
+  "trade_datetime": "2025-06-10T10:02:52",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-12-19",
+        "strike": 190,
+        "type": "call",
+        "symbol_text": "19 DEC 25 190 C"
+      },
+      "quantity_contracts": 7500,
+      "price_per_share": 14.1,
+      "price_per_contract": 1410,
+      "notional_value_usd": 10575000
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "The video says three 2,500-contract prints in December 19 190 calls created 7,500 contracts. Open interest rose from 1,600 to about 11,000, so the trade is classified as a new bullish call buy.",
+    "payoff_timeline": "longer than three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        44.88,
+        108.8
+      ],
+      "note": "Transcript identifies June 10 10:02:52, December 19 190 calls, 7,500 contracts, and $10.5M cost."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        189.24,
+        249.2
+      ],
+      "note": "Transcript uses open interest to classify the trade as opening calls bought for $1,410 each."
+    }
+  ]
+}

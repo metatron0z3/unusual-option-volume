@@ -1,0 +1,49 @@
+{
+  "source_folder": "BIIB-19-05-25",
+  "ticker": "BIIB",
+  "underlying": "Biogen",
+  "trade_datetime": "2025-05-16T12:14:07",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-06-20",
+        "strike": 130,
+        "type": "call",
+        "symbol_text": "20 JUN 25 130 C"
+      },
+      "quantity_contracts": 4580,
+      "price_per_share": 3.1,
+      "price_per_contract": 310,
+      "notional_value_usd": 1419800
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "The video classifies the June 20 130 call trade as a new opening buy after open interest rose from 376 to about 7,000 contracts. It describes the position as long bullish with positive delta, but higher risk due to time decay.",
+    "payoff_timeline": "a week to a month",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        78.0,
+        112.04
+      ],
+      "note": "Transcript identifies May 16 12:14:07, June 20 130 calls, 4,580 contracts, and 3.10 price."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        224.08,
+        318.04
+      ],
+      "note": "Transcript uses open interest and analysis to classify the trade as an opening call buy."
+    }
+  ]
+}

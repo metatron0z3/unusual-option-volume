@@ -1,0 +1,71 @@
+{
+  "source_folder": "NVDA-23-06-2025",
+  "ticker": "NVDA",
+  "underlying": "NVIDIA Corporation",
+  "trade_datetime": "2025-04-07T00:00:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "rolled_from_trade",
+      "instrument": {
+        "expiration_date": "2025-06-20",
+        "strike": 85,
+        "type": "call",
+        "symbol_text": "20 JUN 25 85 C"
+      },
+      "quantity_contracts": 25000,
+      "price_per_share": 19.0,
+      "price_per_contract": 1900,
+      "notional_value_usd": 47500000
+    },
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-09-19",
+        "strike": 125,
+        "type": "call",
+        "symbol_text": "19 SEP 25 125 C"
+      },
+      "quantity_contracts": 40000,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": 0
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "roll",
+      "recap"
+    ],
+    "summary": "Recap video: A wealthy investor bought 25,000 June 20 $85 calls on April 7, 2025 (at the 52-week low) for $19.00 each = $47.5M. Those calls expired with NVDA at ~$143, yielding ~210% profit. Proceeds were rolled risk-free into 40,000 September 19 $125 calls. Stock now trading above $143.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        0,
+        100
+      ],
+      "note": "Recap: April 7 trade at 52-week low. 25,000 Jun 20 $85 calls at $19.00 = $47.5M."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        100,
+        200
+      ],
+      "note": "Jun 20 calls expired with NVDA ~$143 = ~210% profit."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        200,
+        300
+      ],
+      "note": "Rolled into 40,000 Sep 19 $125 calls risk-free. Stock above $143."
+    }
+  ]
+}

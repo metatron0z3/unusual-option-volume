@@ -1,0 +1,70 @@
+{
+  "source_folder": "JOBY-10-07-2025",
+  "ticker": "JOBY",
+  "underlying": "Joby Aviation",
+  "trade_datetime": "2025-07-08T11:49:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2026-01-16",
+        "strike": 10,
+        "type": "put",
+        "symbol_text": "16 JAN 26 10 P"
+      },
+      "quantity_contracts": 3000,
+      "price_per_share": 1.0,
+      "price_per_contract": 100,
+      "notional_value_usd": 3000000
+    },
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2026-01-16",
+        "strike": 13,
+        "type": "call",
+        "symbol_text": "16 JAN 26 13 C"
+      },
+      "quantity_contracts": 3000,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": null
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "A wealthy investor entered a bullish risk-reversal on Joby Aviation on July 8, 2025 at 11:49 AM: selling 3,000 January 2026 $10 puts (generating $3M in premium/capital commitment) while buying 3,000 January 2026 $13 calls. The trade coincides with a 52-week high breakout. Break-even on the calls is approximately $14.70 at expiration.",
+    "payoff_timeline": "longer than three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        0,
+        80
+      ],
+      "note": "Trade July 8 at 11:49 AM. Jan 16 2026 $10 puts sold + $13 calls bought. 3,000 contracts each."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        80,
+        160
+      ],
+      "note": "Put sale generates $3M premium/capital. Stock at 52-week high breakout."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        160,
+        240
+      ],
+      "note": "Break-even on calls ~$14.70 at expiration."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "source_folder": "ENPH-05-06-25",
+  "ticker": "ENPH",
+  "underlying": "Enphase Energy",
+  "trade_datetime": "2025-06-03T12:07:52",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2026-01-16",
+        "strike": 45,
+        "type": "call",
+        "symbol_text": "16 JAN 26 45 C"
+      },
+      "quantity_contracts": 2000,
+      "price_per_share": 9.6,
+      "price_per_contract": 960,
+      "notional_value_usd": 1920000
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "The video classifies the January 16 45 calls as new opening buys after open interest increased sharply. It describes the trade as long bullish on ENPH, with risk from time decay.",
+    "payoff_timeline": "longer than three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        109.92,
+        166.88
+      ],
+      "note": "Transcript identifies June 3 12:07:52, January 16 45 calls, 2,000 contracts, $960 per contract, and $1.9M value."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        263.4,
+        357.12
+      ],
+      "note": "Transcript says open interest rose and the investor bought the calls."
+    }
+  ]
+}

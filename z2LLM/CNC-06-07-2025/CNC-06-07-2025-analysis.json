@@ -1,0 +1,45 @@
+{
+  "source_folder": "CNC-06-07-2025",
+  "ticker": "CNC",
+  "underlying": "Centene Corporation",
+  "trade_datetime": "2025-07-03T00:00:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2027-01-15",
+        "strike": 25,
+        "type": "call",
+        "symbol_text": "15 JAN 27 25 C"
+      },
+      "quantity_contracts": 40000,
+      "price_per_share": 14.40,
+      "price_per_contract": 1440,
+      "notional_value_usd": 57600000
+    }
+  ],
+  "analysis": {
+    "trade_type": ["bullish", "opening"],
+    "summary": "A wealthy investor spent $57.6M buying 40,000 January 2027 $25 strike calls on Centene Corporation on July 3, 2025, following a 40% crash in the stock. Open interest was 0 prior, confirming these are entirely new opening contracts. Break-even at expiration is $39 per share.",
+    "payoff_timeline": "longer than three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [0, 60],
+      "note": "Trade on July 3 for January 15 2027 $25 strike calls. 40,000 contracts at $14.40 per share ($1,440 per contract)."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [60, 150],
+      "note": "Open interest was 0 prior to the trade, confirming 40,000 entirely new opening contracts. Total cost $57.6M."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [150, 250],
+      "note": "Trade follows a ~40% crash in CNC stock. Break-even at expiration is $39 per share."
+    }
+  ]
+}

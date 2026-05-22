@@ -1,0 +1,49 @@
+{
+  "source_folder": "JWN-20-05-25",
+  "ticker": "JWN",
+  "underlying": "Nordstrom",
+  "trade_datetime": "2025-05-19T10:44:01",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-06-20",
+        "strike": 25,
+        "type": "put",
+        "symbol_text": "20 JUN 25 25 P"
+      },
+      "quantity_contracts": 19448,
+      "price_per_share": 0.65,
+      "price_per_contract": 65,
+      "notional_value_usd": 1264120
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bearish",
+      "opening"
+    ],
+    "summary": "The video says the June 20 25 puts were new opening buys because open interest rose from one contract to about 28,000. It describes the position as short bearish on Nordstrom and profitable if the stock declines.",
+    "payoff_timeline": "a week to a month",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        59.8,
+        127.72
+      ],
+      "note": "Transcript identifies May 19 10:44:01, June 20 25 puts, 19,448 contracts, $65 per contract, and about $1.2M value."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        198.48,
+        288.08
+      ],
+      "note": "Transcript classifies the puts as new opening buys."
+    }
+  ]
+}

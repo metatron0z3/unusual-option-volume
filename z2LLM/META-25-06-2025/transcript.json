@@ -1,0 +1,472 @@
+[
+  {
+    "start": 0.0,
+    "end": 9.72,
+    "text": "We detected an unusual trade worth $5.3 million on Metastock, ticker symbol META, previously"
+  },
+  {
+    "start": 9.72,
+    "end": 11.64,
+    "text": "known as Facebook."
+  },
+  {
+    "start": 11.64,
+    "end": 16.4,
+    "text": "And so in this video, we'll break down the unusual options activity to figure out whether"
+  },
+  {
+    "start": 16.4,
+    "end": 21.96,
+    "text": "this wealthy investor is bullish and buying, expecting the stock to move higher, or bearish"
+  },
+  {
+    "start": 21.96,
+    "end": 25.4,
+    "text": "and selling, expecting the stock to move lower."
+  },
+  {
+    "start": 25.4,
+    "end": 30.44,
+    "text": "Because as we all know, the rich have more access to exclusive research and information,"
+  },
+  {
+    "start": 30.44,
+    "end": 36.44,
+    "text": "sometimes even leaked insider information, giving them an edge to make better, smarter,"
+  },
+  {
+    "start": 36.44,
+    "end": 38.12,
+    "text": "financial decisions."
+  },
+  {
+    "start": 38.12,
+    "end": 43.16,
+    "text": "This is how smart money always stays one step ahead, well before the rest of the market"
+  },
+  {
+    "start": 43.16,
+    "end": 44.4,
+    "text": "catches on."
+  },
+  {
+    "start": 44.4,
+    "end": 46.6,
+    "text": "No wonder the rich get richer."
+  },
+  {
+    "start": 46.6,
+    "end": 51.76,
+    "text": "And so to level the playing field, let's dive into our analysis to gain insights from"
+  },
+  {
+    "start": 51.76,
+    "end": 57.92,
+    "text": "the rich so that our subscribers and members can profit from this deep knowledge too."
+  },
+  {
+    "start": 57.92,
+    "end": 63.6,
+    "text": "As we can see here on the options time and sales tape, something very unusual happened"
+  },
+  {
+    "start": 63.6,
+    "end": 67.76,
+    "text": "at the July 18 options expiration cycle."
+  },
+  {
+    "start": 67.76,
+    "end": 75.12,
+    "text": "And so if we filter out the other expiration dates and focus on the July 18 options and scroll"
+  },
+  {
+    "start": 75.12,
+    "end": 85.62,
+    "text": "down a little, we can see that on June 23 at 2.26 p.m. at about the 51 second mark,"
+  },
+  {
+    "start": 85.62,
+    "end": 92.88,
+    "text": "these July 18 options at the 705 strike calls were being traded multiple times for these"
+  },
+  {
+    "start": 92.88,
+    "end": 99.8,
+    "text": "same call options, and at about the same price of 1710 per contract."
+  },
+  {
+    "start": 99.8,
+    "end": 105.24,
+    "text": "Keep in mind that options are price per share and each options contract represents 100 shares"
+  },
+  {
+    "start": 105.24,
+    "end": 111.66,
+    "text": "of stock, so we multiply by 100 or simply move the decimal to two places to the right."
+  },
+  {
+    "start": 111.66,
+    "end": 117.52,
+    "text": "That means each contract costs $1,710."
+  },
+  {
+    "start": 117.52,
+    "end": 123.0,
+    "text": "And so to calculate the total cost this wealthy investor spent, we multiply the price per"
+  },
+  {
+    "start": 123.0,
+    "end": 126.68,
+    "text": "contract by the total number of contracts traded."
+  },
+  {
+    "start": 126.68,
+    "end": 129.36,
+    "text": "And so how many contracts is that?"
+  },
+  {
+    "start": 129.36,
+    "end": 135.4,
+    "text": "Well, we can start by checking how many open contracts existed before this unusual trade"
+  },
+  {
+    "start": 135.4,
+    "end": 136.72,
+    "text": "was made."
+  },
+  {
+    "start": 136.72,
+    "end": 143.56,
+    "text": "And so let's take a look at the historical data from June 23, the day this unusual option"
+  },
+  {
+    "start": 143.56,
+    "end": 145.6,
+    "text": "activity happened."
+  },
+  {
+    "start": 145.6,
+    "end": 153.68,
+    "text": "And so we can see here for the July 18 options at the 705 strike calls, the open interest"
+  },
+  {
+    "start": 153.72,
+    "end": 158.44,
+    "text": "was $1,259 open contracts."
+  },
+  {
+    "start": 158.44,
+    "end": 165.04,
+    "text": "Now let's examine the current data on the option chain for the same July 18 options at"
+  },
+  {
+    "start": 165.04,
+    "end": 167.88,
+    "text": "the 705 strike calls."
+  },
+  {
+    "start": 167.88,
+    "end": 176.28,
+    "text": "And we can see that the open interest has now jumped to $4,364 open contracts."
+  },
+  {
+    "start": 176.28,
+    "end": 183.68,
+    "text": "So this increase tells us that this wealthy investor opened new contracts on June 23."
+  },
+  {
+    "start": 183.68,
+    "end": 195.48,
+    "text": "And so to calculate the change in new opening contracts, we take $4,364, subtract by the $1,259"
+  },
+  {
+    "start": 195.48,
+    "end": 204.2,
+    "text": "contracts opened previously, and this equals $3,105 new contracts opened."
+  },
+  {
+    "start": 204.2,
+    "end": 209.72,
+    "text": "And now we calculate the cost of this new unusual trade by multiplying the total number"
+  },
+  {
+    "start": 209.72,
+    "end": 217.76,
+    "text": "of new contracts by the price we saw earlier on the options time in sales tape of $1,700"
+  },
+  {
+    "start": 217.76,
+    "end": 220.28,
+    "text": "and $10 per contract."
+  },
+  {
+    "start": 220.28,
+    "end": 228.16,
+    "text": "And this gives a total value of approximately $5.3 million for this new trade."
+  },
+  {
+    "start": 228.16,
+    "end": 233.52,
+    "text": "But keep in mind, just because a trade is large does not necessarily mean it has a high"
+  },
+  {
+    "start": 233.52,
+    "end": 235.28,
+    "text": "chance of success."
+  },
+  {
+    "start": 235.28,
+    "end": 241.0,
+    "text": "In fact, this one carries more risk than the smaller, more selective trades we share on"
+  },
+  {
+    "start": 241.0,
+    "end": 242.32,
+    "text": "our website."
+  },
+  {
+    "start": 242.32,
+    "end": 248.04,
+    "text": "And so if you want to get access to the lower risk trades with a higher chance of profit,"
+  },
+  {
+    "start": 248.04,
+    "end": 249.04,
+    "text": "then go to our website."
+  },
+  {
+    "start": 249.04,
+    "end": 251.44,
+    "text": "We'll put a link up here."
+  },
+  {
+    "start": 251.44,
+    "end": 258.08,
+    "text": "Keep in mind that our members also get earlier access to trades like this before anyone else,"
+  },
+  {
+    "start": 258.08,
+    "end": 260.28,
+    "text": "even before we share it with the public."
+  },
+  {
+    "start": 260.28,
+    "end": 264.92,
+    "text": "So if you're tired of being late and want more time to act on these opportunities, just"
+  },
+  {
+    "start": 264.92,
+    "end": 270.64,
+    "text": "head over to our website where you can see in real time when and which stocks wealthy"
+  },
+  {
+    "start": 270.64,
+    "end": 275.44,
+    "text": "investors are trading on Wall Street so that you can have the same opportunities as the"
+  },
+  {
+    "start": 275.44,
+    "end": 276.44,
+    "text": "rich."
+  },
+  {
+    "start": 276.44,
+    "end": 279.84,
+    "text": "Because if the rich get richer, why shouldn't you?"
+  },
+  {
+    "start": 279.84,
+    "end": 284.84,
+    "text": "With that said, even though this trade carries higher risk, we still took it, but we"
+  },
+  {
+    "start": 284.92,
+    "end": 288.28,
+    "text": "used position sizing to manage our risk."
+  },
+  {
+    "start": 288.28,
+    "end": 295.76,
+    "text": "As you can see here for the July 18 options at the 705 strike calls, since this was a new"
+  },
+  {
+    "start": 295.76,
+    "end": 301.32,
+    "text": "opening trade, we also traded these call options and got into the same position here."
+  },
+  {
+    "start": 301.32,
+    "end": 307.4,
+    "text": "POS stands for our position and the green color indicates a buy position."
+  },
+  {
+    "start": 307.4,
+    "end": 312.48,
+    "text": "Because based on our deep research across multiple variables and data sets, this wealthy"
+  },
+  {
+    "start": 312.48,
+    "end": 321.2,
+    "text": "investor bought these 705 strike calls for 1710 each, the same price as we calculated"
+  },
+  {
+    "start": 321.2,
+    "end": 324.72,
+    "text": "and saw earlier on the options time in sales tape."
+  },
+  {
+    "start": 324.72,
+    "end": 330.52,
+    "text": "And so when we analyze this trade, you can see here on the risk profile graph where the"
+  },
+  {
+    "start": 330.52,
+    "end": 337.04,
+    "text": "profit or loss shows up here and the x-axis represents the share price of the stock, which"
+  },
+  {
+    "start": 337.04,
+    "end": 343.6,
+    "text": "is currently trading over here and the y-axis represents the amount of profit or loss,"
+  },
+  {
+    "start": 343.6,
+    "end": 346.0,
+    "text": "note the zero break even line here."
+  },
+  {
+    "start": 346.0,
+    "end": 350.76,
+    "text": "And so when the purple line, which represents the current date and the blue line, which"
+  },
+  {
+    "start": 350.76,
+    "end": 356.28,
+    "text": "represents the options expiration date, are trading below the zero break even line as"
+  },
+  {
+    "start": 356.28,
+    "end": 361.28,
+    "text": "the share price goes down, this trade becomes more negative loss."
+  },
+  {
+    "start": 361.28,
+    "end": 367.0,
+    "text": "And as the share price goes up, this trade becomes more positive, more profitable because"
+  },
+  {
+    "start": 367.0,
+    "end": 370.8,
+    "text": "it's going long bullish on meta stock."
+  },
+  {
+    "start": 370.8,
+    "end": 377.16,
+    "text": "We can also confirm that by checking the options Greeks, this trade has a positive delta,"
+  },
+  {
+    "start": 377.16,
+    "end": 380.56,
+    "text": "which means it's positioned long and bullish."
+  },
+  {
+    "start": 380.56,
+    "end": 385.4,
+    "text": "If it was a short bearish trade, we would see a negative delta instead."
+  },
+  {
+    "start": 385.4,
+    "end": 390.64,
+    "text": "But keep in mind the risk with this trade, it has a negative theta, which means it loses"
+  },
+  {
+    "start": 390.64,
+    "end": 393.8,
+    "text": "value over time due to time decay."
+  },
+  {
+    "start": 393.8,
+    "end": 399.64,
+    "text": "And that is why you can see here, the purple line drops down lower to the blue line as"
+  },
+  {
+    "start": 399.64,
+    "end": 402.84,
+    "text": "we approach the options expiration date."
+  },
+  {
+    "start": 402.84,
+    "end": 408.36,
+    "text": "Since these options lose value through time, the break even on this trade moves higher"
+  },
+  {
+    "start": 408.36,
+    "end": 409.96,
+    "text": "as time goes on."
+  },
+  {
+    "start": 409.96,
+    "end": 415.32,
+    "text": "And so you can see here, even though the call options we bought have a strike price"
+  },
+  {
+    "start": 415.32,
+    "end": 425.2,
+    "text": "of $705, the stock needs to trade above $722 per share for this trade to be profitable"
+  },
+  {
+    "start": 425.2,
+    "end": 427.32,
+    "text": "at expiration."
+  },
+  {
+    "start": 427.32,
+    "end": 432.32,
+    "text": "Because of this added risk, along with other factors, we only took a small position in"
+  },
+  {
+    "start": 432.32,
+    "end": 433.68,
+    "text": "this trade."
+  },
+  {
+    "start": 433.68,
+    "end": 438.32,
+    "text": "We don't invest a lot of capital into these higher risk trades."
+  },
+  {
+    "start": 438.32,
+    "end": 444.08,
+    "text": "Instead, we focus most of our capital on lower risk, higher chance of profit trades."
+  },
+  {
+    "start": 444.08,
+    "end": 448.72,
+    "text": "The kind of trades we share on our website, we'll put a link to our website here where"
+  },
+  {
+    "start": 448.72,
+    "end": 453.12,
+    "text": "you can also learn more strategies to increase your profits."
+  },
+  {
+    "start": 453.12,
+    "end": 458.64,
+    "text": "Let us know in the comments, do you think Metastock will move higher or drop lower?"
+  },
+  {
+    "start": 458.64,
+    "end": 463.72,
+    "text": "As always, please like, subscribe, and until next time, let's keep tracking the trades"
+  },
+  {
+    "start": 463.72,
+    "end": 467.44,
+    "text": "of the rich so everyday investors can profit too."
+  },
+  {
+    "start": 467.44,
+    "end": 469.84,
+    "text": "Take care and have a wonderful day!"
+  }
+]

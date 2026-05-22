@@ -1,0 +1,63 @@
+{
+  "source_folder": "COIN-11-06-25",
+  "ticker": "COIN",
+  "underlying": "Coinbase",
+  "trade_datetime": "2025-06-10T11:11:29",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "closing_trade",
+      "instrument": {
+        "expiration_date": "2025-06-20",
+        "strike": 250,
+        "type": "call",
+        "symbol_text": "20 JUN 25 250 C"
+      },
+      "quantity_contracts": 29470,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": null
+    },
+    {
+      "role": "rolled_to_trade",
+      "instrument": {
+        "expiration_date": "2025-08-15",
+        "strike": 250,
+        "type": "call",
+        "symbol_text": "15 AUG 25 250 C"
+      },
+      "quantity_contracts": 46250,
+      "price_per_share": 28.3,
+      "price_per_contract": 2830,
+      "notional_value_usd": 130887500
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "roll",
+      "exit"
+    ],
+    "summary": "The video concludes the investor closed June 20 250 calls and rolled out in time to August 15 250 calls. The August calls are treated as new opening buys and a long bullish Coinbase position.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        47.92,
+        68.96
+      ],
+      "note": "Transcript identifies June 10 11:11:29 and 14:35:11 activity in June 20 and August 15 250 calls."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        96.96,
+        143.52
+      ],
+      "note": "Transcript says June calls were closing trades, August calls were new trade, and calculates about $130M."
+    }
+  ]
+}

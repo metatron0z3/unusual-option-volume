@@ -1,0 +1,522 @@
+[
+  {
+    "start": 0.0,
+    "end": 9.64,
+    "text": "We detected on an usual trade worth $1.8 million on Geo Group ticker symbol GEO."
+  },
+  {
+    "start": 9.64,
+    "end": 15.52,
+    "text": "If you're not familiar with this company, it owns and operates prison facilities, and"
+  },
+  {
+    "start": 15.52,
+    "end": 22.76,
+    "text": "it even holds a contract with the US Immigration and Customs Enforcement Agency better known"
+  },
+  {
+    "start": 22.76,
+    "end": 24.36,
+    "text": "as ICE."
+  },
+  {
+    "start": 24.36,
+    "end": 30.92,
+    "text": "And with ICE making headlines lately, this trade might not be as random as it seems."
+  },
+  {
+    "start": 30.92,
+    "end": 36.4,
+    "text": "And so in this video, we'll break down this unusual options activity to figure out whether"
+  },
+  {
+    "start": 36.4,
+    "end": 42.56,
+    "text": "this wealthy investor is bullish and buying, expecting the stock to move higher, or bearish"
+  },
+  {
+    "start": 42.56,
+    "end": 46.28,
+    "text": "and selling, expecting the stock to move lower."
+  },
+  {
+    "start": 46.28,
+    "end": 51.36,
+    "text": "Because as we all know, the rich have more access to exclusive research and information"
+  },
+  {
+    "start": 51.36,
+    "end": 58.0,
+    "text": "sometimes even leaked insider information, giving them an edge to make better, smarter,"
+  },
+  {
+    "start": 58.0,
+    "end": 59.6,
+    "text": "financial decisions."
+  },
+  {
+    "start": 59.6,
+    "end": 64.96,
+    "text": "This is how smart money always stays one step ahead, well before the rest of the market"
+  },
+  {
+    "start": 64.96,
+    "end": 66.36,
+    "text": "catches on."
+  },
+  {
+    "start": 66.36,
+    "end": 68.84,
+    "text": "No wonder the rich get richer."
+  },
+  {
+    "start": 68.84,
+    "end": 74.28,
+    "text": "And so to level the playing field, let's dive into our analysis to gain insights from"
+  },
+  {
+    "start": 74.28,
+    "end": 80.6,
+    "text": "the rich so that our subscribers and members can profit from this deep knowledge too."
+  },
+  {
+    "start": 80.6,
+    "end": 85.96,
+    "text": "As we can see here on the options time and sales tape, at first glance, nothing stands"
+  },
+  {
+    "start": 85.96,
+    "end": 86.96,
+    "text": "out."
+  },
+  {
+    "start": 86.96,
+    "end": 88.44,
+    "text": "It's quiet."
+  },
+  {
+    "start": 88.44,
+    "end": 94.76,
+    "text": "Almost like ICE agents blending into a crowd, wearing plain clothes, no badges."
+  },
+  {
+    "start": 94.76,
+    "end": 99.4,
+    "text": "But beneath the surface, our system detected something unusual."
+  },
+  {
+    "start": 99.4,
+    "end": 105.52,
+    "text": "So we filtered out the noise, removed all the other expiration dates, and focused in"
+  },
+  {
+    "start": 105.52,
+    "end": 111.04,
+    "text": "on the September 19 options, and then bam, there it is."
+  },
+  {
+    "start": 111.04,
+    "end": 119.84,
+    "text": "We can see that on June 25, around 1158, a series of trades all targeting the September"
+  },
+  {
+    "start": 119.84,
+    "end": 124.0,
+    "text": "19 options at the 24 straight calls."
+  },
+  {
+    "start": 124.0,
+    "end": 130.24,
+    "text": "These same call options were being traded multiple times, and they were also being traded"
+  },
+  {
+    "start": 130.24,
+    "end": 135.92,
+    "text": "at roughly the same price, around $2.29 per contract."
+  },
+  {
+    "start": 135.92,
+    "end": 141.2,
+    "text": "Keep in mind that options are priced per share, and each options contract controls 100 shares"
+  },
+  {
+    "start": 141.2,
+    "end": 147.84,
+    "text": "of stock, so we multiply by 100 or simply move the decimal two places to the right."
+  },
+  {
+    "start": 147.84,
+    "end": 153.04,
+    "text": "That means each contract costs $299."
+  },
+  {
+    "start": 153.04,
+    "end": 158.56,
+    "text": "And so to calculate the total cost of all these trades, we multiplied the price per contract"
+  },
+  {
+    "start": 158.56,
+    "end": 161.36,
+    "text": "by the total number of contracts traded."
+  },
+  {
+    "start": 161.36,
+    "end": 163.92,
+    "text": "And so how many contracts is that?"
+  },
+  {
+    "start": 163.92,
+    "end": 170.08,
+    "text": "Well, we can start by checking how many open contracts existed before these unusual trades"
+  },
+  {
+    "start": 170.08,
+    "end": 171.08,
+    "text": "were made."
+  },
+  {
+    "start": 171.08,
+    "end": 176.44,
+    "text": "And so let's take a look at the historical data from June 24."
+  },
+  {
+    "start": 176.44,
+    "end": 182.32,
+    "text": "The day before this unusual option activity occurred on June 25."
+  },
+  {
+    "start": 182.32,
+    "end": 189.76,
+    "text": "And so looking at the September 19 options at the 24 straight calls, the open interest"
+  },
+  {
+    "start": 189.76,
+    "end": 193.52,
+    "text": "was only 25 open contracts."
+  },
+  {
+    "start": 193.52,
+    "end": 199.76,
+    "text": "Now let's check the current data on the option chain for the same September 19 options"
+  },
+  {
+    "start": 199.76,
+    "end": 202.16,
+    "text": "at the 24 straight calls."
+  },
+  {
+    "start": 202.16,
+    "end": 210.52,
+    "text": "And we can see that the open interest has now increased significantly to 7,000 open contracts,"
+  },
+  {
+    "start": 210.52,
+    "end": 213.84,
+    "text": "clearly showing strong interest in these options."
+  },
+  {
+    "start": 213.84,
+    "end": 221.0,
+    "text": "So this tells us that this wealthy investor opened new contracts here on June 25."
+  },
+  {
+    "start": 221.0,
+    "end": 227.76,
+    "text": "Because it would not be possible to close out thousands of contracts if only 25 open contracts"
+  },
+  {
+    "start": 227.76,
+    "end": 230.28,
+    "text": "existed the day before."
+  },
+  {
+    "start": 230.28,
+    "end": 235.2,
+    "text": "And so to calculate the change in new opening contracts, we take the current contracts"
+  },
+  {
+    "start": 235.2,
+    "end": 244.92,
+    "text": "that are opened, 7,943, subtract by the 25 contracts opened previously, which equals"
+  },
+  {
+    "start": 244.92,
+    "end": 249.88,
+    "text": "7,918 new contracts opened."
+  },
+  {
+    "start": 249.88,
+    "end": 254.48,
+    "text": "And now we can calculate the cost of these new trades by multiplying the total number"
+  },
+  {
+    "start": 254.48,
+    "end": 262.32,
+    "text": "of new contracts by the price we saw earlier on the options time and sales tape of $229"
+  },
+  {
+    "start": 262.32,
+    "end": 263.88,
+    "text": "per contract."
+  },
+  {
+    "start": 263.88,
+    "end": 273.24,
+    "text": "And this equals a total value of approximately $1.8 million for this unusual option activity."
+  },
+  {
+    "start": 273.24,
+    "end": 278.88,
+    "text": "But keep in mind, just because a trade is large does not necessarily mean it has a high chance"
+  },
+  {
+    "start": 278.88,
+    "end": 280.36,
+    "text": "of success."
+  },
+  {
+    "start": 280.36,
+    "end": 285.64,
+    "text": "In fact, this one carries more risk than the smaller, more selective trades that we share"
+  },
+  {
+    "start": 285.64,
+    "end": 287.28,
+    "text": "on our website."
+  },
+  {
+    "start": 287.28,
+    "end": 293.08,
+    "text": "And so if you want to get access to the lower risk trades with a higher chance of profit,"
+  },
+  {
+    "start": 293.08,
+    "end": 298.96,
+    "text": "and go to our website, we'll put a link up here, keep in mind that our members also get"
+  },
+  {
+    "start": 298.96,
+    "end": 304.2,
+    "text": "earlier access to trades like this even before we share it with the public."
+  },
+  {
+    "start": 304.2,
+    "end": 309.08,
+    "text": "So if you're tired of being late and want more time to act on these opportunities, just"
+  },
+  {
+    "start": 309.08,
+    "end": 314.64,
+    "text": "head over to our website where you can see in real time when and which stocks wealthy"
+  },
+  {
+    "start": 314.64,
+    "end": 319.58,
+    "text": "investors are trading on Wall Street so that you can have the same opportunities as the"
+  },
+  {
+    "start": 319.58,
+    "end": 324.62,
+    "text": "rich, because if the rich get richer, why shouldn't you?"
+  },
+  {
+    "start": 324.62,
+    "end": 330.14,
+    "text": "With that said, even though this trade carries higher risk, we still took it, but we use"
+  },
+  {
+    "start": 330.14,
+    "end": 333.42,
+    "text": "position sizing to manage our risk."
+  },
+  {
+    "start": 333.42,
+    "end": 339.12,
+    "text": "As you can see here at the 24 strike calls, since this was a new opening trade, we also"
+  },
+  {
+    "start": 339.12,
+    "end": 345.26,
+    "text": "traded these call options and got into the same position here marked as POS, which stands"
+  },
+  {
+    "start": 345.26,
+    "end": 350.1,
+    "text": "for our position and the green color indicates a buy position."
+  },
+  {
+    "start": 350.1,
+    "end": 355.46,
+    "text": "Because based on our deep research across multiple variables and data sets, this wealthy"
+  },
+  {
+    "start": 355.46,
+    "end": 363.18,
+    "text": "investor bought these 24 strike calls for about $2.29 each, the same price as we calculated"
+  },
+  {
+    "start": 363.18,
+    "end": 366.66,
+    "text": "and saw earlier on the options time in sales tape."
+  },
+  {
+    "start": 366.66,
+    "end": 372.38,
+    "text": "And so when we analyze this trade, you can see here on the risk profile graph where"
+  },
+  {
+    "start": 372.38,
+    "end": 378.94,
+    "text": "the profit or loss shows up here and the x-axis represents the share price of the stock,"
+  },
+  {
+    "start": 378.94,
+    "end": 384.02,
+    "text": "which is currently trading over here, and the y-axis represents the amount of profit or"
+  },
+  {
+    "start": 384.02,
+    "end": 387.74,
+    "text": "loss, note the zero break even line over here."
+  },
+  {
+    "start": 387.74,
+    "end": 393.18,
+    "text": "And so when the purple line which represents the current date and the blue line which represents"
+  },
+  {
+    "start": 393.18,
+    "end": 399.06,
+    "text": "the options expiration date are trading below this zero break even line as the share price"
+  },
+  {
+    "start": 399.06,
+    "end": 403.5,
+    "text": "goes down, this trade becomes more negative loss."
+  },
+  {
+    "start": 403.5,
+    "end": 409.86,
+    "text": "And as the share price goes up, this trade becomes more positive, more profitable, because"
+  },
+  {
+    "start": 409.86,
+    "end": 414.02,
+    "text": "it's going long bullish on geo-group stock."
+  },
+  {
+    "start": 414.02,
+    "end": 420.06,
+    "text": "We can also confirm that by checking the options Greeks, this trade has a positive delta,"
+  },
+  {
+    "start": 420.06,
+    "end": 423.34,
+    "text": "which means it's positioned long and bullish."
+  },
+  {
+    "start": 423.34,
+    "end": 428.5,
+    "text": "If it was a short bearish trade, we would see a negative delta instead."
+  },
+  {
+    "start": 428.5,
+    "end": 431.02,
+    "text": "We keep in mind the risk with this trade."
+  },
+  {
+    "start": 431.02,
+    "end": 437.14,
+    "text": "It has a negative theta, which means it loses value over time due to time decay."
+  },
+  {
+    "start": 437.14,
+    "end": 442.58,
+    "text": "And that is why you can see here, the purple line drops down lower to the blue line as"
+  },
+  {
+    "start": 442.58,
+    "end": 445.5,
+    "text": "we approach the options expiration date."
+  },
+  {
+    "start": 445.5,
+    "end": 451.22,
+    "text": "Since these options lose value through time, the break even on this trade moves higher"
+  },
+  {
+    "start": 451.22,
+    "end": 452.86,
+    "text": "as time goes on."
+  },
+  {
+    "start": 452.86,
+    "end": 457.86,
+    "text": "And so you can see here, even though the call options we bought have a strike price of"
+  },
+  {
+    "start": 457.86,
+    "end": 466.54,
+    "text": "$24, the stock needs to trade above $26 per share for this trade to be profitable at"
+  },
+  {
+    "start": 466.54,
+    "end": 468.02,
+    "text": "expiration."
+  },
+  {
+    "start": 468.02,
+    "end": 472.94,
+    "text": "Because of this added risk, along with other factors, we only took a small position"
+  },
+  {
+    "start": 472.94,
+    "end": 474.38,
+    "text": "in this trade."
+  },
+  {
+    "start": 474.38,
+    "end": 479.18,
+    "text": "We don't invest a lot of capital into these higher risk trades."
+  },
+  {
+    "start": 479.18,
+    "end": 485.54,
+    "text": "Instead, we focus most of our capital on lower risk, higher probability of profit trades."
+  },
+  {
+    "start": 485.54,
+    "end": 490.34,
+    "text": "The kind of trades we share on our website will put a link to our website here where"
+  },
+  {
+    "start": 490.34,
+    "end": 494.78,
+    "text": "you can also learn more strategies to increase your profits."
+  },
+  {
+    "start": 494.78,
+    "end": 496.42,
+    "text": "Let us know in the comments."
+  },
+  {
+    "start": 496.42,
+    "end": 500.66,
+    "text": "Do you think geo group stock will move higher or drop lower?"
+  },
+  {
+    "start": 500.66,
+    "end": 505.74,
+    "text": "As always, please like, subscribe, and until next time, let's keep tracking the trades"
+  },
+  {
+    "start": 505.74,
+    "end": 509.5,
+    "text": "of the rich so every day investors can profit too."
+  },
+  {
+    "start": 509.5,
+    "end": 512.26,
+    "text": "Take care and have a wonderful day."
+  }
+]

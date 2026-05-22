@@ -1,0 +1,62 @@
+{
+  "source_folder": "MRVL-29-05-25",
+  "ticker": "MRVL",
+  "underlying": "Marvell Technology",
+  "trade_datetime": "2025-05-29T14:15:32",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-06-13",
+        "strike": 70,
+        "type": "call",
+        "symbol_text": "13 JUN 25 70 C"
+      },
+      "quantity_contracts": 14999,
+      "price_per_share": 2.22,
+      "price_per_contract": 222,
+      "notional_value_usd": 3329778
+    },
+    {
+      "role": "hedge",
+      "instrument": {
+        "expiration_date": "2025-06-13",
+        "strike": 80,
+        "type": "call",
+        "symbol_text": "13 JUN 25 80 C"
+      },
+      "quantity_contracts": 14999,
+      "price_per_share": 0.55,
+      "price_per_contract": 55,
+      "notional_value_usd": 824945
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "The video describes a bullish call spread before earnings: buying June 13 70 calls and selling June 13 80 calls. It estimates a net cost of $167 per spread across 14,999 contracts, or about $2.5M.",
+    "payoff_timeline": "a week to a month",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        68,
+        127
+      ],
+      "note": "Transcript identifies May 29 14:15:32, June 13 70C/80C, 14,999 contracts, $222 long leg, $55 short leg, and $2.5M net cost."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        165,
+        220
+      ],
+      "note": "Transcript says both legs were new opening trades and bullish."
+    }
+  ]
+}

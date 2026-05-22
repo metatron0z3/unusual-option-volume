@@ -1,0 +1,64 @@
+{
+  "source_folder": "CRWV-04-06-25",
+  "ticker": "APLD",
+  "underlying": "Applied Digital",
+  "trade_datetime": "2025-06-02T10:58:58",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "closing_trade",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 10,
+        "type": "call",
+        "symbol_text": "18 JUL 25 10 C"
+      },
+      "quantity_contracts": 5000,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": null
+    },
+    {
+      "role": "rolled_to_trade",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 12,
+        "type": "call",
+        "symbol_text": "18 JUL 25 12 C"
+      },
+      "quantity_contracts": 5000,
+      "price_per_share": 1.15,
+      "price_per_contract": 115,
+      "notional_value_usd": 575000
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "roll",
+      "opening",
+      "closing"
+    ],
+    "summary": "Although the source folder is named CRWV, the transcript discusses APLD. The video says the investor closed July 18 10 calls and rolled to July 18 12 calls, which are described as new opening bullish call buys.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        116,
+        137
+      ],
+      "note": "Transcript identifies June 2 10:58:58, July 18 10C and 12C, and 5,000 contracts."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        145,
+        203
+      ],
+      "note": "Transcript says the 10C was closed, 12C was opened, and value was $575K."
+    }
+  ]
+}

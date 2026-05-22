@@ -1,0 +1,71 @@
+{
+  "source_folder": "XYZ-08-07-2025",
+  "ticker": "XYZ",
+  "underlying": "Block Inc (Square / Cash App)",
+  "trade_datetime": "2025-07-07T13:07:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "rolled_from_trade",
+      "instrument": {
+        "expiration_date": "2025-07-18",
+        "strike": 45,
+        "type": "call",
+        "symbol_text": "18 JUL 25 45 C"
+      },
+      "quantity_contracts": 11000,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": null
+    },
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-09-19",
+        "strike": 70,
+        "type": "call",
+        "symbol_text": "19 SEP 25 70 C"
+      },
+      "quantity_contracts": 11000,
+      "price_per_share": 6.2,
+      "price_per_contract": 620,
+      "notional_value_usd": 6820000
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "roll",
+      "opening"
+    ],
+    "summary": "A wealthy investor rolled a bullish Block Inc position on July 7, 2025 at 1:07 PM: closing 11,000 July 18 $45 calls to lock profits and rolling into 11,000 September 19 $70 calls at $6.20 each = $6.82M. Break-even at expiration is $76 per share.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        0,
+        100
+      ],
+      "note": "Roll July 7 at 1:07 PM. Closing Jul 18 $45 calls, rolling into Sep 19 $70 calls. 11,000 contracts."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        100,
+        200
+      ],
+      "note": "Sep $70 calls at $6.20/share ($620/contract) = $6.82M total."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        200,
+        300
+      ],
+      "note": "Break-even $76 at expiration. Block Inc operates Square and Cash App."
+    }
+  ]
+}

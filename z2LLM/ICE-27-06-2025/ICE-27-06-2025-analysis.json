@@ -1,0 +1,57 @@
+{
+  "source_folder": "ICE-27-06-2025",
+  "ticker": "GEO",
+  "underlying": "GEO Group",
+  "trade_datetime": "2025-06-25T00:00:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-09-19",
+        "strike": 24,
+        "type": "call",
+        "symbol_text": "19 SEP 25 24 C"
+      },
+      "quantity_contracts": 7918,
+      "price_per_share": 2.29,
+      "price_per_contract": 229,
+      "notional_value_usd": 1813222
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "A wealthy investor bought 7,918 new September 19 $24 strike calls on GEO Group (a private prison and ICE detention facility operator) for approximately $1.8M on June 25, 2025. Open interest jumped from 25 to 7,943 contracts, confirming entirely new opening positions. Break-even at expiration is $26 per share.",
+    "payoff_timeline": "one to three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        0,
+        80
+      ],
+      "note": "Trade June 25. Sep 19 $24 calls on GEO Group. 7,918 contracts at $2.29/share."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        80,
+        160
+      ],
+      "note": "OI from 25 to 7,943 confirming 7,918 new opening contracts. Total ~$1.8M."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        160,
+        240
+      ],
+      "note": "Break-even at expiration $26. GEO operates ICE detention facilities."
+    }
+  ]
+}

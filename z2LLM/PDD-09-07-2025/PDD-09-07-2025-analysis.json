@@ -1,0 +1,57 @@
+{
+  "source_folder": "PDD-09-07-2025",
+  "ticker": "PDD",
+  "underlying": "PDD Holdings (Pinduoduo / Temu)",
+  "trade_datetime": "2025-07-08T09:57:00",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2025-08-22",
+        "strike": 110,
+        "type": "call",
+        "symbol_text": "22 AUG 25 110 C"
+      },
+      "quantity_contracts": 19994,
+      "price_per_share": 5.1,
+      "price_per_contract": 510,
+      "notional_value_usd": 10196940
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "opening"
+    ],
+    "summary": "A wealthy investor bought 19,994 August 22 $110 strike calls on PDD Holdings (parent of Temu and Pinduoduo) for $10M total on July 8, 2025 at 9:57\u20139:58 AM. Open interest was 0 prior, confirming entirely new opening contracts. Break-even at expiration is $115 per share.",
+    "payoff_timeline": "a week to a month",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        0,
+        80
+      ],
+      "note": "Trade July 8 at 9:57-9:58 AM. Aug 22 $110 calls. 19,994 contracts at $5.10/share."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        80,
+        160
+      ],
+      "note": "OI was 0 prior, confirming 19,994 entirely new opening contracts. Total $10M."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        160,
+        240
+      ],
+      "note": "Break-even $115. PDD operates Temu and Pinduoduo (Chinese e-commerce)."
+    }
+  ]
+}

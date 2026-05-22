@@ -1,0 +1,76 @@
+{
+  "source_folder": "AI-01-06-25",
+  "ticker": "AI",
+  "underlying": "C3.ai",
+  "trade_datetime": "2025-05-29T13:32:43",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "rolled_to_trade",
+      "instrument": {
+        "expiration_date": "2025-06-20",
+        "strike": 28,
+        "type": "call",
+        "symbol_text": "20 JUN 25 28 C"
+      },
+      "quantity_contracts": 38605,
+      "price_per_share": 2.23,
+      "price_per_contract": 223,
+      "notional_value_usd": 8608915
+    },
+    {
+      "role": "closing_trade",
+      "instrument": {
+        "expiration_date": "2025-06-20",
+        "strike": 22.5,
+        "type": "call",
+        "symbol_text": "20 JUN 25 22.5 C"
+      },
+      "quantity_contracts": 38605,
+      "price_per_share": 6.5,
+      "price_per_contract": 650,
+      "notional_value_usd": 25093250
+    },
+    {
+      "role": "prior_trade",
+      "instrument": {
+        "expiration_date": "2025-06-20",
+        "strike": 22.5,
+        "type": "call",
+        "symbol_text": "20 JUN 25 22.5 C"
+      },
+      "quantity_contracts": 40055,
+      "price_per_share": 2.49,
+      "price_per_contract": 249,
+      "notional_value_usd": 9973695
+    }
+  ],
+  "analysis": {
+    "trade_type": [
+      "bullish",
+      "roll",
+      "exit"
+    ],
+    "summary": "The video says the investor closed profitable June 20 22.5 calls and rolled into June 20 28 calls. The new 28 call position is described as the open bullish trade, funded by gains from the earlier position.",
+    "payoff_timeline": "a week to a month",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        68.08,
+        92.04
+      ],
+      "note": "Transcript identifies the May 29 13:32:43 trades in the June 20 28C and 22.5C."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [
+        298.6,
+        361.76
+      ],
+      "note": "Transcript says the 22.5C was closed and rolled into the 28C, with $8.6M value."
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "start": 0.0,
+    "end": 12.0,
+    "text": "We detected an unusual trade on ZIM integrated shipping services ticker symbol ZIM on the most recent trading day, June 6."
+  },
+  {
+    "start": 12.0,
+    "end": 29.0,
+    "text": "And so in this video, we will analyze this unusual option activity to find out if this wealthy investor is going bullish, long, and buying ZIM, expecting the stock to rise or bearish and selling, expecting the stock to drop lower."
+  },
+  {
+    "start": 29.0,
+    "end": 39.0,
+    "text": "Because as we all know, the rich have more access to exclusive research and information, including leaked insider information to make better smarter financial decisions."
+  },
+  {
+    "start": 39.0,
+    "end": 46.0,
+    "text": "This is how smart money always stays one step ahead before the rest of the market catches on."
+  },
+  {
+    "start": 46.0,
+    "end": 55.0,
+    "text": "And so without further ado, let's dive into our analysis so that our subscribers and members can profit from this deep knowledge too."
+  },
+  {
+    "start": 55.0,
+    "end": 69.0,
+    "text": "As we can see here on the options time and sales tape on June 6th at 9.58 at the 11th second mark, these October 17 options at the 22 strike call options were being traded."
+  },
+  {
+    "start": 69.0,
+    "end": 76.0,
+    "text": "A quantity of 4,000 contracts were being traded for price of 91 each."
+  },
+  {
+    "start": 76.0,
+    "end": 89.0,
+    "text": "Keep in mind that this is options prices and so we need to multiply by 100 since each options contract represents 100 shares of stock, or we can simply move the decimal to places to the right."
+  },
+  {
+    "start": 89.0,
+    "end": 97.0,
+    "text": "And so each contract costs 91 dollars. And since there was a total of 4,000 contracts, we multiply that out."
+  },
+  {
+    "start": 97.0,
+    "end": 109.0,
+    "text": "And we can see that the total trade cost was $364,000. But keep in mind, this trade is a higher risk trade in comparison to the trades that we share on our website."
+  },
+  {
+    "start": 109.0,
+    "end": 117.0,
+    "text": "And so if you want to get access to the lower risk trades with a higher probability of profit, then make sure to head over to our website."
+  },
+  {
+    "start": 117.0,
+    "end": 128.0,
+    "text": "We'll put a link at the top here where you can see exactly which stocks wealthy investors are trading on Wall Street and when they're doing it so that you can have the same opportunities as the rich."
+  },
+  {
+    "start": 128.0,
+    "end": 132.0,
+    "text": "Because if the rich get richer, why shouldn't you?"
+  },
+  {
+    "start": 132.0,
+    "end": 140.0,
+    "text": "Now with that said, even though this is a higher risk trade, we still took it, but we used position sizing to manage our risk."
+  },
+  {
+    "start": 140.0,
+    "end": 150.0,
+    "text": "As you can see here on the option chain for the October 17 options, at the 22 strike calls, we got into the same position here."
+  },
+  {
+    "start": 150.0,
+    "end": 155.0,
+    "text": "POS stands for our position, and the green color means a buy position."
+  },
+  {
+    "start": 155.0,
+    "end": 165.0,
+    "text": "And take a look here at the open interest, 181 open contracts, much less than the 4,000 contracts that were being traded."
+  },
+  {
+    "start": 165.0,
+    "end": 178.0,
+    "text": "And so we know these were new opening trades because it would not be possible to close out of 189 contracts that were previously opened if 4,000 contracts were being traded."
+  },
+  {
+    "start": 179.0,
+    "end": 193.0,
+    "text": "And so based on our analysis of other variables and data sets, this wealthy investor bought these 22 strike calls for 91 dollars each as we had calculated and saw earlier on the options time in sales tape."
+  },
+  {
+    "start": 193.0,
+    "end": 203.0,
+    "text": "And so we follow that trade and you can see here when we analyze it on the risk profile profit loss graph, where the profit loss shows up here."
+  },
+  {
+    "start": 203.0,
+    "end": 212.0,
+    "text": "And the X-axis represents the share price of the stock, which is currently trading over here, and the Y-axis represents the profit or loss."
+  },
+  {
+    "start": 212.0,
+    "end": 214.0,
+    "text": "Note the zero break even line here."
+  },
+  {
+    "start": 214.0,
+    "end": 226.0,
+    "text": "And so when the purple line, which represents the current date and the blue line, which represents the options expiration date, are trading below the zero break even line, this trade becomes more negative loss."
+  },
+  {
+    "start": 227.0,
+    "end": 239.0,
+    "text": "And if the trades above it as the share price goes up, this trade becomes more positive, more profitable because it's going long bullish on Zimstock and we can confirm it on the Greeks."
+  },
+  {
+    "start": 239.0,
+    "end": 252.0,
+    "text": "We can see here that we have a positive delta trade, but keep in mind the risk with this trade, we have a negative theta, which means that as time goes on, this trade loses value due to time decay."
+  },
+  {
+    "start": 252.0,
+    "end": 260.0,
+    "text": "And that is why you can see here the purple line drops down lower to the blue line as we approach the options expiration date."
+  },
+  {
+    "start": 260.0,
+    "end": 269.0,
+    "text": "And because of this, we can see here the break even on this trade where it meets with the zero break even line shifts higher as time goes on."
+  },
+  {
+    "start": 269.0,
+    "end": 286.0,
+    "text": "And so you can see here that even though the call options that we bought have a strike price of $22, the stock needs to trade above $22 and 91 cents per share for this trade to be profitable at expiration."
+  },
+  {
+    "start": 287.0,
+    "end": 297.0,
+    "text": "And because of this risk, along with other factors, we only took a small position in this trade, we don't invest a lot of capital into these higher risk trades."
+  },
+  {
+    "start": 297.0,
+    "end": 306.0,
+    "text": "Instead, we focus most of our capital on the lower risk higher probability of profit trades, the kind of trades we share on our website."
+  },
+  {
+    "start": 306.0,
+    "end": 314.0,
+    "text": "If you're interested in those, we'll put a link to our website up here where you can also learn more strategies to increase your profits."
+  },
+  {
+    "start": 314.0,
+    "end": 321.0,
+    "text": "Let us know in the comments below. Do you think Zimstock will move higher? Or do you think it will crash down lower?"
+  },
+  {
+    "start": 321.0,
+    "end": 330.0,
+    "text": "As always, please like, subscribe, and until next time, let's keep tracking the trades of the rich so everyday investors can profit too."
+  },
+  {
+    "start": 330.0,
+    "end": 333.0,
+    "text": "Take care and have a wonderful day."
+  }
+]

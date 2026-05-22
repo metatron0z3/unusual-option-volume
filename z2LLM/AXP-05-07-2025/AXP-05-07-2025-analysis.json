@@ -1,0 +1,71 @@
+{
+  "source_folder": "AXP-05-07-2025",
+  "ticker": "AXP",
+  "underlying": "American Express",
+  "trade_datetime": "2025-07-02T13:32:04",
+  "timezone": null,
+  "trades": [
+    {
+      "role": "rolled_from_trade",
+      "instrument": {
+        "expiration_date": "2026-12-18",
+        "strike": 350,
+        "type": "call",
+        "symbol_text": "18 DEC 26 350 C"
+      },
+      "quantity_contracts": null,
+      "price_per_share": null,
+      "price_per_contract": null,
+      "notional_value_usd": null
+    },
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2027-01-15",
+        "strike": 480,
+        "type": "call",
+        "symbol_text": "15 JAN 27 480 C"
+      },
+      "quantity_contracts": 43000,
+      "price_per_share": 7.90,
+      "price_per_contract": 790,
+      "notional_value_usd": 33970000
+    },
+    {
+      "role": "primary_open_trade",
+      "instrument": {
+        "expiration_date": "2027-01-15",
+        "strike": 480,
+        "type": "call",
+        "symbol_text": "15 JAN 27 480 C"
+      },
+      "quantity_contracts": 4478,
+      "price_per_share": 9.00,
+      "price_per_contract": 900,
+      "notional_value_usd": 4030200
+    }
+  ],
+  "analysis": {
+    "trade_type": ["bullish", "roll", "opening"],
+    "summary": "A wealthy investor rolled a prior bullish AXP position — closing December 2026 350 calls to lock profits — and redeployed $37M into January 2027 480 calls across two tranches: 43,000 contracts on June 30 at $790 each, then 4,478 more on July 2 at $900 each. The roll extends bullish exposure at a higher strike ahead of AXP earnings on July 18, 2025.",
+    "payoff_timeline": "longer than three months",
+    "confidence": "high"
+  },
+  "evidence": [
+    {
+      "source": "transcript",
+      "time_range_seconds": [78.96, 97.92],
+      "note": "Trade detected July 2 at 1:32:04 PM. Instruments: Jan 15 2027 480 calls and Dec 18 2026 350 calls."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [278.8, 298.72],
+      "note": "First tranche: 43,000 contracts x $790 = $33M. Second tranche: 4,478 x $900 = $4M. Total $37M."
+    },
+    {
+      "source": "transcript",
+      "time_range_seconds": [319.52, 364.56],
+      "note": "Confirms roll structure: Dec 2026 350 calls closed to lock profits, proceeds rolled into Jan 2027 480 calls."
+    }
+  ]
+}
