@@ -1,0 +1,522 @@
+[
+  {
+    "start": 0.0,
+    "end": 10.04,
+    "text": "We detected an unusual trade worth $1.2 million on Petrobras stock ticker symbol PBR."
+  },
+  {
+    "start": 10.04,
+    "end": 12.64,
+    "text": "But here's what makes it even more interesting."
+  },
+  {
+    "start": 12.64,
+    "end": 21.84,
+    "text": "This trade happened on the class A shares ticker symbol PBR slash A or dot A depending on"
+  },
+  {
+    "start": 21.84,
+    "end": 23.24,
+    "text": "your platform."
+  },
+  {
+    "start": 23.24,
+    "end": 28.16,
+    "text": "So in this video, we'll break down this unusual option activity to figure out whether"
+  },
+  {
+    "start": 28.16,
+    "end": 33.92,
+    "text": "this wealthy investor is going bullish and buying, expecting the stock to move higher,"
+  },
+  {
+    "start": 33.92,
+    "end": 37.56,
+    "text": "or bearish and selling, expecting it to drop lower."
+  },
+  {
+    "start": 37.56,
+    "end": 42.84,
+    "text": "Because as we all know, the rich have more access to exclusive research and information,"
+  },
+  {
+    "start": 42.84,
+    "end": 49.04,
+    "text": "sometimes even leaked insider information, giving them an edge to make better, smarter,"
+  },
+  {
+    "start": 49.04,
+    "end": 50.72,
+    "text": "financial decisions."
+  },
+  {
+    "start": 50.72,
+    "end": 55.92,
+    "text": "This is how smart money always stays one step ahead, well before the rest of the market"
+  },
+  {
+    "start": 55.92,
+    "end": 57.2,
+    "text": "catches on."
+  },
+  {
+    "start": 57.2,
+    "end": 59.56,
+    "text": "No wonder the rich get richer."
+  },
+  {
+    "start": 59.56,
+    "end": 64.88,
+    "text": "And so to level the playing field, let's dive into the unusual option activity to gain"
+  },
+  {
+    "start": 64.88,
+    "end": 70.72,
+    "text": "insights from the rich so that our subscribers and members can profit from this deep knowledge"
+  },
+  {
+    "start": 70.72,
+    "end": 71.88,
+    "text": "too."
+  },
+  {
+    "start": 71.88,
+    "end": 77.76,
+    "text": "As we can see here on the options time and sales tape, the most unusual trade happened"
+  },
+  {
+    "start": 77.76,
+    "end": 81.76,
+    "text": "on August 22nd at around 10 a.m."
+  },
+  {
+    "start": 81.76,
+    "end": 90.2,
+    "text": "A series of trades all targeting these December 19 options at the 12.5 strike calls."
+  },
+  {
+    "start": 90.2,
+    "end": 95.88,
+    "text": "Thousands of contracts were being traded multiple times and they were also being traded at"
+  },
+  {
+    "start": 95.88,
+    "end": 100.08,
+    "text": "the same price, point 20 per contract."
+  },
+  {
+    "start": 100.08,
+    "end": 105.64,
+    "text": "Now remember that option prices are shown here and each options contract controls 100 shares"
+  },
+  {
+    "start": 105.64,
+    "end": 106.84,
+    "text": "of stock."
+  },
+  {
+    "start": 106.84,
+    "end": 112.72,
+    "text": "And so to get the dollar value, we multiply by 100 or simply move to decimal two places"
+  },
+  {
+    "start": 112.72,
+    "end": 114.08,
+    "text": "to the right."
+  },
+  {
+    "start": 114.08,
+    "end": 118.16,
+    "text": "That means each contract costs 20 dollars."
+  },
+  {
+    "start": 118.16,
+    "end": 122.9,
+    "text": "And so to calculate the total cost, this wealthy investor spent, we multiplied the price"
+  },
+  {
+    "start": 122.9,
+    "end": 126.76,
+    "text": "per contract by the total number of contracts traded."
+  },
+  {
+    "start": 126.76,
+    "end": 129.76,
+    "text": "And so how many contracts did they trade?"
+  },
+  {
+    "start": 129.76,
+    "end": 136.8,
+    "text": "Well, let's check the option chain for these December 19 options at the 12.5 strike"
+  },
+  {
+    "start": 137.08,
+    "end": 138.48,
+    "text": "calls."
+  },
+  {
+    "start": 138.48,
+    "end": 147.68,
+    "text": "And we can see that 66,294 contracts were traded, spiking the volume significantly higher"
+  },
+  {
+    "start": 147.68,
+    "end": 156.44,
+    "text": "than the existing open interest of just 1,946 open contracts, which tells us these were"
+  },
+  {
+    "start": 156.44,
+    "end": 161.84,
+    "text": "mostly new contracts being opened, not existing ones being closed."
+  },
+  {
+    "start": 161.84,
+    "end": 167.36,
+    "text": "We always take this extra step to verify the data at a deeper level because many other"
+  },
+  {
+    "start": 167.36,
+    "end": 169.92,
+    "text": "websites and scanners don't."
+  },
+  {
+    "start": 169.92,
+    "end": 176.44,
+    "text": "They simply report all high volume unusual trades without filtering out closing trades,"
+  },
+  {
+    "start": 176.44,
+    "end": 182.04,
+    "text": "which leads to wrong results and losses for those following unusual option activity."
+  },
+  {
+    "start": 182.04,
+    "end": 188.2,
+    "text": "And that is why our deeper analysis gives us more winning trades than other websites."
+  },
+  {
+    "start": 188.2,
+    "end": 194.32,
+    "text": "And in this case, it confirmed that this wealthy investor was opening new contracts because"
+  },
+  {
+    "start": 194.32,
+    "end": 202.76,
+    "text": "it would not be possible to close out 66,000 contracts if only 1,000 were opened previously."
+  },
+  {
+    "start": 202.76,
+    "end": 207.84,
+    "text": "At most, 1,946 contracts could have been closed."
+  },
+  {
+    "start": 207.84,
+    "end": 213.36,
+    "text": "So to make sure we don't overestimate the cost of this unusual trade, we take the volume"
+  },
+  {
+    "start": 213.36,
+    "end": 224.04,
+    "text": "of contracts traded 66,294 and subtract the 1,946 contracts previously opened, which"
+  },
+  {
+    "start": 224.04,
+    "end": 230.08,
+    "text": "equals 64,348 new contracts opened."
+  },
+  {
+    "start": 230.08,
+    "end": 234.84,
+    "text": "Next, we multiply this number of contracts by $20."
+  },
+  {
+    "start": 234.84,
+    "end": 239.04,
+    "text": "The price we saw earlier on the options time in sales tape."
+  },
+  {
+    "start": 239.04,
+    "end": 248.28,
+    "text": "In this equals a total trade size of approximately $1.2 million for this unusual option activity."
+  },
+  {
+    "start": 248.28,
+    "end": 254.24,
+    "text": "But keep in mind, just because a trade is large does not necessarily mean it has a high probability"
+  },
+  {
+    "start": 254.24,
+    "end": 255.64,
+    "text": "of success."
+  },
+  {
+    "start": 255.64,
+    "end": 261.16,
+    "text": "In fact, this one carries more risk than the smaller, more selective trades we share on"
+  },
+  {
+    "start": 261.16,
+    "end": 262.52,
+    "text": "our website."
+  },
+  {
+    "start": 262.52,
+    "end": 268.6,
+    "text": "And so if you want to get access to the lower risk trades with a higher probability of profit,"
+  },
+  {
+    "start": 268.6,
+    "end": 270.16,
+    "text": "then go to our website."
+  },
+  {
+    "start": 270.16,
+    "end": 272.04,
+    "text": "We'll put a link up here."
+  },
+  {
+    "start": 272.04,
+    "end": 278.08,
+    "text": "Keep in mind that our members get early access to trades like this before anyone else, even"
+  },
+  {
+    "start": 278.08,
+    "end": 280.56,
+    "text": "before we share them publicly."
+  },
+  {
+    "start": 280.56,
+    "end": 285.48,
+    "text": "And if you join the membership through our website, instead of YouTube, you'll also receive"
+  },
+  {
+    "start": 285.48,
+    "end": 291.28,
+    "text": "additional trade alerts by email, giving you even more ways to profit."
+  },
+  {
+    "start": 291.28,
+    "end": 296.08,
+    "text": "So if you're tired of being late and want more time to act on these opportunities, just"
+  },
+  {
+    "start": 296.08,
+    "end": 301.64,
+    "text": "head over to our website where you can see in real time when and which stocks wealthy"
+  },
+  {
+    "start": 301.64,
+    "end": 306.74,
+    "text": "investors are trading on Wall Street so that you can have the same opportunities as the"
+  },
+  {
+    "start": 306.74,
+    "end": 307.98,
+    "text": "rich."
+  },
+  {
+    "start": 307.98,
+    "end": 311.96,
+    "text": "Because if the rich get richer, why shouldn't you?"
+  },
+  {
+    "start": 311.96,
+    "end": 317.44,
+    "text": "With that said, even though the trade carries higher risk, we still took it, but we used"
+  },
+  {
+    "start": 317.44,
+    "end": 320.64,
+    "text": "position sizing to manage our risk."
+  },
+  {
+    "start": 320.64,
+    "end": 327.12,
+    "text": "As you can see here, we also bought these 12.5 strike calls and got into the same position"
+  },
+  {
+    "start": 327.12,
+    "end": 334.52,
+    "text": "marked as POS, which stands for our position and the green color indicates a buy position."
+  },
+  {
+    "start": 334.52,
+    "end": 339.4,
+    "text": "Because based on our deep research across multiple variables and data sets, this wealthy"
+  },
+  {
+    "start": 339.4,
+    "end": 347.28,
+    "text": "investor bought these 12.5 strike calls for $20 each, the same price as we saw earlier"
+  },
+  {
+    "start": 347.28,
+    "end": 349.92,
+    "text": "on the auction's time and sales tape."
+  },
+  {
+    "start": 349.92,
+    "end": 355.4,
+    "text": "And so when we analyze this trade, you can see here on the risk profile graph where the"
+  },
+  {
+    "start": 355.4,
+    "end": 361.78,
+    "text": "profit or loss shows up here and the x-axis represents the share price of the stock, which"
+  },
+  {
+    "start": 361.78,
+    "end": 364.0,
+    "text": "is currently trading over here."
+  },
+  {
+    "start": 364.0,
+    "end": 369.76,
+    "text": "And the y-axis represents the amount of profit or loss, note the zero break even line over"
+  },
+  {
+    "start": 369.76,
+    "end": 370.96,
+    "text": "here."
+  },
+  {
+    "start": 370.96,
+    "end": 375.56,
+    "text": "And so when the purple line which represents the current date and the blue line which"
+  },
+  {
+    "start": 375.56,
+    "end": 381.44,
+    "text": "represents the options expiration date, are trading below the zero break even line as the"
+  },
+  {
+    "start": 381.44,
+    "end": 387.12,
+    "text": "share price goes down, this trade becomes more negative, more loss."
+  },
+  {
+    "start": 387.12,
+    "end": 393.08,
+    "text": "And as the share price goes up, this trade becomes more positive, more profitable."
+  },
+  {
+    "start": 393.08,
+    "end": 397.24,
+    "text": "Because it's going long bullish on Petrobras stock."
+  },
+  {
+    "start": 397.24,
+    "end": 403.44,
+    "text": "We can also confirm that by checking the options Greeks, this trade has a positive delta,"
+  },
+  {
+    "start": 403.44,
+    "end": 406.36,
+    "text": "which means it's positioned long and bullish."
+  },
+  {
+    "start": 406.36,
+    "end": 411.52,
+    "text": "If it was a short bearish trade, we would see a negative delta instead."
+  },
+  {
+    "start": 411.52,
+    "end": 416.6,
+    "text": "But keep in mind the risk with this trade, it has a negative theta, which means it loses"
+  },
+  {
+    "start": 416.6,
+    "end": 419.92,
+    "text": "value over time due to time decay."
+  },
+  {
+    "start": 419.92,
+    "end": 425.36,
+    "text": "And that is why you can see here, the purple line drops down lower to the blue line as"
+  },
+  {
+    "start": 425.36,
+    "end": 428.56,
+    "text": "we approach the options expiration date."
+  },
+  {
+    "start": 428.56,
+    "end": 434.16,
+    "text": "Since these options lose value through time, the break even on this trade moves higher"
+  },
+  {
+    "start": 434.16,
+    "end": 435.88,
+    "text": "as time goes on."
+  },
+  {
+    "start": 435.88,
+    "end": 443.6,
+    "text": "And so you can see here, even though the call options we bought have a strike price of $12.50,"
+  },
+  {
+    "start": 443.6,
+    "end": 453.04,
+    "text": "the stock needs to trade above $12.70 per share for this trade to be profitable at expiration."
+  },
+  {
+    "start": 453.04,
+    "end": 458.12,
+    "text": "Because of this added risk, along with other factors, we only took a small position in"
+  },
+  {
+    "start": 458.12,
+    "end": 459.32,
+    "text": "this trade."
+  },
+  {
+    "start": 459.32,
+    "end": 464.04,
+    "text": "We don't invest a lot of capital into these higher risk trades."
+  },
+  {
+    "start": 464.04,
+    "end": 470.04,
+    "text": "Instead, we focus most of our capital on lower risk higher probability of profit trades."
+  },
+  {
+    "start": 470.04,
+    "end": 472.68,
+    "text": "The kind of trades we share on our website."
+  },
+  {
+    "start": 472.68,
+    "end": 477.44,
+    "text": "We'll put a link to our website here, where you can also learn more strategies to increase"
+  },
+  {
+    "start": 477.44,
+    "end": 479.08,
+    "text": "your profits."
+  },
+  {
+    "start": 479.08,
+    "end": 480.72,
+    "text": "Let us know in the comments."
+  },
+  {
+    "start": 480.72,
+    "end": 484.8,
+    "text": "Do you think Petrobras stock will move higher or drop lower?"
+  },
+  {
+    "start": 484.8,
+    "end": 489.84,
+    "text": "As always, please like, subscribe, and until next time, let's keep tracking the trades"
+  },
+  {
+    "start": 489.84,
+    "end": 493.64,
+    "text": "of the rich so everyday investors can profit too."
+  },
+  {
+    "start": 493.64,
+    "end": 496.56,
+    "text": "Take care and have a wonderful day."
+  }
+]

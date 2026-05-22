@@ -1,0 +1,4453 @@
+{
+  "AAPL-08-08-2025": {
+    "source_folder": "AAPL-08-08-2025",
+    "ticker": "AAPL",
+    "underlying": "Apple",
+    "trade_datetime": "2025-08-07T13:04:05",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2026-02-20",
+          "strike": 230,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 4500,
+        "price_per_share": 13.35,
+        "price_per_contract": 1335,
+        "notional_value_usd": 6007500
+      },
+      {
+        "role": "hedge",
+        "instrument": {
+          "expiration_date": "2026-02-20",
+          "strike": 320,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 4500,
+        "price_per_share": 13.35,
+        "price_per_contract": 1335,
+        "notional_value_usd": 6007500
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2026-02-20 230 calls and 2026-02-20 320 calls for AAPL.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          86.18,
+          156.7
+        ],
+        "note": "doing with their money. And so, to level the playing field, let's dive into the unusual option activity to gain insights from the rich so that our subscribers and members can profit from this deep knowledge too. As we ca"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          330.34,
+          394.62
+        ],
+        "note": "closing a previous trade. We can start by looking at the current open interest for both of these options, 4,681 open contracts and 5,307 open contracts. And so if this wealthy investor opened new trades, then the open in"
+      }
+    ]
+  },
+  "ALIT-03-09-2025": {
+    "source_folder": "ALIT-03-09-2025",
+    "ticker": "ALIT",
+    "underlying": null,
+    "trade_datetime": "2025-09-02T13:42:22",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2026-01-16",
+          "strike": 4,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 21935,
+        "price_per_share": 0.5,
+        "price_per_contract": 50,
+        "notional_value_usd": 1096750
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2026-01-16 4 calls for ALIT.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          99.36,
+          138.32
+        ],
+        "note": "the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here on the options time in sales tape, the most unusual trades happened on September 2nd at 1.42pm at the 22nd mark for"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          174.72,
+          297.76
+        ],
+        "note": "That's why we always take a closer look at the data to improve the accuracy of our analysis. So let's check how many open contracts existed before this unusual trade was made. This is the historical data from September 2"
+      }
+    ]
+  },
+  "ANET-01-08-2025": {
+    "source_folder": "ANET-01-08-2025",
+    "ticker": "ANET",
+    "underlying": null,
+    "trade_datetime": "2025-07-30T10:36:31",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-11-21",
+          "strike": 125,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 5471,
+        "price_per_share": 3.7,
+        "price_per_contract": 370,
+        "notional_value_usd": 2024270
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-11-21",
+          "strike": 140,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 5471,
+        "price_per_share": 3.7,
+        "price_per_contract": 370,
+        "notional_value_usd": 2024270
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-11-21 125 calls and 2025-11-21 140 calls for ANET.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          445.84,
+          484.32
+        ],
+        "note": "while still keeping risk under control. As we can see here, on the options time in sales tape, unusual option activity happened on July 30th at 1036 AM at the 31st mark for these November 21st options at the 140 strike c"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          50.88,
+          98.48
+        ],
+        "note": "Now if you've been following our channel, you'll remember that we went long bullish on this day, June 11th, after detecting an unusual trade by a wealthy investor when the stock was still under $100 per share, and ever s"
+      }
+    ]
+  },
+  "ATYR-04-08-2025": {
+    "source_folder": "ATYR-04-08-2025",
+    "ticker": "ATYR",
+    "underlying": null,
+    "trade_datetime": "2025-08-04T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 5,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 14000,
+        "price_per_share": 100,
+        "price_per_contract": 10000,
+        "notional_value_usd": 140000000
+      },
+      {
+        "role": "hedge",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 12,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 14000,
+        "price_per_share": 100,
+        "price_per_contract": 10000,
+        "notional_value_usd": 140000000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish"
+      ],
+      "summary": "The transcript describes bullish activity in 2025-09-19 5 calls and 2025-09-19 12 calls for ATYR.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          49.92,
+          84.32
+        ],
+        "note": "members can profit from this deep knowledge too. As we can see here on the options time and sales tape, on August 1st, we have multiple trades happening for these same options that expire September 19th at the five strik"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          89.96,
+          118.04
+        ],
+        "note": "So that is a total of 14,000 contracts for each of these trades. So we have a price here of 250 for the five strike calls and we have a price of 100 for the 12 strike calls that they sold. Which means that each of these "
+      }
+    ]
+  },
+  "AXP-05-07-2025": {
+    "source_folder": "AXP-05-07-2025",
+    "ticker": "AXP",
+    "underlying": "American Express",
+    "trade_datetime": "2025-07-02T13:32:04",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2027-01-15",
+          "strike": 480,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": null,
+        "price_per_contract": null,
+        "notional_value_usd": null
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2026-12-18",
+          "strike": 350,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": null,
+        "price_per_contract": null,
+        "notional_value_usd": null
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2026-01-15",
+          "strike": 480,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": null,
+        "price_per_contract": null,
+        "notional_value_usd": null
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2027-01-15",
+          "strike": 350,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": null,
+        "price_per_contract": null,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2027-01-15 480 calls and 2026-12-18 350 calls and 2026-01-15 480 calls and 2027-01-15 350 calls for AXP.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          66.08,
+          150.08
+        ],
+        "note": "to gain insights from the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here on the options time and sales tape, the most unusual trades happened on July 2nd at 1.32 p.m."
+      }
+    ]
+  },
+  "BB-24-06-2025": {
+    "source_folder": "BB-24-06-2025",
+    "ticker": "BB",
+    "underlying": null,
+    "trade_datetime": "2025-06-24T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-12-19",
+          "strike": 6,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 10000,
+        "price_per_share": 0.31,
+        "price_per_contract": 31,
+        "notional_value_usd": 310000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-12-19 6 calls for BB.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          49.8,
+          118.16
+        ],
+        "note": "members can profit from this deep knowledge too. As we can see here on the options time and sales tape, at about 133 pm, we had these December 19 options at the six strike calls being traded. We can see here 4,000 contra"
+      }
+    ]
+  },
+  "BBWI-03-08-2025": {
+    "source_folder": "BBWI-03-08-2025",
+    "ticker": "BBWI",
+    "underlying": "BATH and BODYWORKS",
+    "trade_datetime": "2025-08-03T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-12",
+          "strike": 30,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 1.35,
+        "price_per_contract": 135,
+        "notional_value_usd": null
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-12",
+          "strike": 26,
+          "type": "put",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 1.35,
+        "price_per_contract": 135,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bearish",
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bearish, bullish, closing, opening activity in 2025-09-12 30 calls and 2025-09-12 26 puts for BBWI.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          420.22,
+          527.54
+        ],
+        "note": "this trade is higher risk, we still took it, but we used position sizing in a slightly different strategy to manage our risk. And so if we go back to the options time in sales tape, for these September 12 options, we bou"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          96.3,
+          125.46
+        ],
+        "note": "12.04 PM and 10.46 AM, a series of trades all targeting the September 12th options at the 30 strike calls and the 26 strike puts. Many contracts were being traded for these same options. But what does it all mean? Is thi"
+      }
+    ]
+  },
+  "BHVN-18-09-2025": {
+    "source_folder": "BHVN-18-09-2025",
+    "ticker": "BHVN",
+    "underlying": null,
+    "trade_datetime": "2025-09-18T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "hedge",
+        "instrument": {
+          "expiration_date": "2026-01-16",
+          "strike": 40,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 4000,
+        "price_per_share": 340,
+        "price_per_contract": 34000,
+        "notional_value_usd": 136000000
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2026-01-16",
+          "strike": 20,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 4000,
+        "price_per_share": 340,
+        "price_per_contract": 34000,
+        "notional_value_usd": 136000000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2026-01-16 40 calls and 2026-01-16 20 calls for BHVN.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          83.36,
+          116.08
+        ],
+        "note": "You wonder the rich get richer. And so to level the playing field, let's dive into the unusual option activity to gain insights from the rich so that our subscribers and members can profit from this deep knowledge too. A"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          291.24,
+          507.68
+        ],
+        "note": "So maybe it's not the right time for us to jump in. On the flip side, if a wealthy investor is opening new contracts, it could signal an opportunity for us to start a new trade. This data is very important to confirm bec"
+      }
+    ]
+  },
+  "BIDU-22-09-2025": {
+    "source_folder": "How Smart Money Made 295% Profit as Options Expired at Stock Highs-22-09-2025-audio-22-05-2026",
+    "ticker": "BIDU",
+    "underlying": "Baidu",
+    "trade_datetime": "2025-09-22T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 80,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 5,
+        "price_per_contract": 500,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish"
+      ],
+      "summary": "The transcript describes bullish activity in 2025-09-19 80 calls for BIDU.",
+      "payoff_timeline": "less than a week",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          13.84,
+          39.2
+        ],
+        "note": "And so, if you've been following our work or subscribed to our channel, you'll know that on this day, May 7th, we detected an unusual trade placed by a wealthy investor. This was the video that we shared on our channel a"
+      }
+    ]
+  },
+  "BILL-10-09-2025": {
+    "source_folder": "BILL-10-09-2025",
+    "ticker": "BILL",
+    "underlying": null,
+    "trade_datetime": "2025-09-10T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 47.5,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 8735,
+        "price_per_share": 1.85,
+        "price_per_contract": 185,
+        "notional_value_usd": 1615975
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 60,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 8735,
+        "price_per_share": 1.85,
+        "price_per_contract": 185,
+        "notional_value_usd": 1615975
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 65,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 8735,
+        "price_per_share": 1.85,
+        "price_per_contract": 185,
+        "notional_value_usd": 1615975
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 55,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 8735,
+        "price_per_share": 1.85,
+        "price_per_contract": 185,
+        "notional_value_usd": 1615975
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "roll",
+        "closing",
+        "opening",
+        "bullish"
+      ],
+      "summary": "The transcript describes roll, closing, opening, bullish activity in 2025-10-17 47.5 calls and 2025-10-17 60 calls and 2025-10-17 65 calls and 2025-10-17 55 calls for BILL.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          413.4,
+          554.6
+        ],
+        "note": "that gives us more upside potential. As we can see here on the options time in sales tape, unusual option activity happened on September 5th at exactly 12 o'clock noon at the 32nd mark for these October 17 options at the"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          174.2,
+          256.32
+        ],
+        "note": "So let's take a closer look at our trade, the same one made by this wealthy investor. These October 17 options at the 47.5 strike calls and the 60 strike calls, a vertical call spread. At the time, this investor bought 1"
+      }
+    ]
+  },
+  "BMNR-31-07-2025": {
+    "source_folder": "BMNR-31-07-2025",
+    "ticker": "BMNR",
+    "underlying": "Bitmine Immersion Technology's",
+    "trade_datetime": "2025-07-29T13:39:31",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 35,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 14834,
+        "price_per_share": 2.84,
+        "price_per_contract": 284,
+        "notional_value_usd": 4212856
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 30,
+          "type": "put",
+          "symbol_text": null
+        },
+        "quantity_contracts": 14834,
+        "price_per_share": 2.84,
+        "price_per_contract": 284,
+        "notional_value_usd": 4212856
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-08-15 35 calls and 2025-08-15 30 puts for BMNR.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          66.16,
+          128.56
+        ],
+        "note": "No wonder the rich get richer. And so to level the playing field, let's dive into the unusual options activity to gain insights from the rich so that our subscribers and members can profit from this deep knowledge too. A"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          0,
+          45.84
+        ],
+        "note": "We detected an unusual trade worth $44 million on Bitmine Immersion Technology's stock, ticker symbol BMNR. This company focuses on immersion cooling technology for Bitcoin mining and high performance computing. But here"
+      }
+    ]
+  },
+  "BMNR-17-08-2025": {
+    "source_folder": "BMNR-17-08-2025-audio",
+    "ticker": "BMNR",
+    "underlying": "BitMind",
+    "trade_datetime": "2025-08-17T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 35,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 2.84,
+        "price_per_contract": 284,
+        "notional_value_usd": null
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 30,
+          "type": "put",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 2.84,
+        "price_per_contract": 284,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "roll",
+        "closing",
+        "opening",
+        "bullish"
+      ],
+      "summary": "The transcript describes roll, closing, opening, bullish activity in 2025-08-15 35 calls and 2025-08-15 30 puts for BMNR.",
+      "payoff_timeline": "less than a week",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          175.96,
+          212.52
+        ],
+        "note": "moved up to $41.89 per share. This same wealthy investor traded 14,000 contracts again, but this time rolled their options position to higher strike prices to the 45 strike calls and the 38 strike puts. Remember, their o"
+      }
+    ]
+  },
+  "BROS-06-08-2025": {
+    "source_folder": "BROS-06-08-2025",
+    "ticker": "BROS",
+    "underlying": "Dutch Bros.",
+    "trade_datetime": "2025-08-04T11:06:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-08-08",
+          "strike": 65,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 3302,
+        "price_per_share": 2.45,
+        "price_per_contract": 245,
+        "notional_value_usd": 808990
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "closing",
+        "bullish"
+      ],
+      "summary": "The transcript describes closing, bullish activity in 2025-08-08 65 calls for BROS.",
+      "payoff_timeline": "less than a week",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          54.04,
+          104.24
+        ],
+        "note": "can profit from this deep knowledge too. As we can see here on the options time in sales tape, on August 4 at 11.06 a.m. These August 8 options at the 65 strike calls were being traded, 3,302 contracts for price of 2.45 "
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          134.6,
+          193.12
+        ],
+        "note": "but we used position sizing to manage our risk. As you can see here on the option chain for the August 8 options at the 65 strike calls, we also got into the same position, POS stands for our position, and the green colo"
+      }
+    ]
+  },
+  "CNC-06-07-2025": {
+    "source_folder": "CNC-06-07-2025",
+    "ticker": "CNC",
+    "underlying": null,
+    "trade_datetime": "2025-07-06T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2027-01-15",
+          "strike": 25,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 40000,
+        "price_per_share": 14.4,
+        "price_per_contract": 1440,
+        "notional_value_usd": 57600000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "closing",
+        "opening",
+        "bullish"
+      ],
+      "summary": "The transcript describes closing, opening, bullish activity in 2027-01-15 25 calls for CNC.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          196.28,
+          234.44
+        ],
+        "note": "As you can see here, the volume, spite, significantly, up to 40,000 contracts. And so to estimate the size of this unusual trade, we multiply the 40,000 contracts by the price shown earlier on the options time and sales "
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          285.4,
+          379.26
+        ],
+        "note": "position sizing to manage our risk. As you can see here, at the 25 strike calls, since this was a new opening trade, we also traded these call options and got into the same position here, marked as POS, which stands for "
+      }
+    ]
+  },
+  "CX-23-07-2025": {
+    "source_folder": "CX-23-07-2025",
+    "ticker": "CX",
+    "underlying": "SEMEX",
+    "trade_datetime": "2025-07-23T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2026-01-16",
+          "strike": 9,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 0.55,
+        "price_per_contract": 55,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2026-01-16 9 calls for CX.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          68.72,
+          200.24
+        ],
+        "note": "our analysis to gain insights from the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here on the options time and sales tape, when we scroll down, we can see more of thes"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          0,
+          41.2
+        ],
+        "note": "In the final hour before the market closed, we detected an unusual trade worth $3.3 million on SEMEX stock, ticker symbol CX. But here's what makes this even more interesting. SEMEX is scheduled to report earnings tomorr"
+      }
+    ]
+  },
+  "DT-08-07-2025": {
+    "source_folder": "DT-08-07-2025",
+    "ticker": "DT",
+    "underlying": "Diner Trace",
+    "trade_datetime": "2025-07-08T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 52.5,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 5.9,
+        "price_per_contract": 590,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-08-15 52.5 calls for DT.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          61.12,
+          102.12
+        ],
+        "note": "the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here on the options time and sales tape, when we scroll down, we can see more of these unusual trades being executed aft"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          0,
+          35.6
+        ],
+        "note": "In the final hour before the market closed, we detected an unusual trade worth 5.9 million dollars on Diner Trace stock ticker symbol DT. But here's what makes this even more interesting. This unusual option activity hap"
+      }
+    ]
+  },
+  "EQX-13-08-2025": {
+    "source_folder": "EQX-13-08-2025",
+    "ticker": "EQX",
+    "underlying": null,
+    "trade_datetime": "2025-10-17T15:59:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 7.5,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 74856,
+        "price_per_share": 0.35,
+        "price_per_contract": 35,
+        "notional_value_usd": 2619960
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-10-17 7.5 calls for EQX.",
+      "payoff_timeline": "less than a week",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          70.16,
+          107.12
+        ],
+        "note": "the rich so that our subscribers and members can profit from this deep knowledge, too. As we can see here, on the options time and sales tape, there were unusual trades on August 12, throughout the day, around 12 p.m. an"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          144.92,
+          223.44
+        ],
+        "note": "That's why we always take a closer look at the data to improve the accuracy of our analysis. So let's check how many open contracts existed before this unusual trade was made. This is the historical data from August 11, "
+      }
+    ]
+  },
+  "ETH-28-07-2025": {
+    "source_folder": "ETH-28-07-2025",
+    "ticker": "ETH",
+    "underlying": "SBET",
+    "trade_datetime": "2025-07-28T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2026-01-16",
+          "strike": 24,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 2052,
+        "price_per_share": 8.6,
+        "price_per_contract": 860,
+        "notional_value_usd": 1764720
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2026-01-16 24 calls for ETH.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          96.76,
+          152.6
+        ],
+        "note": "the rich, so that our subscribers and members can profit from this deep knowledge too. As we can see here, on the options time in sales tape, the most unusual trade happened on July 25th at around 10 a.m. for these Janua"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          270.36,
+          302.48
+        ],
+        "note": "Well, notice how the volume of contracts spiked up, reaching 4,000 contracts, that's significantly higher than the existing open interest of just 349 open contracts, which tells us these were new contracts being opened, "
+      }
+    ]
+  },
+  "EXPE-13-07-2025": {
+    "source_folder": "EXPE-13-07-2025",
+    "ticker": "EXPE",
+    "underlying": "Expedia",
+    "trade_datetime": "2025-07-13T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2026-01-16",
+          "strike": 185,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 22.35,
+        "price_per_contract": 2235,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, opening activity in 2026-01-16 185 calls for EXPE.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          222.5,
+          253.94
+        ],
+        "note": "opened. And now we can calculate the cost of this unusual trade by multiplying the total number of new contracts by the price we saw earlier on the options time in sales tape of $2,235 per contract. And this equals a tot"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          128.18,
+          200.9
+        ],
+        "note": "to the right. That means each contract costs $2,235. And so to calculate the total cost this wealthy investor spent, we multiplied the price per contract by the total number of contracts traded. And so how many contracts"
+      }
+    ]
+  },
+  "FTAI-11-07-2025": {
+    "source_folder": "FTAI-11-07-2025",
+    "ticker": "FTAI",
+    "underlying": "FTI aviation",
+    "trade_datetime": "2025-07-09T14:38:21",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 120,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 6250,
+        "price_per_share": null,
+        "price_per_contract": null,
+        "notional_value_usd": null
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 95,
+          "type": "put",
+          "symbol_text": null
+        },
+        "quantity_contracts": 6250,
+        "price_per_share": null,
+        "price_per_contract": null,
+        "notional_value_usd": null
+      },
+      {
+        "role": "hedge",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 135,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 6250,
+        "price_per_share": null,
+        "price_per_contract": null,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "closing",
+        "opening",
+        "bullish"
+      ],
+      "summary": "The transcript describes closing, opening, bullish activity in 2025-08-15 120 calls and 2025-08-15 95 puts and 2025-08-15 135 calls for FTAI.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          75.16,
+          139.84
+        ],
+        "note": "No wonder the rich get richer. And so to level the playing field, let's dive into the unusual option activity to gain insights from the rich so that our subscribers and members can profit from this deep knowledge too. As"
+      }
+    ]
+  },
+  "FTNT-03-08-2025": {
+    "source_folder": "FTNT-03-08-2025",
+    "ticker": "FTNT",
+    "underlying": "Fortinet",
+    "trade_datetime": "2025-08-01T13:49:22",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 95,
+          "type": "put",
+          "symbol_text": null
+        },
+        "quantity_contracts": 7000,
+        "price_per_share": 4.95,
+        "price_per_contract": 495,
+        "notional_value_usd": 3465000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-09-19 95 puts for FTNT.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          84,
+          133.04
+        ],
+        "note": "So keep that in mind. Now let's take a look at the data for unusual option activity on the options time in sales tape. We can see here on August 1st at 149 pm at the 22nd mark, the September 19 options at the 95 strike p"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          183.88,
+          280.36
+        ],
+        "note": "And notice there's 12,000 contracts that were traded spiking the volume up. Clearly these are new opening trades since the open interest was much less at only 975 open contracts before these unusual trades were made. Thi"
+      }
+    ]
+  },
+  "GAP-29-08-2025": {
+    "source_folder": "GAP-29-08-2025",
+    "ticker": "GAP",
+    "underlying": "GAP",
+    "trade_datetime": "2025-08-27T11:12:17",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 24,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 0.81,
+        "price_per_contract": 81,
+        "notional_value_usd": null
+      },
+      {
+        "role": "hedge",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 28,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 0.81,
+        "price_per_contract": 81,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-09-19 24 calls and 2025-09-19 28 calls for GAP.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          125.88,
+          248.16
+        ],
+        "note": "at the gold level. Now our trade already closed out near the 52 week high in May about 3 months ago. So let's analyze the most recent data on how a wealthy investor is trading GAP, especially since earnings is coming up."
+      }
+    ]
+  },
+  "GPRO-26-08-2025": {
+    "source_folder": "GPRO-26-08-2025",
+    "ticker": "GPRO",
+    "underlying": "GoPro",
+    "trade_datetime": "2025-08-26T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2026-04-17",
+          "strike": 2,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 66000,
+        "price_per_share": null,
+        "price_per_contract": null,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, opening activity in 2026-04-17 2 calls for GPRO.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          43.92,
+          167.4
+        ],
+        "note": "members can profit from this deep knowledge too. And so as we can see here on the options time in sales tape, nothing really stands out. But if we filter out the other expiration dates and focus in on the April 17 option"
+      }
+    ]
+  },
+  "HIVE-21-08-2025": {
+    "source_folder": "HIVE-21-08-2025",
+    "ticker": "HIVE",
+    "underlying": null,
+    "trade_datetime": "2025-08-21T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 3,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 10444,
+        "price_per_share": null,
+        "price_per_contract": null,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-10-17 3 calls for HIVE.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          63.2,
+          100.16
+        ],
+        "note": "the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here, on the options time and sales tape, the most unusual trades happened on August 19th, at around 9.59am for these Oc"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          137.28,
+          268
+        ],
+        "note": "the accuracy of our analysis. So, let's check how many open contracts existed before this unusual trade was made. This is the historical data from August 18th, the day before this unusual option activity happened on Augu"
+      }
+    ]
+  },
+  "HOOD-08-08-2025": {
+    "source_folder": "HOOD-08-08-2025",
+    "ticker": "HOOD",
+    "underlying": "Robinhood",
+    "trade_datetime": "2025-08-06T12:47:29",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 105,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 22473,
+        "price_per_share": 10.74,
+        "price_per_contract": 1074,
+        "notional_value_usd": 24136002
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-10-17 105 calls for HOOD.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          55.04,
+          131.08
+        ],
+        "note": "the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here, on the options time and sales tape, the most unusual trade happened on August 6th at 12.47 pm at the 29th second m"
+      }
+    ]
+  },
+  "HPE-30-08-2025": {
+    "source_folder": "HPE-30-08-2025",
+    "ticker": "HPE",
+    "underlying": "Hewlett-Packard Enterprise",
+    "trade_datetime": "2025-08-28T11:12:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 15,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 106,
+        "price_per_contract": 10600,
+        "notional_value_usd": null
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-11-21",
+          "strike": 25,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 106,
+        "price_per_contract": 10600,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-09-19 15 calls and 2025-11-21 25 calls for HPE.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          354.18,
+          410.02
+        ],
+        "note": "is setting up, especially since earnings is right around the corner. As we can see here on the options time in sales tape, the most unusual trades happened on August 28th at 11.12 a.m. and 11.53 a.m. and 11.05 a.m. for t"
+      }
+    ]
+  },
+  "HTZ-14-09-2025": {
+    "source_folder": "HTZ-14-09-2025",
+    "ticker": "HTZ",
+    "underlying": null,
+    "trade_datetime": "2025-09-12T15:59:19",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 9,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 30000,
+        "price_per_share": 0.6,
+        "price_per_contract": 60,
+        "notional_value_usd": 1800000
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 9,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 30000,
+        "price_per_share": 0.6,
+        "price_per_contract": 60,
+        "notional_value_usd": 1800000
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 9,
+          "type": "put",
+          "symbol_text": null
+        },
+        "quantity_contracts": 30000,
+        "price_per_share": 0.6,
+        "price_per_contract": 60,
+        "notional_value_usd": 1800000
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-11-21",
+          "strike": 7,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 30000,
+        "price_per_share": 0.6,
+        "price_per_contract": 60,
+        "notional_value_usd": 1800000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-09-19 9 calls and 2025-10-17 9 calls and 2025-09-19 9 puts and 2025-11-21 7 calls for HTZ.",
+      "payoff_timeline": "less than a week",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          53.08,
+          155.2
+        ],
+        "note": "No wonder the rich get richer. And so to level the playing field, let's dive into our analysis of the unusual option activity to gain insights from the rich so that our subscribers and members can profit from this deep k"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          0,
+          34.08
+        ],
+        "note": "In the last minute before the market closed, we detected an unusual trade worth $27 million on Hurt Stock, ticker symbol HTZ. This company expects their rental cars to be returned in good condition, so let's hope this tr"
+      }
+    ]
+  },
+  "ICE-27-06-2025": {
+    "source_folder": "ICE-27-06-2025",
+    "ticker": "ICE",
+    "underlying": null,
+    "trade_datetime": "2025-06-27T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 24,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 2.99,
+        "price_per_contract": 299,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, opening activity in 2025-09-19 24 calls for ICE.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          249.88,
+          280.36
+        ],
+        "note": "And now we can calculate the cost of these new trades by multiplying the total number of new contracts by the price we saw earlier on the options time and sales tape of $229 per contract. And this equals a total value of"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          141.2,
+          221
+        ],
+        "note": "of stock, so we multiply by 100 or simply move the decimal two places to the right. That means each contract costs $299. And so to calculate the total cost of all these trades, we multiplied the price per contract by the"
+      }
+    ]
+  },
+  "JOBY-10-07-2025": {
+    "source_folder": "JOBY-10-07-2025",
+    "ticker": "JOBY",
+    "underlying": null,
+    "trade_datetime": "2025-07-10T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2026-01-16",
+          "strike": 10,
+          "type": "put",
+          "symbol_text": null
+        },
+        "quantity_contracts": 3000,
+        "price_per_share": 170,
+        "price_per_contract": 17000,
+        "notional_value_usd": 51000000
+      },
+      {
+        "role": "hedge",
+        "instrument": {
+          "expiration_date": "2026-01-16",
+          "strike": 13,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 3000,
+        "price_per_share": 170,
+        "price_per_contract": 17000,
+        "notional_value_usd": 51000000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, opening activity in 2026-01-16 10 puts and 2026-01-16 13 calls for JOBY.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          88.54,
+          136.66
+        ],
+        "note": "too. As we can see here on the options time in sales tape, the most unusual trades happened on July 8th at 11.49 at the 42nd mark for these January 16 options at the 10 strike puts and the 13 strike calls. We can see tha"
+      }
+    ]
+  },
+  "LAES-27-07-2025": {
+    "source_folder": "LAES-27-07-2025",
+    "ticker": "LAES",
+    "underlying": "CLSQ",
+    "trade_datetime": "2025-07-25T12:12:14",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2027-01-15",
+          "strike": 5,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 20000,
+        "price_per_share": 0.75,
+        "price_per_contract": 75,
+        "notional_value_usd": 1500000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2027-01-15 5 calls for LAES.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          67.56,
+          100.36
+        ],
+        "note": "the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here, on the options time in sales tape, the most unusual trades happened on July 25th at 12.12 pm at the 14th second ma"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          200.36,
+          259.4
+        ],
+        "note": "Well, let's dive deeper into the option chain to take a closer look at these January 15th, 2027 options, specifically at the five strike calls. As you can see, the volume spiked up reaching 20,000 contracts. That's signi"
+      }
+    ]
+  },
+  "LITE-05-09-2025": {
+    "source_folder": "LITE-05-09-2025",
+    "ticker": "LITE",
+    "underlying": "Lumentham",
+    "trade_datetime": "2025-09-04T11:38:06",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 145,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 4133,
+        "price_per_share": 3.3,
+        "price_per_contract": 330,
+        "notional_value_usd": 1363890
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 125,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 4133,
+        "price_per_share": 3.3,
+        "price_per_contract": 330,
+        "notional_value_usd": 1363890
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 140,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 4133,
+        "price_per_share": 3.3,
+        "price_per_contract": 330,
+        "notional_value_usd": 1363890
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-09-19 145 calls and 2025-09-19 125 calls and 2025-09-19 140 calls for LITE.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          79.76,
+          192.84
+        ],
+        "note": "No wonder the rich get richer. And so to level the playing field, let's dive into the unusual option activity to gain insights from the rich, so that our subscribers and members can profit from this deep knowledge too. A"
+      }
+    ]
+  },
+  "LVS-27-07-2025": {
+    "source_folder": "LVS-27-07-2025",
+    "ticker": "LVS",
+    "underlying": "Las Vegas sand",
+    "trade_datetime": "2025-07-24T10:37:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 35,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 45000,
+        "price_per_share": 8.2,
+        "price_per_contract": 820,
+        "notional_value_usd": 36900000
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2026-01-16",
+          "strike": 45,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 45000,
+        "price_per_share": 8.2,
+        "price_per_contract": 820,
+        "notional_value_usd": 36900000
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 45,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 45000,
+        "price_per_share": 8.2,
+        "price_per_contract": 820,
+        "notional_value_usd": 36900000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-09-19 35 calls and 2026-01-16 45 calls and 2025-09-19 45 calls for LVS.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          212.56,
+          272.4
+        ],
+        "note": "So let's break down our trade, the same trade made by this wealthy investor, these September 19th options at the 35 strike calls. This investor initially bought a total of 31,000 contracts. But according to new data, thi"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          138.16,
+          156.28
+        ],
+        "note": "were bearish and selling. As you can see here, this was the email we sent to members alerting them of unusual option activity detected on April 8th. And so we analyzed Las Vegas sand stock, LVS, and went long bullish whe"
+      }
+    ]
+  },
+  "MCHP-29-06-2025": {
+    "source_folder": "MCHP-29-06-2025",
+    "ticker": "MCHP",
+    "underlying": null,
+    "trade_datetime": "2025-06-29T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 80,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 10000,
+        "price_per_share": 1.65,
+        "price_per_contract": 165,
+        "notional_value_usd": 1650000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-08-15 80 calls for MCHP.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          75,
+          161
+        ],
+        "note": "so that our subscribers and members can profit from this deep knowledge too. As we can see here on the options time and sales tape, the most unusual trades happened on June 26th at 9.59 at the 42nd mark for these August "
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          226,
+          284
+        ],
+        "note": "Now, how did we know these were new opening trades? Well, we can start by looking at the current open interest, which shows 11,000 open contracts. And so if this were the investor opened new trades, then the open interes"
+      }
+    ]
+  },
+  "META-25-06-2025": {
+    "source_folder": "META-25-06-2025",
+    "ticker": "META",
+    "underlying": null,
+    "trade_datetime": "2025-06-23T14:26:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-07-18",
+          "strike": 705,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 17.1,
+        "price_per_contract": 1710,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, opening activity in 2025-07-18 705 calls for META.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          51.76,
+          228.16
+        ],
+        "note": "the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here on the options time and sales tape, something very unusual happened at the July 18 options expiration cycle. And so"
+      }
+    ]
+  },
+  "META-29-07-2025": {
+    "source_folder": "META-29-07-2025",
+    "ticker": "META",
+    "underlying": "Meta's",
+    "trade_datetime": "2025-07-29T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 720,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 2000,
+        "price_per_share": 31.88,
+        "price_per_contract": 3188,
+        "notional_value_usd": 6376000
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-11-21",
+          "strike": 780,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 2000,
+        "price_per_share": 31.88,
+        "price_per_contract": 3188,
+        "notional_value_usd": 6376000
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-11-21",
+          "strike": 720,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 2000,
+        "price_per_share": 31.88,
+        "price_per_contract": 3188,
+        "notional_value_usd": 6376000
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 780,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 2000,
+        "price_per_share": 31.88,
+        "price_per_contract": 3188,
+        "notional_value_usd": 6376000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-08-15 720 calls and 2025-11-21 780 calls and 2025-11-21 720 calls and 2025-08-15 780 calls for META.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          61.4,
+          159.28
+        ],
+        "note": "No wonder the rich get richer. And so to level the playing field, let's dive into the unusual options activity to gain insights from the rich so that our subscribers and members can profit from this deep knowledge too. A"
+      }
+    ]
+  },
+  "MGM-24-07-2025": {
+    "source_folder": "MGM-24-07-2025",
+    "ticker": "MGM",
+    "underlying": "MGM Resort's",
+    "trade_datetime": "2025-07-22T09:41:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-08-01",
+          "strike": 37.5,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 1.2,
+        "price_per_contract": 120,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, opening activity in 2025-08-01 37.5 calls for MGM.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          69.16,
+          107.16
+        ],
+        "note": "the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here, on the options time and sales tape, the most unusual trade happened on July 22nd at 9.41am, and also throughout th"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          114.48,
+          191.56
+        ],
+        "note": "to the right. That means each contract costs 120 dollars. And so to calculate the total cost this wealthy investor spent, we multiplied the price per contract by the total number of contracts traded. And so how many cont"
+      }
+    ]
+  },
+  "MMM-30-06-2025": {
+    "source_folder": "MMM-30-06-2025",
+    "ticker": "MMM",
+    "underlying": null,
+    "trade_datetime": "2025-06-30T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 140,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 28500,
+        "price_per_share": 1689,
+        "price_per_contract": 168900,
+        "notional_value_usd": 4813650000
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 125,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 28500,
+        "price_per_share": 1689,
+        "price_per_contract": 168900,
+        "notional_value_usd": 4813650000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-09-19 140 calls and 2025-09-19 125 calls for MMM.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          81.84,
+          278.96
+        ],
+        "note": "So yeah, technical analysis can be confusing and that's why it helps to look at what smart money is doing. And so, to level the playing field, let's dive into the unusual options activity to gain insights from the rich s"
+      }
+    ]
+  },
+  "MP-19-07-2025": {
+    "source_folder": "MP-19-07-2025",
+    "ticker": "MP",
+    "underlying": "MP material",
+    "trade_datetime": "2025-07-19T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-07-18",
+          "strike": 25,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 0.7,
+        "price_per_contract": 70,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "closing",
+        "bullish"
+      ],
+      "summary": "The transcript describes closing, bullish activity in 2025-07-18 25 calls for MP.",
+      "payoff_timeline": "less than a week",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          179.48,
+          250.4
+        ],
+        "note": "And that's exactly what happened here. That's why we entered this trade, specifically the July 18 options at the 25 strike calls. Because a wealthy investor bought 36,000 contracts at a price of 70 each. Since options pr"
+      }
+    ]
+  },
+  "MSTR-03-07-2025": {
+    "source_folder": "MSTR-03-07-2025",
+    "ticker": "MSTR",
+    "underlying": null,
+    "trade_datetime": "2025-07-03T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-07-18",
+          "strike": 380,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 34440,
+        "price_per_share": 41.35,
+        "price_per_contract": 4135,
+        "notional_value_usd": 142409400
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 390,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 34440,
+        "price_per_share": 41.35,
+        "price_per_contract": 4135,
+        "notional_value_usd": 142409400
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-07-18",
+          "strike": 390,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 34440,
+        "price_per_share": 41.35,
+        "price_per_contract": 4135,
+        "notional_value_usd": 142409400
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-07-18 380 calls and 2025-09-19 390 calls and 2025-07-18 390 calls for MSTR.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          70,
+          225
+        ],
+        "note": "No wonder the rich get richer. And so to level the playing field, let's dive into the unusual options activity to gain insights from the rich, so that our subscribers and members can profit from this deep knowledge too. "
+      }
+    ]
+  },
+  "MTCH-05-08-2025": {
+    "source_folder": "MTCH-05-08-2025",
+    "ticker": "MTCH",
+    "underlying": null,
+    "trade_datetime": "2025-08-04T15:16:54",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-12-19",
+          "strike": 35,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 4500,
+        "price_per_share": 2.7,
+        "price_per_contract": 270,
+        "notional_value_usd": 1215000
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-12-19",
+          "strike": 35,
+          "type": "put",
+          "symbol_text": null
+        },
+        "quantity_contracts": 4500,
+        "price_per_share": 2.7,
+        "price_per_contract": 270,
+        "notional_value_usd": 1215000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bearish",
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bearish, bullish, closing, opening activity in 2025-12-19 35 calls and 2025-12-19 35 puts for MTCH.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          62.64,
+          114.24
+        ],
+        "note": "No wonder the rich get richer. And so to level the playing field, let's dive into the unusual options activity to gain insights from the rich so that our subscribers and members can profit from this deep knowledge too. A"
+      }
+    ]
+  },
+  "MU-13-09-2025": {
+    "source_folder": "MU-13-09-2025",
+    "ticker": "MU",
+    "underlying": null,
+    "trade_datetime": "2025-09-11T12:29:14",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-10-03",
+          "strike": 135,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 19500,
+        "price_per_share": 5.15,
+        "price_per_contract": 515,
+        "notional_value_usd": 10042500
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-11-21",
+          "strike": 140,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 19500,
+        "price_per_share": 5.15,
+        "price_per_contract": 515,
+        "notional_value_usd": 10042500
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-10-03",
+          "strike": 140,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 19500,
+        "price_per_share": 5.15,
+        "price_per_contract": 515,
+        "notional_value_usd": 10042500
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-10-03 135 calls and 2025-11-21 140 calls and 2025-10-03 140 calls for MU.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          420.28,
+          528.88
+        ],
+        "note": "into a strategy that gives us more upside potential while managing risk to limit losses. And so first, we updated our trade for these October 3rd options at the 135 strike calls. Notice how these contracts are now worth "
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          137.16,
+          167.36
+        ],
+        "note": "Our system picked it up, and so we sent an alert through our membership. As you can see here, this was the email we sent to members, alerting them of unusual option activity detected on September 5th. And so we analyzed "
+      }
+    ]
+  },
+  "NCLH-13-07-2025": {
+    "source_folder": "NCLH-13-07-2025",
+    "ticker": "NCLH",
+    "underlying": "Norwegian Cruise Line",
+    "trade_datetime": "2025-07-10T10:20:22",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 24,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 12500,
+        "price_per_share": 165,
+        "price_per_contract": 16500,
+        "notional_value_usd": 206250000
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 22,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 12500,
+        "price_per_share": 165,
+        "price_per_contract": 16500,
+        "notional_value_usd": 206250000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-09-19 24 calls and 2025-09-19 22 calls for NCLH.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          65.28,
+          124.56
+        ],
+        "note": "the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here on the options time in sales tape, the most unusual trades happened on July 10th at 10.20am at the 22nd mark for th"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          138.16,
+          169.36
+        ],
+        "note": "So it's already a profitable trade because last week we bought these September 19 options at the 22th strike calls, which are the exact same options now trading again. And notice how this same wealthy investor is trading"
+      }
+    ]
+  },
+  "NVDA-23-06-2025": {
+    "source_folder": "NVDA-23-06-2025",
+    "ticker": "NVDA",
+    "underlying": "Nvidia",
+    "trade_datetime": "2025-06-23T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-06-20",
+          "strike": 85,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 5,
+        "price_per_contract": 500,
+        "notional_value_usd": null
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-06-20",
+          "strike": 125,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 5,
+        "price_per_contract": 500,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-06-20 85 calls and 2025-06-20 125 calls for NVDA.",
+      "payoff_timeline": "less than a week",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          403.52,
+          424.12
+        ],
+        "note": "analyzing multiple data sets to uncover what was really going on. That's when we discovered significant activity in the 85 strike call options. At the time, those options were priced around $1,900 each, as we calculated "
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          492.88,
+          516.04
+        ],
+        "note": "what each call option contract gives us the right to do. And notice here, at the open interest, there are still over 9,000 contracts open, suggesting that this wealthy investor may also be getting assigned shares as part"
+      }
+    ]
+  },
+  "NVDA-23-08-2025": {
+    "source_folder": "NVDA-23-08-2025",
+    "ticker": "NVDA",
+    "underlying": "NVIDIA",
+    "trade_datetime": "2025-08-23T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 160,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 50000,
+        "price_per_share": 10.17,
+        "price_per_contract": 1017,
+        "notional_value_usd": 50850000
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 172.5,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 50000,
+        "price_per_share": 10.17,
+        "price_per_contract": 1017,
+        "notional_value_usd": 50850000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-09-19 160 calls and 2025-09-19 172.5 calls for NVDA.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          110.68,
+          371.24
+        ],
+        "note": "take a look at the new data to see if another opportunity is setting up. As we can see here on the options time and sales tape, the most unusual trades happened on August 21st at around 1.25pm at the 8th mark for the Sep"
+      }
+    ]
+  },
+  "OKLO-17-09-2025": {
+    "source_folder": "OKLO-17-09-2025",
+    "ticker": "OKLO",
+    "underlying": "Oculus",
+    "trade_datetime": "2025-09-17T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 80,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 20000,
+        "price_per_share": 6.5,
+        "price_per_contract": 650,
+        "notional_value_usd": 13000000
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-11-21",
+          "strike": 95,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 20000,
+        "price_per_share": 6.5,
+        "price_per_contract": 650,
+        "notional_value_usd": 13000000
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 95,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 20000,
+        "price_per_share": 6.5,
+        "price_per_contract": 650,
+        "notional_value_usd": 13000000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-09-19 80 calls and 2025-11-21 95 calls and 2025-09-19 95 calls for OKLO.",
+      "payoff_timeline": "less than a week",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          389.4,
+          493.16
+        ],
+        "note": "gives us more upside potential while managing risk to reduce losses. And so as we can see here, on the options time in sales tape, unusual option activity happened on September 15th at around 1217 PM at the 32nd mark for"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          81.4,
+          111.16
+        ],
+        "note": "Our system picked it up and so we sent an alert through our membership. As you can see here, this was the email we sent to members alerting them of unusual option activity detected on July 23. And so we analyzed those un"
+      }
+    ]
+  },
+  "ONDS-31-08-2025": {
+    "source_folder": "ONDS-31-08-2025",
+    "ticker": "ONDS",
+    "underlying": null,
+    "trade_datetime": "2025-08-29T12:18:13",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 7.5,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 0.25,
+        "price_per_contract": 25,
+        "notional_value_usd": null
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 9,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 0.25,
+        "price_per_contract": 25,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-10-17 7.5 calls and 2025-10-17 9 calls for ONDS.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          407.92,
+          433.6
+        ],
+        "note": "into a strategy that gives us more upside potential while keeping risk under control. As you can see here, on the options time in sales tape, the most unusual trade happened on August 29th at 12.18 pm at the 13th second "
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          102,
+          124.88
+        ],
+        "note": "That's because we entered a trade position just a couple of weeks ago. On this day, August 15th, when we first detected an unusual trade on on-dost stock. And ever since then, the stock has already gone up by about 60%. "
+      }
+    ]
+  },
+  "OPEN-20-08-2025": {
+    "source_folder": "OPEN-20-08-2025",
+    "ticker": "OPEN",
+    "underlying": "Open Door Technology's",
+    "trade_datetime": "2025-08-18T14:57:52",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 1.5,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 44000,
+        "price_per_share": 1.3,
+        "price_per_contract": 130,
+        "notional_value_usd": 5720000
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 4,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 44000,
+        "price_per_share": 1.3,
+        "price_per_contract": 130,
+        "notional_value_usd": 5720000
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2027-12-17",
+          "strike": 3.5,
+          "type": "put",
+          "symbol_text": null
+        },
+        "quantity_contracts": 44000,
+        "price_per_share": 1.3,
+        "price_per_contract": 130,
+        "notional_value_usd": 5720000
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2027-12-17",
+          "strike": 3.5,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 44000,
+        "price_per_share": 1.3,
+        "price_per_contract": 130,
+        "notional_value_usd": 5720000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-09-19 1.5 calls and 2025-10-17 4 calls and 2027-12-17 3.5 puts and 2027-12-17 3.5 calls for OPEN.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          456.32,
+          536.08
+        ],
+        "note": "into a strategy that gives us more upside potential while keeping risk under control. As you can see here, on the options time and sales tape, when we filter out the other expiration dates and focused in on the October 1"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          109.48,
+          146.24
+        ],
+        "note": "a few days ago. On this day, August 14th, when we first detected an unusual trade on open door stock. And ever since then, the stock has already gone up by about 26%. And before this rally, a wealthy investor bought this"
+      }
+    ]
+  },
+  "ORCL-11-09-2025": {
+    "source_folder": "ORCL-11-09-2025",
+    "ticker": "ORCL",
+    "underlying": null,
+    "trade_datetime": "2025-09-11T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 180,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 32.5,
+        "price_per_contract": 3250,
+        "notional_value_usd": null
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 230,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 32.5,
+        "price_per_contract": 3250,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, opening activity in 2025-10-17 180 calls and 2025-10-17 230 calls for ORCL.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          421.12,
+          551.92
+        ],
+        "note": "so we doubled down by increasing our position size, adding more trades. As you can see here on the option chain, for the October 17 options at the 180 strike calls, this was our first position marked as POS, which stands"
+      }
+    ]
+  },
+  "ORCL-25-06-2025": {
+    "source_folder": "ORCL-25-06-2025",
+    "ticker": "ORCL",
+    "underlying": "Oracle",
+    "trade_datetime": "2025-06-25T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 180,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 28846,
+        "price_per_share": null,
+        "price_per_contract": null,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, opening activity in 2025-10-17 180 calls for ORCL.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          42.88,
+          90.68
+        ],
+        "note": "and members can profit from this deep knowledge too. As we can see here on the options time and sales tape, the most unusual trade happened on June 23rd at 10.45 at the 31nd mark for these October 17 options at the 180 s"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          157.6,
+          253
+        ],
+        "note": "we use position sizing to manage our risk. As you can see here, for the October 17th options at the 180 strike calls, since this was a new opening position, we also got into the same position here, POS stands for our pos"
+      }
+    ]
+  },
+  "OSCR-19-09-2025": {
+    "source_folder": "OSCR-19-09-2025",
+    "ticker": "OSCR",
+    "underlying": "Oscar health",
+    "trade_datetime": "2025-09-19T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-10-24",
+          "strike": 18.5,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 11590,
+        "price_per_share": 1.95,
+        "price_per_contract": 195,
+        "notional_value_usd": 2260050
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-10-24 18.5 calls for OSCR.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          42,
+          135
+        ],
+        "note": "No wonder the rich get richer. And so to level the playing field, let's dive into the unusual option activity to gain insights from the rich, so that our subscribers and members can profit from this deep knowledge too. A"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          160,
+          191
+        ],
+        "note": "They automatically report green as buy and red as sell. And that often leads to false signals, wrong results, and losses for those following unusual option activity. And that is why our deeper analysis gives us more winn"
+      }
+    ]
+  },
+  "PAAS-06-08-2025": {
+    "source_folder": "PAAS-06-08-2025",
+    "ticker": "PAAS",
+    "underlying": "Pan-American silver",
+    "trade_datetime": "2025-08-05T11:12:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 30,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 9992,
+        "price_per_share": 1.13,
+        "price_per_contract": 113,
+        "notional_value_usd": 1129096
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-09-19 30 calls for PAAS.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          66.94,
+          158.26
+        ],
+        "note": "let's dive into our analysis to gain insights from the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here, on the options time and sales tape, the most unusual trade happ"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          194.38,
+          218.46
+        ],
+        "note": "this trade carries higher risk, we still took it, but we use position sizing to manage our risk. As you can see here, we also bought these 30 strike call options and got into the same position here marked as POS, which s"
+      }
+    ]
+  },
+  "PATH-03-09-2025": {
+    "source_folder": "PATH-03-09-2025",
+    "ticker": "PATH",
+    "underlying": null,
+    "trade_datetime": "2025-09-02T11:44:57",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-12",
+          "strike": 10,
+          "type": "put",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": null,
+        "price_per_contract": null,
+        "notional_value_usd": null
+      },
+      {
+        "role": "hedge",
+        "instrument": {
+          "expiration_date": "2025-09-12",
+          "strike": 12.5,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": null,
+        "price_per_contract": null,
+        "notional_value_usd": null
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-12",
+          "strike": 11,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": null,
+        "price_per_contract": null,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "closing",
+        "bullish"
+      ],
+      "summary": "The transcript describes closing, bullish activity in 2025-09-12 10 puts and 2025-09-12 12.5 calls and 2025-09-12 11 calls for PATH.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          59.92,
+          91.36
+        ],
+        "note": "members can profit from this deep knowledge too. As we can see here on the options time in sales tape, the most unusual trade happened on September 2 at 11.44 a.m. at the 57 second mark for these September 12 options at "
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          96.64,
+          133.6
+        ],
+        "note": "As we can see here for the September 12 options based on our analysis of multiple variables and data sets, this investor bought the 11th strike calls and sold the 12.5 strike calls. They also sold the 10th strike puts. A"
+      }
+    ]
+  },
+  "PBR-24-08-2025": {
+    "source_folder": "PBR-24-08-2025",
+    "ticker": "PBR",
+    "underlying": "Petrobras",
+    "trade_datetime": "2025-08-24T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-12-19",
+          "strike": 12.5,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 64348,
+        "price_per_share": 0.2,
+        "price_per_contract": 20,
+        "notional_value_usd": 1286960
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-12-19 12.5 calls for PBR.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          57.2,
+          126.76
+        ],
+        "note": "No wonder the rich get richer. And so to level the playing field, let's dive into the unusual option activity to gain insights from the rich so that our subscribers and members can profit from this deep knowledge too. As"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          138.48,
+          255.64
+        ],
+        "note": "And we can see that 66,294 contracts were traded, spiking the volume significantly higher than the existing open interest of just 1,946 open contracts, which tells us these were mostly new contracts being opened, not exi"
+      }
+    ]
+  },
+  "PDD-09-07-2025": {
+    "source_folder": "PDD-09-07-2025",
+    "ticker": "PDD",
+    "underlying": "PDD holding",
+    "trade_datetime": "2025-07-09T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-08-22",
+          "strike": 110,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 5.1,
+        "price_per_contract": 510,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-08-22 110 calls for PDD.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          61.84,
+          99.84
+        ],
+        "note": "the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here, on the options time in sales tape, the most unusual trades happened on July 8th at 9.57 to 9.58 for these August 2"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          213.12,
+          296.88
+        ],
+        "note": "position sizing to manage our risk as you can see here on the option chain. For these August 22 options at the 110 strike calls, since this was a new opening trade, we also traded these call options and got into the same"
+      }
+    ]
+  },
+  "PDD-22-08-2025": {
+    "source_folder": "PDD-22-08-2025",
+    "ticker": "PDD",
+    "underlying": "PDD",
+    "trade_datetime": "2025-08-21T10:27:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-26",
+          "strike": 128,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 5000,
+        "price_per_share": 405,
+        "price_per_contract": 40500,
+        "notional_value_usd": 202500000
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-08-22",
+          "strike": 110,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 5000,
+        "price_per_share": 405,
+        "price_per_contract": 40500,
+        "notional_value_usd": 202500000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "roll",
+        "closing",
+        "opening",
+        "bullish"
+      ],
+      "summary": "The transcript describes roll, closing, opening, bullish activity in 2025-09-26 128 calls and 2025-08-22 110 calls for PDD.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          346,
+          437.08
+        ],
+        "note": "So first, let's take a look at our trade on the option chain. These August 22 options that are expiring, those same 110 strike call options that we bought are now worth between a bid price of $1,290 to the ask price of $"
+      }
+    ]
+  },
+  "PEP-14-08-2025": {
+    "source_folder": "PEP-14-08-2025",
+    "ticker": "PEP",
+    "underlying": "PepsiCo",
+    "trade_datetime": "2025-08-14T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-11-21",
+          "strike": 160,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 2.22,
+        "price_per_contract": 222,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-11-21 160 calls for PEP.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          53.16,
+          78.4
+        ],
+        "note": "the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here, on the options time and sales tape, the most unusual trades happened on August 13th between 11.07 and 11.09 AM for"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          183.64,
+          283.68
+        ],
+        "note": "That's why we always take a closer look at the data to improve the accuracy of our analysis. So let's check how many open contracts existed before this unusual trade was made. This is the historical data from the early m"
+      }
+    ]
+  },
+  "QS-13-08-2025": {
+    "source_folder": "QS-13-08-2025",
+    "ticker": "QS",
+    "underlying": null,
+    "trade_datetime": "2025-08-13T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-05",
+          "strike": 10,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 0.49,
+        "price_per_contract": 49,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-09-05 10 calls for QS.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          233.48,
+          268.88
+        ],
+        "note": "16,779 new contracts opened. And now we can estimate the cost of this unusual trade by multiplying the total number of new contracts by the price we saw earlier on the options time and sales tape of $49 per contract. And"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          150.56,
+          208.8
+        ],
+        "note": "That's why we always take a closer look at the data to improve the accuracy of our analysis. So let's check how many open contracts existed before this unusual trade was made. This is the historical data from August 11th"
+      }
+    ]
+  },
+  "QXO-04-09-2025": {
+    "source_folder": "QXO-04-09-2025",
+    "ticker": "QXO",
+    "underlying": "QXO",
+    "trade_datetime": "2025-09-03T10:40:52",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-12-19",
+          "strike": 22,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 7750,
+        "price_per_share": 2.3,
+        "price_per_contract": 230,
+        "notional_value_usd": 1782500
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 20,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 7750,
+        "price_per_share": 2.3,
+        "price_per_contract": 230,
+        "notional_value_usd": 1782500
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 22,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 7750,
+        "price_per_share": 2.3,
+        "price_per_contract": 230,
+        "notional_value_usd": 1782500
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-12-19 22 calls and 2025-10-17 20 calls and 2025-10-17 22 calls for QXO.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          48.68,
+          215.72
+        ],
+        "note": "No wonder the rich get richer. And so to level the playing field, let's dive into the unusual option activity to gain insights from the rich so that our subscribers and members can profit from this deep knowledge too. As"
+      }
+    ]
+  },
+  "ROST-24-07-2025": {
+    "source_folder": "ROST-24-07-2025",
+    "ticker": "ROST",
+    "underlying": "Ross stores",
+    "trade_datetime": "2025-08-01T10:24:29",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 135,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 2832,
+        "price_per_share": 1.7,
+        "price_per_contract": 170,
+        "notional_value_usd": 481440
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-08-01",
+          "strike": 136,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 2832,
+        "price_per_share": 1.7,
+        "price_per_contract": 170,
+        "notional_value_usd": 481440
+      },
+      {
+        "role": "hedge",
+        "instrument": {
+          "expiration_date": "2025-08-01",
+          "strike": 142,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 2832,
+        "price_per_share": 1.7,
+        "price_per_contract": 170,
+        "notional_value_usd": 481440
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-08-01",
+          "strike": 134,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 2832,
+        "price_per_share": 1.7,
+        "price_per_contract": 170,
+        "notional_value_usd": 481440
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-08-15 135 calls and 2025-08-01 136 calls and 2025-08-01 142 calls and 2025-08-01 134 calls for ROST.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          418.04,
+          632.84
+        ],
+        "note": "how we use new data to update our trade here into a strategy that gives us more upside potential while keeping risk under control and so as we mentioned we started closing these 135 strike calls by selling them locking i"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          86.24,
+          119.48
+        ],
+        "note": "bullish trade before this rally. As you can see this was the email we sent to members alerting them of unusual option activity detected on June 26th and so we analyze raw stores and went long bullish when the stock was t"
+      }
+    ]
+  },
+  "S-26-08-2025": {
+    "source_folder": "S-26-08-2025",
+    "ticker": "S",
+    "underlying": "Sentinel-1",
+    "trade_datetime": "2025-08-25T11:50:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2026-03-20",
+          "strike": 18,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 8000,
+        "price_per_share": 2.3,
+        "price_per_contract": 230,
+        "notional_value_usd": 1840000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2026-03-20 18 calls for S.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          47.42,
+          200.82
+        ],
+        "note": "the market catches on. No wonder the rich get richer. And so without further ado, let's dive into the unusual option activity so that our subscribers and members can profit from this deep knowledge too. As we can see her"
+      }
+    ]
+  },
+  "SATS-27-08-2025": {
+    "source_folder": "SATS-27-08-2025",
+    "ticker": "SATS",
+    "underlying": null,
+    "trade_datetime": "2025-08-27T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 31,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 1.15,
+        "price_per_contract": 115,
+        "notional_value_usd": null
+      },
+      {
+        "role": "hedge",
+        "instrument": {
+          "expiration_date": "2025-12-19",
+          "strike": 50,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 1.15,
+        "price_per_contract": 115,
+        "notional_value_usd": null
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 40,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 1.15,
+        "price_per_contract": 115,
+        "notional_value_usd": null
+      },
+      {
+        "role": "hedge",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 50,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 1.15,
+        "price_per_contract": 115,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-09-19 31 calls and 2025-12-19 50 calls and 2025-09-19 40 calls and 2025-09-19 50 calls for SATS.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          425.44,
+          498.72
+        ],
+        "note": "let's go over how we used new data to update our trade here into a strategy that gives us more upside potential while keeping risk under control. As you can see here on the options time in sales on August 26, our origina"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          60.48,
+          103.44
+        ],
+        "note": "And so, on this day, August 8th, before the stock made this big move, which has now gained 103%. We detected and analyzed unusual option activity on Echo Star, and we emailed our members about this unusual trade. As you "
+      }
+    ]
+  },
+  "SE-16-09-2025": {
+    "source_folder": "SE-16-09-2025",
+    "ticker": "SE",
+    "underlying": "Our trade on C limited",
+    "trade_datetime": "2025-09-16T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 180,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 9.15,
+        "price_per_contract": 915,
+        "notional_value_usd": null
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-11-21",
+          "strike": 200,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 9.15,
+        "price_per_contract": 915,
+        "notional_value_usd": null
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 200,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 9.15,
+        "price_per_contract": 915,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-10-17 180 calls and 2025-11-21 200 calls and 2025-10-17 200 calls for SE.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          383.34,
+          459.22
+        ],
+        "note": "gives us more upside potential while managing risk to reduce losses. And so as we can see here on the options time and sales tape, unusual option activity happened on September 12th at around 12.35 and 12.20 pm. For thes"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          81.18,
+          110.1
+        ],
+        "note": "Our system picked it up, and so we sent an alert through our membership. As you can see here, this was the email we sent to members, alerting them of unusual option activity detected on August 12. And so we analyzed thos"
+      }
+    ]
+  },
+  "SMCI-31-07-2025": {
+    "source_folder": "SMCI-31-07-2025",
+    "ticker": "SMCI",
+    "underlying": null,
+    "trade_datetime": "2025-07-31T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 45,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 50000,
+        "price_per_share": 6.25,
+        "price_per_contract": 625,
+        "notional_value_usd": 31250000
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 60,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 50000,
+        "price_per_share": 6.25,
+        "price_per_contract": 625,
+        "notional_value_usd": 31250000
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-08-08",
+          "strike": 60,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 50000,
+        "price_per_share": 6.25,
+        "price_per_contract": 625,
+        "notional_value_usd": 31250000
+      },
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 45,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 50000,
+        "price_per_share": 6.25,
+        "price_per_contract": 625,
+        "notional_value_usd": 31250000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "roll",
+        "closing",
+        "opening",
+        "bullish"
+      ],
+      "summary": "The transcript describes roll, closing, opening, bullish activity in 2025-08-15 45 calls and 2025-09-19 60 calls and 2025-08-08 60 calls and 2025-09-19 45 calls for SMCI.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          97.6,
+          205.72
+        ],
+        "note": "To get a better idea, let's take a look at what smart money is doing. As we can see here, on the options time and sales tape, the most unusual trades happened on July 29th at around 11.45 a.m. at the 52nd mark for these "
+      }
+    ]
+  },
+  "SNAP-30-07-2025": {
+    "source_folder": "SNAP-30-07-2025",
+    "ticker": "SNAP",
+    "underlying": null,
+    "trade_datetime": "2025-07-30T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2026-03-20",
+          "strike": 9,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 26000,
+        "price_per_share": 2.56,
+        "price_per_contract": 256,
+        "notional_value_usd": 6656000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2026-03-20 9 calls for SNAP.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          72.38,
+          237.3
+        ],
+        "note": "insights from the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here, on the options time and sales tape, when we filter out the other expiration dates and focus in on th"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          0,
+          40.5
+        ],
+        "note": "In the final minutes before the market closed, we detected an unusual trade worth $6.4 million on Snap Stock, ticker symbol S-N-A-P. Snap is the company behind the Snapchat app, but here's what makes this even more inter"
+      }
+    ]
+  },
+  "SNDK-07-09-2025": {
+    "source_folder": "SNDK-07-09-2025",
+    "ticker": "SNDK",
+    "underlying": "Sandisk",
+    "trade_datetime": "2025-10-17T10:12:09",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 45,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 3.1,
+        "price_per_contract": 310,
+        "notional_value_usd": null
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 75,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 3.1,
+        "price_per_contract": 310,
+        "notional_value_usd": null
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 75,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 3.1,
+        "price_per_contract": 310,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "roll",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, roll, closing, opening activity in 2025-09-19 45 calls and 2025-10-17 75 calls and 2025-09-19 75 calls for SNDK.",
+      "payoff_timeline": "less than a week",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          566.56,
+          619.6
+        ],
+        "note": "into a strategy that gives us more upside potential while keeping risk under control. And so we closed out of our 45 strike calls by selling them, locking in profits, and rolled into a new unusual trade we just detected."
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          185.08,
+          216.36
+        ],
+        "note": "And that's also very profitable because the stock just hit a new high. As you can see here, this was the email we sent to members, alerting them of unusual option activity detected on August 8. And so we analyzed those u"
+      }
+    ]
+  },
+  "SOUN-25-06-2025": {
+    "source_folder": "SOUN-25-06-2025",
+    "ticker": "SOUN",
+    "underlying": "SoundHound AI",
+    "trade_datetime": "2025-06-25T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-08-01",
+          "strike": 12,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 0.47,
+        "price_per_contract": 47,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-08-01 12 calls for SOUN.",
+      "payoff_timeline": "one to three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          51.44,
+          91.56
+        ],
+        "note": "the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here on the options time and sales tape, our systems detected something very unusual happening at the August 1 options e"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          100.96,
+          195.96
+        ],
+        "note": "of stock, so we multiply by 100 or simply move the decimal two places to the right. That means each contract costs 47 dollars. And so to calculate the total cost, this wealthy investor spent, we multiplied the price per "
+      }
+    ]
+  },
+  "T-30-06-2025": {
+    "source_folder": "T-30-06-2025",
+    "ticker": "T",
+    "underlying": "AT&T",
+    "trade_datetime": "2025-06-30T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2026-06-18",
+          "strike": 32,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 5000,
+        "price_per_share": 127,
+        "price_per_contract": 12700,
+        "notional_value_usd": 63500000
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2026-06-18",
+          "strike": 25,
+          "type": "put",
+          "symbol_text": null
+        },
+        "quantity_contracts": 5000,
+        "price_per_share": 127,
+        "price_per_contract": 12700,
+        "notional_value_usd": 63500000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bearish",
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bearish, bullish, closing, opening activity in 2026-06-18 32 calls and 2026-06-18 25 puts for T.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          82.48,
+          150.16
+        ],
+        "note": "be confusing. And that's why it helps to look at what smart money is doing. And so to level the playing field, let's dive into the unusual options activity to gain insights from the rich so that our subscribers and membe"
+      }
+    ]
+  },
+  "TIGR-26-06-2025": {
+    "source_folder": "TIGR-26-06-2025",
+    "ticker": "TIGR",
+    "underlying": "Fintech",
+    "trade_datetime": "2025-06-26T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2026-01-16",
+          "strike": 9,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 2.34,
+        "price_per_contract": 234,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, opening activity in 2026-01-16 9 calls for TIGR.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          65.96,
+          95.84
+        ],
+        "note": "the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here on the options time and sales tape, multiple trades for the same options were happening on June 25th throughout the"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          102.16,
+          183.56
+        ],
+        "note": "So we multiply by 100 or simply move the decimal two places to the right. That means each contract cost 234 dollars. And so to calculate the total cost, this wealthy investor spent, we multiplied the price per contract b"
+      }
+    ]
+  },
+  "TRIP-11-08-2025": {
+    "source_folder": "TRIP-11-08-2025",
+    "ticker": "TRIP",
+    "underlying": null,
+    "trade_datetime": "2025-08-08T10:02:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2026-01-16",
+          "strike": 16,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 7400,
+        "price_per_share": 3.8,
+        "price_per_contract": 380,
+        "notional_value_usd": 2812000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2026-01-16 16 calls for TRIP.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          87.44,
+          120
+        ],
+        "note": "too. As we can see here, on the options time and sales tape, the most unusual trade happened on August 8th at 10.02am, at the 11th second mark, for these January 16th options, at the 16th strike calls, a quantity of 7,40"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          127.66,
+          144.22
+        ],
+        "note": "to the right. That means an options price of 3.80 equals $380 per contract. Keep in mind that just because the color is red here does not necessarily mean these options were being sold."
+      }
+    ]
+  },
+  "TSLA-24-08-2025": {
+    "source_folder": "TSLA-24-08-2025",
+    "ticker": "TSLA",
+    "underlying": "Tesla",
+    "trade_datetime": "2025-08-22T13:32:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-12",
+          "strike": 350,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 64895,
+        "price_per_share": 9.8,
+        "price_per_contract": 980,
+        "notional_value_usd": 63597100
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-09-12 350 calls for TSLA.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          108.28,
+          162.16
+        ],
+        "note": "if another opportunity is setting up. As we can see here, on the options time in sales tape, at first glance, nothing stands out, because the rich do not always want us to know what they're doing. But beneath the surface"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          204.48,
+          292.84
+        ],
+        "note": "And we can see that 68,358 contracts were traded, spiking the volume significantly higher than the existing open interest of just 3463 open contracts, which tells us these were mostly new contracts being opened, not exis"
+      }
+    ]
+  },
+  "VALE-03-07-2025": {
+    "source_folder": "VALE-03-07-2025",
+    "ticker": "VALE",
+    "underlying": "Valais",
+    "trade_datetime": "2025-07-03T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-12-19",
+          "strike": 11,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 0.51,
+        "price_per_contract": 51,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, opening activity in 2025-12-19 11 calls for VALE.",
+      "payoff_timeline": "longer than three months",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          239.96,
+          269.6
+        ],
+        "note": "And now we can calculate the cost of these new trades by multiplying the total number of new contracts by the price we saw on the options time and sales tape of $51 per contract. And this equals a total value of approxim"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          130.8,
+          208.56
+        ],
+        "note": "of stock, so we multiply by 100 or simply move the decimal two places to the right. That means each contract costs 51 dollars. And so to calculate the total cost this while the investors spent, we multiply the price per "
+      }
+    ]
+  },
+  "WFC-07-07-2025": {
+    "source_folder": "WFC-07-07-2025",
+    "ticker": "WFC",
+    "underlying": "Wells Fargo",
+    "trade_datetime": "2025-07-07T00:00:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-05-16",
+          "strike": 67.5,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 6000,
+        "price_per_share": 164,
+        "price_per_contract": 16400,
+        "notional_value_usd": 98400000
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 87.5,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 6000,
+        "price_per_share": 164,
+        "price_per_contract": 16400,
+        "notional_value_usd": 98400000
+      },
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-12-19",
+          "strike": 85,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 6000,
+        "price_per_share": 164,
+        "price_per_contract": 16400,
+        "notional_value_usd": 98400000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-05-16 67.5 calls and 2025-09-19 87.5 calls and 2025-12-19 85 calls for WFC.",
+      "payoff_timeline": "less than a week",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          335.76,
+          368.8
+        ],
+        "note": "is it too late to get in on Wells Fargo now that the stock has hit an all time high? So let's analyze the most recent unusual trade we just detected to gain insights from the rich so that our subscribers and members can "
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          243.28,
+          305
+        ],
+        "note": "For example, just a few days ago, on July 1st, we entered a trade on Wells Fargo after analyzing these September 19 options at the 87.5 strike calls. POS stands for our position and the green color indicates a buy positi"
+      }
+    ]
+  },
+  "WOLF-25-07-2025": {
+    "source_folder": "WOLF-25-07-2025",
+    "ticker": "WOLF",
+    "underlying": null,
+    "trade_datetime": "2025-07-23T12:59:52",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-08-08",
+          "strike": 2,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 19998,
+        "price_per_share": 0.38,
+        "price_per_contract": 38,
+        "notional_value_usd": 759924
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-08-08 2 calls for WOLF.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          73.04,
+          114.04
+        ],
+        "note": "the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here, on the options time in sales tape, the most unusual trade happened on July 23rd at 12.59pm at the 52nd mark for th"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          212.28,
+          284.12
+        ],
+        "note": "Now, how do we know these contracts were opening and not closing trades? Well, we can start by checking how many open contracts existed before this unusual trade was made. Because if this wealthy investor opened contract"
+      }
+    ]
+  },
+  "XYZ-08-07-2025": {
+    "source_folder": "XYZ-08-07-2025",
+    "ticker": "XYZ",
+    "underlying": null,
+    "trade_datetime": "2025-07-07T13:07:22",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "closing_trade",
+        "instrument": {
+          "expiration_date": "2025-07-18",
+          "strike": 45,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 11000,
+        "price_per_share": 6.2,
+        "price_per_contract": 620,
+        "notional_value_usd": 6820000
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 70,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 11000,
+        "price_per_share": 6.2,
+        "price_per_contract": 620,
+        "notional_value_usd": 6820000
+      },
+      {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-07-18",
+          "strike": 70,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": 11000,
+        "price_per_share": 6.2,
+        "price_per_contract": 620,
+        "notional_value_usd": 6820000
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "roll",
+        "closing",
+        "opening",
+        "bullish"
+      ],
+      "summary": "The transcript describes roll, closing, opening, bullish activity in 2025-07-18 45 calls and 2025-09-19 70 calls and 2025-07-18 70 calls for XYZ.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          46.96,
+          196.62
+        ],
+        "note": "No wonder the rich get richer. And so to level the playing field, let's dive into the unusual options activity to gain insights from the rich so that our subscribers and members can profit from this deep knowledge too. A"
+      }
+    ]
+  },
+  "YETI-27-07-2025": {
+    "source_folder": "YETI-27-07-2025",
+    "ticker": "YETI",
+    "underlying": "Yeti",
+    "trade_datetime": "2025-07-25T12:30:00",
+    "timezone": null,
+    "trades": [
+      {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 40,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 2.82,
+        "price_per_contract": 282,
+        "notional_value_usd": null
+      },
+      {
+        "role": "hedge",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 50,
+          "type": "call",
+          "symbol_text": null
+        },
+        "quantity_contracts": null,
+        "price_per_share": 2.82,
+        "price_per_contract": 282,
+        "notional_value_usd": null
+      }
+    ],
+    "analysis": {
+      "trade_type": [
+        "bullish",
+        "closing",
+        "opening"
+      ],
+      "summary": "The transcript describes bullish, closing, opening activity in 2025-08-15 40 calls and 2025-08-15 50 calls for YETI.",
+      "payoff_timeline": "a week to a month",
+      "confidence": "medium"
+    },
+    "evidence": [
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          64.52,
+          180.28
+        ],
+        "note": "to gain insights from the rich so that our subscribers and members can profit from this deep knowledge too. As we can see here, on the options time in sales tape, the most unusual trade happened on July 25th at 12.30 p.m"
+      },
+      {
+        "source": "transcript",
+        "time_range_seconds": [
+          203.16,
+          298.6
+        ],
+        "note": "took it, but we used position sizing to manage our risk. As you can see here on the option chain, for the August 15 options at the 40 strike calls and the 50 strike calls, since this was a new opening trade, we also trad"
+      }
+    ]
+  }
+}

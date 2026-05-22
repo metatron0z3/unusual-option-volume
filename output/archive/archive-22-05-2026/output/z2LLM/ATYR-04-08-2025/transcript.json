@@ -1,0 +1,357 @@
+[
+  {
+    "start": 0.0,
+    "end": 9.16,
+    "text": "We detected an unusual trade worth $2.1 million on Attire Farma, ticker symbol ATYR."
+  },
+  {
+    "start": 9.16,
+    "end": 11.6,
+    "text": "But here's what makes this even more interesting."
+  },
+  {
+    "start": 11.6,
+    "end": 16.84,
+    "text": "Attire Farma reports earnings in a few days on August 14th."
+  },
+  {
+    "start": 16.84,
+    "end": 22.08,
+    "text": "And so in this video, we'll analyze this unusual option activity to find out if this wealthy"
+  },
+  {
+    "start": 22.08,
+    "end": 27.12,
+    "text": "investor is bullish, implying, or bearish, and selling."
+  },
+  {
+    "start": 27.12,
+    "end": 32.04,
+    "text": "As we all know, the rich have more access to exclusive research and information, including"
+  },
+  {
+    "start": 32.04,
+    "end": 37.48,
+    "text": "leaked insider information, such as earnings reports, to make better, smarter financial"
+  },
+  {
+    "start": 37.48,
+    "end": 38.68,
+    "text": "decisions."
+  },
+  {
+    "start": 38.68,
+    "end": 43.56,
+    "text": "This is how smart money always stays one step ahead, well before the rest of the market"
+  },
+  {
+    "start": 43.56,
+    "end": 44.8,
+    "text": "catches on."
+  },
+  {
+    "start": 44.8,
+    "end": 49.92,
+    "text": "And so without further ado, let's dive into our data analysis so that our subscribers and"
+  },
+  {
+    "start": 49.92,
+    "end": 53.4,
+    "text": "members can profit from this deep knowledge too."
+  },
+  {
+    "start": 53.4,
+    "end": 59.0,
+    "text": "As we can see here on the options time and sales tape, on August 1st, we have multiple"
+  },
+  {
+    "start": 59.0,
+    "end": 67.08,
+    "text": "trades happening for these same options that expire September 19th at the five strike"
+  },
+  {
+    "start": 67.08,
+    "end": 70.96,
+    "text": "calls and the 12 strike calls."
+  },
+  {
+    "start": 70.96,
+    "end": 77.6,
+    "text": "And so this is a vertical call spread strategy where they were buying the calls at the five"
+  },
+  {
+    "start": 77.6,
+    "end": 81.08,
+    "text": "strike and selling the 12 strike."
+  },
+  {
+    "start": 81.08,
+    "end": 84.32,
+    "text": "So we can calculate the cost of this trade."
+  },
+  {
+    "start": 84.32,
+    "end": 89.96,
+    "text": "We have 5,000 plus 5,000 plus another 4,000."
+  },
+  {
+    "start": 89.96,
+    "end": 96.44,
+    "text": "So that is a total of 14,000 contracts for each of these trades."
+  },
+  {
+    "start": 96.44,
+    "end": 104.48,
+    "text": "So we have a price here of 250 for the five strike calls and we have a price of 100 for the"
+  },
+  {
+    "start": 104.48,
+    "end": 107.08,
+    "text": "12 strike calls that they sold."
+  },
+  {
+    "start": 107.08,
+    "end": 116.72,
+    "text": "Which means that each of these trades costs 250 minus 100, that is 150 dollars per trade"
+  },
+  {
+    "start": 116.72,
+    "end": 118.04,
+    "text": "or contract."
+  },
+  {
+    "start": 118.04,
+    "end": 124.12,
+    "text": "And since there was a total of 14,000 contracts, we multiply that out and we get a total trade"
+  },
+  {
+    "start": 124.12,
+    "end": 128.24,
+    "text": "cost of 2.1 million dollars."
+  },
+  {
+    "start": 128.24,
+    "end": 134.48,
+    "text": "But keep in mind, this trade is higher risk because it is reporting earnings very soon."
+  },
+  {
+    "start": 134.48,
+    "end": 139.32,
+    "text": "And so if you want access to the lower risk, higher probability of profit trades, then"
+  },
+  {
+    "start": 139.32,
+    "end": 140.32,
+    "text": "go to our website."
+  },
+  {
+    "start": 140.32,
+    "end": 145.84,
+    "text": "We'll put a link at the top here where you can see exactly when and which stocks wealthy"
+  },
+  {
+    "start": 145.84,
+    "end": 150.52,
+    "text": "investors are trading on Wall Street so that you can have the same opportunities as the"
+  },
+  {
+    "start": 150.52,
+    "end": 151.6,
+    "text": "rich."
+  },
+  {
+    "start": 151.6,
+    "end": 155.2,
+    "text": "Because if the rich get richer, why shouldn't you?"
+  },
+  {
+    "start": 155.2,
+    "end": 160.76,
+    "text": "Now with that said, we still took this trade, but we used position sizing to manage our"
+  },
+  {
+    "start": 160.84,
+    "end": 161.84,
+    "text": "risk."
+  },
+  {
+    "start": 161.84,
+    "end": 168.28,
+    "text": "As you can see here on the options chain, for the September 19 options at the five strike"
+  },
+  {
+    "start": 168.28,
+    "end": 174.52,
+    "text": "calls, our position is here, POS stands for our position and the green color indicates"
+  },
+  {
+    "start": 174.52,
+    "end": 176.4,
+    "text": "a buy position."
+  },
+  {
+    "start": 176.4,
+    "end": 182.44,
+    "text": "And at the 12 strike calls, we have a red color, which indicates a sell position."
+  },
+  {
+    "start": 182.44,
+    "end": 189.36,
+    "text": "And notice here, we have over 20,000 open contracts in the open interest, showing very strong"
+  },
+  {
+    "start": 189.36,
+    "end": 193.32,
+    "text": "activity and interest for these specific options."
+  },
+  {
+    "start": 193.32,
+    "end": 199.92,
+    "text": "And based on our analysis, this wealthy investor bought the five strike calls and they sold"
+  },
+  {
+    "start": 199.92,
+    "end": 207.44,
+    "text": "the 12 strike calls for 150 of debit each as we calculated and saw earlier on the options"
+  },
+  {
+    "start": 207.44,
+    "end": 208.84,
+    "text": "timing sales tape."
+  },
+  {
+    "start": 208.84,
+    "end": 214.44,
+    "text": "And so when we analyze this trade on the risk profile, where the profit or loss shows"
+  },
+  {
+    "start": 214.44,
+    "end": 220.88,
+    "text": "up here and the X axis represents the share price of the stock, which is currently trading"
+  },
+  {
+    "start": 220.88,
+    "end": 226.28,
+    "text": "over here and the Y axis represents the profit or loss."
+  },
+  {
+    "start": 226.28,
+    "end": 228.92,
+    "text": "Note the zero break even line over here."
+  },
+  {
+    "start": 228.92,
+    "end": 234.4,
+    "text": "And so when the stock is trading below the zero break even line as the share price goes"
+  },
+  {
+    "start": 234.4,
+    "end": 238.24,
+    "text": "down, this trade becomes more negative, more loss."
+  },
+  {
+    "start": 238.24,
+    "end": 242.88,
+    "text": "And as the share price goes up, this trade becomes more positive, more profitable."
+  },
+  {
+    "start": 242.88,
+    "end": 247.12,
+    "text": "Because this trade is going long bullish on attire pharma."
+  },
+  {
+    "start": 247.12,
+    "end": 250.36,
+    "text": "And we can confirm this on the options Greeks."
+  },
+  {
+    "start": 250.36,
+    "end": 253.6,
+    "text": "We can see here that we have a positive delta trade."
+  },
+  {
+    "start": 253.6,
+    "end": 258.08,
+    "text": "If it was a short bearish trade, we would see a negative delta instead."
+  },
+  {
+    "start": 258.08,
+    "end": 263.16,
+    "text": "But keep in mind the risk with this trade, you can see here the break even on this trade"
+  },
+  {
+    "start": 263.16,
+    "end": 265.88,
+    "text": "moves higher as time goes on."
+  },
+  {
+    "start": 265.88,
+    "end": 271.08,
+    "text": "And so you can see that as time goes on to the expiration date, which is represented here"
+  },
+  {
+    "start": 271.08,
+    "end": 277.24,
+    "text": "on the blue line, even though we bought the call options at the $5 strike price, the stock"
+  },
+  {
+    "start": 277.24,
+    "end": 285.56,
+    "text": "needs to trade above $6.50 per share for this trade to be profitable at expiration."
+  },
+  {
+    "start": 285.56,
+    "end": 290.4,
+    "text": "Because of this added risk, along with other factors, we only took a small position in"
+  },
+  {
+    "start": 290.4,
+    "end": 291.48,
+    "text": "this trade."
+  },
+  {
+    "start": 291.48,
+    "end": 296.2,
+    "text": "We don't invest a lot of capital into these higher risk trades."
+  },
+  {
+    "start": 296.2,
+    "end": 301.84,
+    "text": "Instead, we focus most of our capital on the lower risk higher probability of profit trades."
+  },
+  {
+    "start": 301.84,
+    "end": 304.0,
+    "text": "The kind of trades we share on our website."
+  },
+  {
+    "start": 304.0,
+    "end": 305.88,
+    "text": "We'll link that over here."
+  },
+  {
+    "start": 305.88,
+    "end": 307.28,
+    "text": "Let us know in the comments."
+  },
+  {
+    "start": 307.28,
+    "end": 311.4,
+    "text": "Do you think attire pharma will move higher or drop lower?"
+  },
+  {
+    "start": 311.4,
+    "end": 315.88,
+    "text": "As always, please like, subscribe, and until next time, let's keep tracking the trades"
+  },
+  {
+    "start": 315.88,
+    "end": 319.64,
+    "text": "of the rich so everyday investors can profit too."
+  },
+  {
+    "start": 319.64,
+    "end": 322.08,
+    "text": "Take care and have a wonderful day."
+  }
+]

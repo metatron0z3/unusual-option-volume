@@ -1,0 +1,692 @@
+[
+  {
+    "start": 0.0,
+    "end": 9.28,
+    "text": "We just made over 200% profit as our options trade on PDD stock expires, and now we detected"
+  },
+  {
+    "start": 9.28,
+    "end": 12.76,
+    "text": "a new trade worth 4 million dollars."
+  },
+  {
+    "start": 12.76,
+    "end": 15.24,
+    "text": "But here's what makes this even more interesting."
+  },
+  {
+    "start": 15.24,
+    "end": 21.4,
+    "text": "PDD, the company behind the online shopping platform Timu, is set to report earnings in"
+  },
+  {
+    "start": 21.4,
+    "end": 24.76,
+    "text": "just a few days on August 25th."
+  },
+  {
+    "start": 24.76,
+    "end": 30.96,
+    "text": "So in this video we'll show you how we updated our trade based on this new data, setting"
+  },
+  {
+    "start": 30.96,
+    "end": 34.92,
+    "text": "up a strategy to trade earnings risk-free."
+  },
+  {
+    "start": 34.92,
+    "end": 40.94,
+    "text": "That means we can gain more profits if the stock moves higher while taking no loss if"
+  },
+  {
+    "start": 40.94,
+    "end": 42.64,
+    "text": "it drops lower."
+  },
+  {
+    "start": 42.64,
+    "end": 47.48,
+    "text": "And so if you've been following our work, or subscribed to our channel, you'll know"
+  },
+  {
+    "start": 47.48,
+    "end": 54.08,
+    "text": "that on this day, July 8th, before the stock climbed 15%."
+  },
+  {
+    "start": 54.08,
+    "end": 58.76,
+    "text": "We detected an unusual trade placed by a wealthy investor."
+  },
+  {
+    "start": 58.76,
+    "end": 65.44,
+    "text": "This was the video that we shared on our channel about one month ago, analyzing a 10 million"
+  },
+  {
+    "start": 65.44,
+    "end": 72.64,
+    "text": "dollar options trade to help determine whether it was the right time to buy PDD stock."
+  },
+  {
+    "start": 72.64,
+    "end": 79.0,
+    "text": "And after analyzing the data, it was clearly flashing a buy signal, indicating a potential"
+  },
+  {
+    "start": 79.0,
+    "end": 80.52,
+    "text": "stock rally."
+  },
+  {
+    "start": 80.52,
+    "end": 86.48,
+    "text": "So we entered our bullish trade based on our analysis, and as it turns out, that analysis"
+  },
+  {
+    "start": 86.48,
+    "end": 92.96,
+    "text": "was correct and highly profitable, because PDD stock is now trading much higher."
+  },
+  {
+    "start": 92.96,
+    "end": 95.96,
+    "text": "So that trade has paid off big."
+  },
+  {
+    "start": 95.96,
+    "end": 101.12,
+    "text": "If you want to learn how we predicted this stock rally, we'll link this video at the top."
+  },
+  {
+    "start": 101.12,
+    "end": 105.6,
+    "text": "Make sure to subscribe and hit the notification bell so you don't miss out on these very"
+  },
+  {
+    "start": 105.6,
+    "end": 107.96,
+    "text": "profitable opportunities."
+  },
+  {
+    "start": 107.96,
+    "end": 112.28,
+    "text": "Now how much profit do we actually make from this trade?"
+  },
+  {
+    "start": 112.28,
+    "end": 116.72,
+    "text": "Understanding the size of that profit is important, because it's what let us get the best"
+  },
+  {
+    "start": 116.72,
+    "end": 123.08,
+    "text": "of both worlds, closing our trade to take profits, but then opening a new trade to stay"
+  },
+  {
+    "start": 123.08,
+    "end": 126.68,
+    "text": "in so we don't miss out on more gains."
+  },
+  {
+    "start": 126.68,
+    "end": 132.64,
+    "text": "And so if we had simply bought the stock by using shares, we'd be looking at a solid"
+  },
+  {
+    "start": 132.64,
+    "end": 139.68,
+    "text": "15% gain, but since we used call options, instead of just buying shares, our profits"
+  },
+  {
+    "start": 139.68,
+    "end": 146.6,
+    "text": "were even higher, thanks to the leverage that options provide to amplify returns, capturing"
+  },
+  {
+    "start": 146.6,
+    "end": 148.72,
+    "text": "even bigger gains."
+  },
+  {
+    "start": 148.72,
+    "end": 151.4,
+    "text": "So what was our return on investment?"
+  },
+  {
+    "start": 151.4,
+    "end": 158.12,
+    "text": "Well, let's take a look at our original analysis using the risk profile graph, focusing"
+  },
+  {
+    "start": 158.12,
+    "end": 166.68,
+    "text": "on our August 22 options at the 110 straight calls, priced at 5.10 per contract when we entered"
+  },
+  {
+    "start": 166.68,
+    "end": 168.08,
+    "text": "this trade."
+  },
+  {
+    "start": 168.08,
+    "end": 173.32,
+    "text": "And remember, this shows option prices, so we either move the decimal two places to the"
+  },
+  {
+    "start": 173.32,
+    "end": 180.28,
+    "text": "right or multiply by 100, since each option contract controls 100 shares of stock."
+  },
+  {
+    "start": 180.28,
+    "end": 186.4,
+    "text": "That means each option contract initially costs 510 dollars."
+  },
+  {
+    "start": 186.4,
+    "end": 192.64,
+    "text": "And so on this graph, our profit or loss shows up here, and the X-axis represents the"
+  },
+  {
+    "start": 192.64,
+    "end": 198.4,
+    "text": "share price of the stock, which is currently trading over here, and the Y-axis represents"
+  },
+  {
+    "start": 198.4,
+    "end": 201.36,
+    "text": "the amount of profit or loss."
+  },
+  {
+    "start": 201.36,
+    "end": 206.0,
+    "text": "Keep in mind, this graph already factors in the cost of the trade."
+  },
+  {
+    "start": 206.0,
+    "end": 211.16,
+    "text": "That's why you can see on the blue line that if the stock had dropped down, it would"
+  },
+  {
+    "start": 211.16,
+    "end": 216.44,
+    "text": "have been a negative 510 dollar loss per contract."
+  },
+  {
+    "start": 216.44,
+    "end": 219.92,
+    "text": "But instead, it went up to about here."
+  },
+  {
+    "start": 219.92,
+    "end": 226.2,
+    "text": "So we have a profit of 1,331 dollars per contract."
+  },
+  {
+    "start": 226.2,
+    "end": 234.2,
+    "text": "And so to calculate the profit percentage, we take the profit of 1,331 dollars and divide"
+  },
+  {
+    "start": 234.2,
+    "end": 243.04,
+    "text": "it by the initial cost of 510 dollars, and then multiply by 100 to express it as a percentage."
+  },
+  {
+    "start": 243.04,
+    "end": 248.6,
+    "text": "And that gives us a return of 260% profit."
+  },
+  {
+    "start": 248.6,
+    "end": 253.76,
+    "text": "And remember, the stock itself only gained about 15%."
+  },
+  {
+    "start": 253.76,
+    "end": 260.96,
+    "text": "But by using options, instead of just buying shares, we turn that into over 200% profit."
+  },
+  {
+    "start": 260.96,
+    "end": 263.76,
+    "text": "That's more than 10X that stocks move."
+  },
+  {
+    "start": 263.76,
+    "end": 265.72,
+    "text": "That's the power of options."
+  },
+  {
+    "start": 265.72,
+    "end": 272.32,
+    "text": "And so this is yet another real-time example of how we keep winning using data-driven analysis"
+  },
+  {
+    "start": 272.32,
+    "end": 276.56,
+    "text": "and trading strategies that track the trades of wealthy investors."
+  },
+  {
+    "start": 276.56,
+    "end": 282.12,
+    "text": "So if you want to get access to deep insights like this, head over to our website."
+  },
+  {
+    "start": 282.12,
+    "end": 283.96,
+    "text": "We'll put a link up here."
+  },
+  {
+    "start": 283.96,
+    "end": 288.92,
+    "text": "Keep in mind, if you join the membership through our website instead of YouTube, you'll also"
+  },
+  {
+    "start": 288.92,
+    "end": 295.36,
+    "text": "receive additional trade alerts by email, giving you even deeper access, where you can"
+  },
+  {
+    "start": 295.36,
+    "end": 302.16,
+    "text": "see in real-time when and which stocks wealthy investors are trading on Wall Street, so that"
+  },
+  {
+    "start": 302.16,
+    "end": 305.76,
+    "text": "you can have the same opportunities as the rich."
+  },
+  {
+    "start": 305.76,
+    "end": 309.76,
+    "text": "Because if the rich get richer, why shouldn't you?"
+  },
+  {
+    "start": 309.76,
+    "end": 315.08,
+    "text": "Now with that being said, not all trades by wealthy investors are winners."
+  },
+  {
+    "start": 315.08,
+    "end": 317.12,
+    "text": "Some end up as losses."
+  },
+  {
+    "start": 317.12,
+    "end": 319.16,
+    "text": "That's the reality of trading."
+  },
+  {
+    "start": 319.16,
+    "end": 325.2,
+    "text": "But as long as we use strategies with a better risk-reward setup to maximize profits and"
+  },
+  {
+    "start": 325.2,
+    "end": 331.08,
+    "text": "minimize losses, then we can stay consistently profitable over the long run."
+  },
+  {
+    "start": 331.08,
+    "end": 337.8,
+    "text": "And so as a real-time example, let's go over how we updated this trade into a risk-free"
+  },
+  {
+    "start": 337.8,
+    "end": 346.0,
+    "text": "option strategy with no possible loss based on the new data of a $4 million trade."
+  },
+  {
+    "start": 346.0,
+    "end": 350.52,
+    "text": "So first, let's take a look at our trade on the option chain."
+  },
+  {
+    "start": 350.52,
+    "end": 359.08,
+    "text": "These August 22 options that are expiring, those same 110 strike call options that we bought"
+  },
+  {
+    "start": 359.08,
+    "end": 371.12,
+    "text": "are now worth between a bid price of $1,290 to the ask price of $1,375 per contract."
+  },
+  {
+    "start": 371.12,
+    "end": 377.84,
+    "text": "Remember, these options were only going for a price of $510 each when we entered this"
+  },
+  {
+    "start": 377.84,
+    "end": 378.84,
+    "text": "trade."
+  },
+  {
+    "start": 378.84,
+    "end": 382.52,
+    "text": "That's why our trade is extremely profitable."
+  },
+  {
+    "start": 382.52,
+    "end": 389.56,
+    "text": "And notice how there are 30,000 contracts still open, showing strong interest here."
+  },
+  {
+    "start": 389.56,
+    "end": 395.76,
+    "text": "But since they are expiring, we closed our position by selling them, locking in profits,"
+  },
+  {
+    "start": 395.76,
+    "end": 398.88,
+    "text": "and rolling to a later expiration date."
+  },
+  {
+    "start": 398.88,
+    "end": 400.56,
+    "text": "And we didn't just pick any."
+  },
+  {
+    "start": 400.56,
+    "end": 403.0,
+    "text": "We based it on the new data."
+  },
+  {
+    "start": 403.0,
+    "end": 409.08,
+    "text": "As we can see here on the options time and sales tape, we targeted the most unusual trade"
+  },
+  {
+    "start": 409.08,
+    "end": 413.72,
+    "text": "on August 21st at 10.27 AM."
+  },
+  {
+    "start": 413.72,
+    "end": 419.4,
+    "text": "These September 26 options at the 128 strike calls."
+  },
+  {
+    "start": 419.4,
+    "end": 427.6,
+    "text": "We can see that a quantity of 5,000 contracts were traded at a price of $405 each."
+  },
+  {
+    "start": 427.6,
+    "end": 430.56,
+    "text": "But it wasn't just 5,000 contracts."
+  },
+  {
+    "start": 430.56,
+    "end": 437.08,
+    "text": "Notice more over here, at the same time, for these same options at the same strike and"
+  },
+  {
+    "start": 437.08,
+    "end": 442.04,
+    "text": "same price, 2,626 contracts."
+  },
+  {
+    "start": 442.04,
+    "end": 445.2,
+    "text": "But there's actually more than what we see here."
+  },
+  {
+    "start": 445.2,
+    "end": 451.8,
+    "text": "That's why we always take a closer look at the data to improve the accuracy of our analysis."
+  },
+  {
+    "start": 451.8,
+    "end": 457.84,
+    "text": "So let's check how many open contracts existed before this unusual trade was made."
+  },
+  {
+    "start": 457.84,
+    "end": 463.76,
+    "text": "This is the historical data from August 20th, the day before this unusual option activity"
+  },
+  {
+    "start": 463.76,
+    "end": 466.72,
+    "text": "happened on August 21st."
+  },
+  {
+    "start": 466.72,
+    "end": 474.2,
+    "text": "And looking at the September 26 options at the 128 strike calls, there were only 10 open"
+  },
+  {
+    "start": 474.2,
+    "end": 476.16,
+    "text": "contracts."
+  },
+  {
+    "start": 476.16,
+    "end": 482.08,
+    "text": "And now that the data has updated, let's examine the option chain for the same September"
+  },
+  {
+    "start": 482.08,
+    "end": 487.2,
+    "text": "26 options at the 128 strike calls."
+  },
+  {
+    "start": 487.2,
+    "end": 494.88,
+    "text": "And we can see that it has now jumped to 10,000 open contracts, a significant increase"
+  },
+  {
+    "start": 494.88,
+    "end": 498.28,
+    "text": "from just 10 contracts previously."
+  },
+  {
+    "start": 498.28,
+    "end": 502.68,
+    "text": "This clearly shows strong interest in these options now."
+  },
+  {
+    "start": 502.68,
+    "end": 509.6,
+    "text": "So this tells us that this wealthy investor opened new contracts here on August 21st because"
+  },
+  {
+    "start": 509.6,
+    "end": 516.16,
+    "text": "the spike in open interest confirms these were not just day trades that closed out."
+  },
+  {
+    "start": 516.16,
+    "end": 519.28,
+    "text": "This wealthy investor is holding the position."
+  },
+  {
+    "start": 519.28,
+    "end": 524.68,
+    "text": "And with this kind of size, they're making a strong directional bet and putting real money"
+  },
+  {
+    "start": 524.68,
+    "end": 526.24,
+    "text": "on the line."
+  },
+  {
+    "start": 526.24,
+    "end": 527.24,
+    "text": "How much?"
+  },
+  {
+    "start": 527.24,
+    "end": 529.08,
+    "text": "Well, let's do the math."
+  },
+  {
+    "start": 529.08,
+    "end": 536.68,
+    "text": "We can estimate the cost of this new trade by multiplying the 10,000 contracts by $405"
+  },
+  {
+    "start": 536.68,
+    "end": 537.68,
+    "text": "each."
+  },
+  {
+    "start": 537.68,
+    "end": 542.2,
+    "text": "The same price we saw earlier on the options time in sales tape."
+  },
+  {
+    "start": 542.2,
+    "end": 550.76,
+    "text": "And this equals a total trade size of approximately $4 million for this unusual option activity."
+  },
+  {
+    "start": 550.76,
+    "end": 556.64,
+    "text": "But keep in mind, earnings are just a few days away, which makes this trade riskier than"
+  },
+  {
+    "start": 556.72,
+    "end": 560.76,
+    "text": "the more selective trades we share inside our membership."
+  },
+  {
+    "start": 560.76,
+    "end": 566.56,
+    "text": "So if you want to get access to those lower risk trades with a higher probability of profit,"
+  },
+  {
+    "start": 566.56,
+    "end": 570.76,
+    "text": "then head over to our website, the links in the description below."
+  },
+  {
+    "start": 570.76,
+    "end": 575.84,
+    "text": "With that said, even though this trade carries higher risk, we still took it."
+  },
+  {
+    "start": 575.84,
+    "end": 579.0,
+    "text": "But that's because we already managed our risk."
+  },
+  {
+    "start": 579.0,
+    "end": 586.04,
+    "text": "As you can see here, we have a new position, POS marks our position and the green color"
+  },
+  {
+    "start": 586.04,
+    "end": 588.44,
+    "text": "indicates a buy position."
+  },
+  {
+    "start": 588.44,
+    "end": 593.88,
+    "text": "But remember, we closed our previous trade to lock in profits and rolled those gains"
+  },
+  {
+    "start": 593.88,
+    "end": 596.28,
+    "text": "into this new position."
+  },
+  {
+    "start": 596.28,
+    "end": 603.32,
+    "text": "That means we entered this new trade at a credit, not a debit, making it a risk-free setup"
+  },
+  {
+    "start": 603.32,
+    "end": 606.64,
+    "text": "using only profits from our earlier trade."
+  },
+  {
+    "start": 606.64,
+    "end": 612.72,
+    "text": "And so when we analyze our trade now, you can see here on the risk profile graph, the"
+  },
+  {
+    "start": 612.72,
+    "end": 619.72,
+    "text": "buy position cancels out the sell position because they are the same August 22 options"
+  },
+  {
+    "start": 619.72,
+    "end": 622.56,
+    "text": "at the 110 straight calls."
+  },
+  {
+    "start": 622.56,
+    "end": 629.76,
+    "text": "So we are just left with the 128 straight calls that expire September 26."
+  },
+  {
+    "start": 629.76,
+    "end": 636.84,
+    "text": "And so on the graph, you can see that if the stock drops after earnings, our trade will"
+  },
+  {
+    "start": 636.84,
+    "end": 639.48,
+    "text": "not have any negative loss."
+  },
+  {
+    "start": 639.48,
+    "end": 643.88,
+    "text": "Because we've locked in more profits than the cost of our new trade."
+  },
+  {
+    "start": 643.88,
+    "end": 647.52,
+    "text": "This is how we manage risk by minimizing losses."
+  },
+  {
+    "start": 647.52,
+    "end": 653.84,
+    "text": "And in this case, we eliminated any possible loss while still staying in the trade to gain"
+  },
+  {
+    "start": 653.84,
+    "end": 657.08,
+    "text": "more profits if the stock moves higher."
+  },
+  {
+    "start": 657.08,
+    "end": 662.68,
+    "text": "But remember, this was only possible because we followed that wealthy investor early back"
+  },
+  {
+    "start": 662.68,
+    "end": 666.16,
+    "text": "on this day when the stock was lower."
+  },
+  {
+    "start": 666.16,
+    "end": 671.04,
+    "text": "So if you missed our regional analysis, we'll link that video here so you can see how we"
+  },
+  {
+    "start": 671.04,
+    "end": 679.96,
+    "text": "ended up with 260% profit, which allows us to now hold a risk-free trade with zero downside"
+  },
+  {
+    "start": 679.96,
+    "end": 681.8,
+    "text": "going into earnings."
+  },
+  {
+    "start": 681.8,
+    "end": 688.2,
+    "text": "For more strategies, visit our website, we'll link it here, take care, and have a wonderful"
+  },
+  {
+    "start": 688.2,
+    "end": 688.64,
+    "text": "day."
+  }
+]
