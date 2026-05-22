@@ -1,0 +1,3548 @@
+{
+  "AI-01-06-25": {
+    "pre-trade": {
+      "source_folder": "AI-01-06-25",
+      "ticker": "AI",
+      "underlying": "C3.ai",
+      "trade_datetime": "2025-05-29T13:32:43",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "rolled_to_trade",
+          "instrument": {
+            "expiration_date": "2025-06-20",
+            "strike": 28,
+            "type": "call",
+            "symbol_text": "20 JUN 25 28 C"
+          },
+          "quantity_contracts": 38605,
+          "price_per_share": 2.23,
+          "price_per_contract": 223,
+          "notional_value_usd": 8608915
+        },
+        {
+          "role": "closing_trade",
+          "instrument": {
+            "expiration_date": "2025-06-20",
+            "strike": 22.5,
+            "type": "call",
+            "symbol_text": "20 JUN 25 22.5 C"
+          },
+          "quantity_contracts": 38605,
+          "price_per_share": 6.5,
+          "price_per_contract": 650,
+          "notional_value_usd": 25093250
+        },
+        {
+          "role": "prior_trade",
+          "instrument": {
+            "expiration_date": "2025-06-20",
+            "strike": 22.5,
+            "type": "call",
+            "symbol_text": "20 JUN 25 22.5 C"
+          },
+          "quantity_contracts": 40055,
+          "price_per_share": 2.49,
+          "price_per_contract": 249,
+          "notional_value_usd": 9973695
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "roll",
+          "exit"
+        ],
+        "summary": "The video says the investor closed profitable June 20 22.5 calls and rolled into June 20 28 calls. The new 28 call position is described as the open bullish trade, funded by gains from the earlier position.",
+        "payoff_timeline": "a week to a month",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            68.08,
+            92.04
+          ],
+          "note": "Transcript identifies the May 29 13:32:43 trades in the June 20 28C and 22.5C."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            298.6,
+            361.76
+          ],
+          "note": "Transcript says the 22.5C was closed and rolled into the 28C, with $8.6M value."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "AI-01-06-25",
+      "ticker": "AI",
+      "trade_datetime": "2025-05-29T13:32:43",
+      "measured_trade": {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-06-20",
+          "strike": 28,
+          "type": "call",
+          "symbol_text": "20 JUN 25 28 C"
+        },
+        "quantity_contracts": 38605,
+        "premium_paid_per_share": 2.23,
+        "premium_paid_per_contract": 223,
+        "notional_value_usd": 8608915
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-05-29",
+          "close": 27.8
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-06-20",
+          "close": 23.6,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-06-27",
+          "close": 24.24
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "LOSS",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 0,
+        "profit_loss_per_share": -2.23,
+        "return_percent": -100
+      },
+      "analysis": {
+        "trade_setup": "Measured the rolled_to_trade in 2025-06-20 $28 call at $2.23 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says the investor closed profitable June 20 22.5 calls and rolled into June 20 28 calls. The new 28 call position is described as the open bullish trade, funded by gains from the earlier position.",
+        "performance_analysis": "AI closed at $27.8 on 2025-05-29 and at $23.6 on 2025-06-20 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $0 per share versus $2.23 premium, for $-2.23 per-share P&L and -100% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "ALK-28-05-25": {
+    "pre-trade": {
+      "source_folder": "ALK-28-05-25",
+      "ticker": "ALK",
+      "underlying": "Alaska Air",
+      "trade_datetime": "2025-05-23T10:36:29",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "closing_trade",
+          "instrument": {
+            "expiration_date": "2025-06-20",
+            "strike": 57.5,
+            "type": "call",
+            "symbol_text": "20 JUN 25 57.5 C"
+          },
+          "quantity_contracts": 5265,
+          "price_per_share": null,
+          "price_per_contract": null,
+          "notional_value_usd": null
+        },
+        {
+          "role": "rolled_to_trade",
+          "instrument": {
+            "expiration_date": "2025-10-17",
+            "strike": 57.5,
+            "type": "call",
+            "symbol_text": "17 OCT 25 57.5 C"
+          },
+          "quantity_contracts": 5265,
+          "price_per_share": 3.4,
+          "price_per_contract": 340,
+          "notional_value_usd": 1790100
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "roll",
+          "opening",
+          "closing"
+        ],
+        "summary": "The video concludes the June 20 57.5 calls were closed and the position was rolled to the October 17 57.5 calls. The October calls are described as newly opened and bought, creating a long bullish ALK position.",
+        "payoff_timeline": "longer than three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            57.92,
+            81.6
+          ],
+          "note": "Transcript identifies May 23 10:36:29, June and October 57.5 calls, and 5,265 contracts."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            199.64,
+            258.36
+          ],
+          "note": "Transcript says the June calls were closed, October calls were opened, and value was about $1.7M."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "ALK-28-05-25",
+      "ticker": "ALK",
+      "trade_datetime": "2025-05-23T10:36:29",
+      "measured_trade": {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 57.5,
+          "type": "call",
+          "symbol_text": "17 OCT 25 57.5 C"
+        },
+        "quantity_contracts": 5265,
+        "premium_paid_per_share": 3.4,
+        "premium_paid_per_contract": 340,
+        "notional_value_usd": 1790100
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-05-23",
+          "close": 50.71
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-10-17",
+          "close": 47.31,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-10-24",
+          "close": 43.77
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "LOSS",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 0,
+        "profit_loss_per_share": -3.4,
+        "return_percent": -100
+      },
+      "analysis": {
+        "trade_setup": "Measured the rolled_to_trade in 2025-10-17 $57.5 call at $3.4 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video concludes the June 20 57.5 calls were closed and the position was rolled to the October 17 57.5 calls. The October calls are described as newly opened and bought, creating a long bullish ALK position.",
+        "performance_analysis": "ALK closed at $50.71 on 2025-05-23 and at $47.31 on 2025-10-17 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $0 per share versus $3.4 premium, for $-3.4 per-share P&L and -100% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "ANET-13-06-25": {
+    "pre-trade": {
+      "source_folder": "ANET-13-06-25",
+      "ticker": "ANET",
+      "underlying": "Arista Networks",
+      "trade_datetime": "2025-06-11T15:50:00",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2025-11-21",
+            "strike": 125,
+            "type": "call",
+            "symbol_text": "21 NOV 25 125 C"
+          },
+          "quantity_contracts": 5471,
+          "price_per_share": 3.7,
+          "price_per_contract": 370,
+          "notional_value_usd": 2024270
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "The video uses the open interest increase from 627 to 6,098 contracts to classify the November 125 calls as new opening buys. It describes the position as long bullish with positive delta.",
+        "payoff_timeline": "longer than three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            61.6,
+            83.64
+          ],
+          "note": "Transcript identifies June 11 15:50, November 21 125 calls, and about $3.70 price."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            102.24,
+            164.44
+          ],
+          "note": "Transcript calculates 5,471 new contracts and about $2M cost."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "ANET-13-06-25",
+      "ticker": "ANET",
+      "trade_datetime": "2025-06-11T15:50:00",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-11-21",
+          "strike": 125,
+          "type": "call",
+          "symbol_text": "21 NOV 25 125 C"
+        },
+        "quantity_contracts": 5471,
+        "premium_paid_per_share": 3.7,
+        "premium_paid_per_contract": 370,
+        "notional_value_usd": 2024270
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-11",
+          "close": 94.21
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-11-21",
+          "close": 117.43,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-11-28",
+          "close": 130.68
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "LOSS",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 0,
+        "profit_loss_per_share": -3.7,
+        "return_percent": -100
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2025-11-21 $125 call at $3.7 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video uses the open interest increase from 627 to 6,098 contracts to classify the November 125 calls as new opening buys. It describes the position as long bullish with positive delta.",
+        "performance_analysis": "ANET closed at $94.21 on 2025-06-11 and at $117.43 on 2025-11-21 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $0 per share versus $3.7 premium, for $-3.7 per-share P&L and -100% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "APLD-07-06-25": {
+    "pre-trade": {
+      "source_folder": "APLD-07-06-25",
+      "ticker": "APLD",
+      "underlying": "Applied Digital",
+      "trade_datetime": "2025-06-04T11:51:00",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "closing_trade",
+          "instrument": {
+            "expiration_date": "2025-07-18",
+            "strike": 12,
+            "type": "call",
+            "symbol_text": "18 JUL 25 12 C"
+          },
+          "quantity_contracts": null,
+          "price_per_share": null,
+          "price_per_contract": null,
+          "notional_value_usd": null
+        },
+        {
+          "role": "rolled_to_trade",
+          "instrument": {
+            "expiration_date": "2025-07-18",
+            "strike": 15,
+            "type": "call",
+            "symbol_text": "18 JUL 25 15 C"
+          },
+          "quantity_contracts": null,
+          "price_per_share": null,
+          "price_per_contract": null,
+          "notional_value_usd": null
+        },
+        {
+          "role": "hedge",
+          "instrument": {
+            "expiration_date": "2025-07-18",
+            "strike": 20,
+            "type": "call",
+            "symbol_text": "18 JUL 25 20 C"
+          },
+          "quantity_contracts": null,
+          "price_per_share": null,
+          "price_per_contract": null,
+          "notional_value_usd": null
+        },
+        {
+          "role": "prior_trade",
+          "instrument": {
+            "expiration_date": "2025-07-18",
+            "strike": 12,
+            "type": "call",
+            "symbol_text": "18 JUL 25 12 C"
+          },
+          "quantity_contracts": null,
+          "price_per_share": 1.15,
+          "price_per_contract": 115,
+          "notional_value_usd": null
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "roll",
+          "exit"
+        ],
+        "summary": "The video says the earlier July 18 12 calls produced a 160% profit, then the investor closed those calls and rolled into a 15/20 vertical call spread. The speaker describes the new spread as funded by locked-in gains and still bullish if APLD continues rising.",
+        "payoff_timeline": "a week to a month",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            127.12,
+            135.84
+          ],
+          "note": "Transcript identifies the earlier July 18 12C at $115 per contract."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            308.04,
+            470.16
+          ],
+          "note": "Transcript describes June 4 activity, closing 12C, buying 15C, selling 20C, and the vertical call spread."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "APLD-07-06-25",
+      "ticker": "APLD",
+      "trade_datetime": "2025-06-04T11:51:00",
+      "measured_trade": {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-07-18",
+          "strike": 15,
+          "type": "call",
+          "symbol_text": "18 JUL 25 15 C"
+        },
+        "quantity_contracts": null,
+        "premium_paid_per_share": null,
+        "premium_paid_per_contract": null,
+        "notional_value_usd": null
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-04",
+          "close": 13.25
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-07-18",
+          "close": 11.93,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-07-25",
+          "close": 10.75
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "INCOMPLETE",
+        "status": "incomplete",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": null,
+        "profit_loss_per_share": null,
+        "return_percent": null
+      },
+      "analysis": {
+        "trade_setup": "Measured the rolled_to_trade in 2025-07-18 $15 call at an unknown premium; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says the earlier July 18 12 calls produced a 160% profit, then the investor closed those calls and rolled into a 15/20 vertical call spread. The speaker describes the new spread as funded by locked-in gains and still bullish if APLD continues rising.",
+        "performance_analysis": "APLD closed at $13.25 on 2025-06-04 and at $11.93 on 2025-07-18 for the expiry measurement.",
+        "profit_loss_assessment": "The supported expiry payoff cannot be finalized from the available single-leg parameters and daily price history.",
+        "lessons_reflections": "Direction alone is not enough to grade this trade while 2 material limitations remain.",
+        "data_limitations": [
+          "Multiple open or hedging legs are present and the net payoff structure is not fully supported.",
+          "The measured leg has no paid premium per share."
+        ],
+        "confidence": "medium"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "BB-24-06-25": {
+    "pre-trade": {
+      "source_folder": "BB-24-06-25",
+      "ticker": "BB",
+      "underlying": "BlackBerry",
+      "trade_datetime": "2025-06-24T13:33:00",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2025-12-19",
+            "strike": 6,
+            "type": "call",
+            "symbol_text": "19 DEC 25 6 C"
+          },
+          "quantity_contracts": 10000,
+          "price_per_share": 0.31,
+          "price_per_contract": 31,
+          "notional_value_usd": 310000
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "The video says the December 19 6 calls were new opening trades because volume was 10,000 contracts while open interest was only 516. The investor is described as buying the calls before earnings, making the setup bullish but higher risk.",
+        "payoff_timeline": "longer than three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            53.48,
+            73.72
+          ],
+          "note": "Transcript identifies about 1:33 PM, December 19 6 calls, 4,000-contract print, and about $31 per contract."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            89.44,
+            123.96
+          ],
+          "note": "Transcript states 10,000 total volume, 516 open interest, and $310K trade value."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "BB-24-06-25",
+      "ticker": "BB",
+      "trade_datetime": "2025-06-24T13:33:00",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-12-19",
+          "strike": 6,
+          "type": "call",
+          "symbol_text": "19 DEC 25 6 C"
+        },
+        "quantity_contracts": 10000,
+        "premium_paid_per_share": 0.31,
+        "premium_paid_per_contract": 31,
+        "notional_value_usd": 310000
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-24",
+          "close": 4.33
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-12-19",
+          "close": 3.77,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-12-26",
+          "close": 3.97
+        },
+        "strike_hit_during_payoff_window": false
+      },
+      "profitability": {
+        "verdict": "LOSS",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 0,
+        "profit_loss_per_share": -0.31,
+        "return_percent": -100
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2025-12-19 $6 call at $0.31 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says the December 19 6 calls were new opening trades because volume was 10,000 contracts while open interest was only 516. The investor is described as buying the calls before earnings, making the setup bullish but higher risk.",
+        "performance_analysis": "BB closed at $4.33 on 2025-06-24 and at $3.77 on 2025-12-19 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $0 per share versus $0.31 premium, for $-0.31 per-share P&L and -100% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "BIIB-19-05-25": {
+    "pre-trade": {
+      "source_folder": "BIIB-19-05-25",
+      "ticker": "BIIB",
+      "underlying": "Biogen",
+      "trade_datetime": "2025-05-16T12:14:07",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2025-06-20",
+            "strike": 130,
+            "type": "call",
+            "symbol_text": "20 JUN 25 130 C"
+          },
+          "quantity_contracts": 4580,
+          "price_per_share": 3.1,
+          "price_per_contract": 310,
+          "notional_value_usd": 1419800
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "The video classifies the June 20 130 call trade as a new opening buy after open interest rose from 376 to about 7,000 contracts. It describes the position as long bullish with positive delta, but higher risk due to time decay.",
+        "payoff_timeline": "a week to a month",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            78,
+            112.04
+          ],
+          "note": "Transcript identifies May 16 12:14:07, June 20 130 calls, 4,580 contracts, and 3.10 price."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            224.08,
+            318.04
+          ],
+          "note": "Transcript uses open interest and analysis to classify the trade as an opening call buy."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "BIIB-19-05-25",
+      "ticker": "BIIB",
+      "trade_datetime": "2025-05-16T12:14:07",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-06-20",
+          "strike": 130,
+          "type": "call",
+          "symbol_text": "20 JUN 25 130 C"
+        },
+        "quantity_contracts": 4580,
+        "premium_paid_per_share": 3.1,
+        "premium_paid_per_contract": 310,
+        "notional_value_usd": 1419800
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-05-16",
+          "close": 125.59
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-06-20",
+          "close": 127.04,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-06-27",
+          "close": 126.08
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "LOSS",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 0,
+        "profit_loss_per_share": -3.1,
+        "return_percent": -100
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2025-06-20 $130 call at $3.1 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video classifies the June 20 130 call trade as a new opening buy after open interest rose from 376 to about 7,000 contracts. It describes the position as long bullish with positive delta, but higher risk due to time decay.",
+        "performance_analysis": "BIIB closed at $125.59 on 2025-05-16 and at $127.04 on 2025-06-20 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $0 per share versus $3.1 premium, for $-3.1 per-share P&L and -100% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "CNM-09-06-25": {
+    "pre-trade": {
+      "source_folder": "CNM-09-06-25",
+      "ticker": "CNM",
+      "underlying": "Core & Main",
+      "trade_datetime": "2025-06-09T13:27:03",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2025-07-18",
+            "strike": 57.5,
+            "type": "call",
+            "symbol_text": "18 JUL 25 57.5 C"
+          },
+          "quantity_contracts": 5037,
+          "price_per_share": 5.2,
+          "price_per_contract": 520,
+          "notional_value_usd": 2619240
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "The video says the July 18 57.5 calls were new opening trades before earnings because 5,000 contracts traded against only 60 open contracts. It describes the investor as buying calls and the setup as long bullish but high risk around earnings.",
+        "payoff_timeline": "a week to a month",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            57.2,
+            94.76
+          ],
+          "note": "Transcript identifies the time, July 18 57.5 calls, 5,037 contracts, 5.20 price, and $2.6M cost."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            131.04,
+            176.54
+          ],
+          "note": "Transcript classifies the contracts as new opening call buys."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "CNM-09-06-25",
+      "ticker": "CNM",
+      "trade_datetime": "2025-06-09T13:27:03",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-07-18",
+          "strike": 57.5,
+          "type": "call",
+          "symbol_text": "18 JUL 25 57.5 C"
+        },
+        "quantity_contracts": 5037,
+        "premium_paid_per_share": 5.2,
+        "premium_paid_per_contract": 520,
+        "notional_value_usd": 2619240
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-09",
+          "close": 59.33
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-07-18",
+          "close": 62,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-07-25",
+          "close": 65.77
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "LOSS",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 4.5,
+        "profit_loss_per_share": -0.7,
+        "return_percent": -13.46
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2025-07-18 $57.5 call at $5.2 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says the July 18 57.5 calls were new opening trades before earnings because 5,000 contracts traded against only 60 open contracts. It describes the investor as buying calls and the setup as long bullish but high risk around earnings.",
+        "performance_analysis": "CNM closed at $59.33 on 2025-06-09 and at $62 on 2025-07-18 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $4.5 per share versus $5.2 premium, for $-0.7 per-share P&L and -13.46% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "COIN-11-06-25": {
+    "pre-trade": {
+      "source_folder": "COIN-11-06-25",
+      "ticker": "COIN",
+      "underlying": "Coinbase",
+      "trade_datetime": "2025-06-10T11:11:29",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "closing_trade",
+          "instrument": {
+            "expiration_date": "2025-06-20",
+            "strike": 250,
+            "type": "call",
+            "symbol_text": "20 JUN 25 250 C"
+          },
+          "quantity_contracts": 29470,
+          "price_per_share": null,
+          "price_per_contract": null,
+          "notional_value_usd": null
+        },
+        {
+          "role": "rolled_to_trade",
+          "instrument": {
+            "expiration_date": "2025-08-15",
+            "strike": 250,
+            "type": "call",
+            "symbol_text": "15 AUG 25 250 C"
+          },
+          "quantity_contracts": 46250,
+          "price_per_share": 28.3,
+          "price_per_contract": 2830,
+          "notional_value_usd": 130887500
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "roll",
+          "exit"
+        ],
+        "summary": "The video concludes the investor closed June 20 250 calls and rolled out in time to August 15 250 calls. The August calls are treated as new opening buys and a long bullish Coinbase position.",
+        "payoff_timeline": "one to three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            47.92,
+            68.96
+          ],
+          "note": "Transcript identifies June 10 11:11:29 and 14:35:11 activity in June 20 and August 15 250 calls."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            96.96,
+            143.52
+          ],
+          "note": "Transcript says June calls were closing trades, August calls were new trade, and calculates about $130M."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "COIN-11-06-25",
+      "ticker": "COIN",
+      "trade_datetime": "2025-06-10T11:11:29",
+      "measured_trade": {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-08-15",
+          "strike": 250,
+          "type": "call",
+          "symbol_text": "15 AUG 25 250 C"
+        },
+        "quantity_contracts": 46250,
+        "premium_paid_per_share": 28.3,
+        "premium_paid_per_contract": 2830,
+        "notional_value_usd": 130887500
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-10",
+          "close": 254.94
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-08-15",
+          "close": 317.55,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-08-22",
+          "close": 319.85
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "PROFIT",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 67.55,
+        "profit_loss_per_share": 39.25,
+        "return_percent": 138.69
+      },
+      "analysis": {
+        "trade_setup": "Measured the rolled_to_trade in 2025-08-15 $250 call at $28.3 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video concludes the investor closed June 20 250 calls and rolled out in time to August 15 250 calls. The August calls are treated as new opening buys and a long bullish Coinbase position.",
+        "performance_analysis": "COIN closed at $254.94 on 2025-06-10 and at $317.55 on 2025-08-15 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $67.55 per share versus $28.3 premium, for $39.25 per-share P&L and 138.69% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "CRWV-04-06-25": {
+    "pre-trade": {
+      "source_folder": "CRWV-04-06-25",
+      "ticker": "APLD",
+      "underlying": "Applied Digital",
+      "trade_datetime": "2025-06-02T10:58:58",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "closing_trade",
+          "instrument": {
+            "expiration_date": "2025-07-18",
+            "strike": 10,
+            "type": "call",
+            "symbol_text": "18 JUL 25 10 C"
+          },
+          "quantity_contracts": 5000,
+          "price_per_share": null,
+          "price_per_contract": null,
+          "notional_value_usd": null
+        },
+        {
+          "role": "rolled_to_trade",
+          "instrument": {
+            "expiration_date": "2025-07-18",
+            "strike": 12,
+            "type": "call",
+            "symbol_text": "18 JUL 25 12 C"
+          },
+          "quantity_contracts": 5000,
+          "price_per_share": 1.15,
+          "price_per_contract": 115,
+          "notional_value_usd": 575000
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "roll",
+          "opening",
+          "closing"
+        ],
+        "summary": "Although the source folder is named CRWV, the transcript discusses APLD. The video says the investor closed July 18 10 calls and rolled to July 18 12 calls, which are described as new opening bullish call buys.",
+        "payoff_timeline": "one to three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            116,
+            137
+          ],
+          "note": "Transcript identifies June 2 10:58:58, July 18 10C and 12C, and 5,000 contracts."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            145,
+            203
+          ],
+          "note": "Transcript says the 10C was closed, 12C was opened, and value was $575K."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "CRWV-04-06-25",
+      "ticker": "APLD",
+      "trade_datetime": "2025-06-02T10:58:58",
+      "measured_trade": {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-07-18",
+          "strike": 12,
+          "type": "call",
+          "symbol_text": "18 JUL 25 12 C"
+        },
+        "quantity_contracts": 5000,
+        "premium_paid_per_share": 1.15,
+        "premium_paid_per_contract": 115,
+        "notional_value_usd": 575000
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-02",
+          "close": 10.14
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-07-18",
+          "close": 11.93,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-07-25",
+          "close": 10.75
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "LOSS",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 0,
+        "profit_loss_per_share": -1.15,
+        "return_percent": -100
+      },
+      "analysis": {
+        "trade_setup": "Measured the rolled_to_trade in 2025-07-18 $12 call at $1.15 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: Although the source folder is named CRWV, the transcript discusses APLD. The video says the investor closed July 18 10 calls and rolled to July 18 12 calls, which are described as new opening bullish call buys.",
+        "performance_analysis": "APLD closed at $10.14 on 2025-06-02 and at $11.93 on 2025-07-18 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $0 per share versus $1.15 premium, for $-1.15 per-share P&L and -100% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "EL-10-06-25": {
+    "pre-trade": {
+      "source_folder": "EL-10-06-25",
+      "ticker": "EL",
+      "underlying": "Estee Lauder",
+      "trade_datetime": "2025-06-09T09:52:38",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2027-01-15",
+            "strike": 110,
+            "type": "call",
+            "symbol_text": "15 JAN 27 110 C"
+          },
+          "quantity_contracts": 5000,
+          "price_per_share": 5.65,
+          "price_per_contract": 565,
+          "notional_value_usd": 2825000
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "The video says the January 2027 110 LEAP calls were new opening buys, with open interest moving from 249 to about 5,000. It describes the trade as long bullish with positive delta.",
+        "payoff_timeline": "longer than three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            48.8,
+            87.04
+          ],
+          "note": "Transcript identifies June 9 09:52:38, January 15 2027 110 calls, and $565 per contract."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            110,
+            151.6
+          ],
+          "note": "Transcript states 5,000 contracts and $2.8M total cost."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "EL-10-06-25",
+      "ticker": "EL",
+      "trade_datetime": "2025-06-09T09:52:38",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2027-01-15",
+          "strike": 110,
+          "type": "call",
+          "symbol_text": "15 JAN 27 110 C"
+        },
+        "quantity_contracts": 5000,
+        "premium_paid_per_share": 5.65,
+        "premium_paid_per_contract": 565,
+        "notional_value_usd": 2825000
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-09",
+          "close": 69
+        },
+        "expiry_or_resolution_close": {
+          "date": "2026-05-22",
+          "close": 87.74,
+          "is_final": false
+        },
+        "last_available_close": {
+          "date": "2026-05-22",
+          "close": 87.74
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "INCOMPLETE",
+        "status": "incomplete",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": null,
+        "profit_loss_per_share": null,
+        "return_percent": null
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2027-01-15 $110 call at $5.65 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says the January 2027 110 LEAP calls were new opening buys, with open interest moving from 249 to about 5,000. It describes the trade as long bullish with positive delta.",
+        "performance_analysis": "EL closed at $69 on 2025-06-09 and at $87.74 on 2026-05-22 as the last available measurement before expiry.",
+        "profit_loss_assessment": "The supported expiry payoff cannot be finalized from the available single-leg parameters and daily price history.",
+        "lessons_reflections": "Direction alone is not enough to grade this trade while 1 material limitation remains.",
+        "data_limitations": [
+          "The option expiry is after the analysis date."
+        ],
+        "confidence": "medium"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "ENPH-05-06-25": {
+    "pre-trade": {
+      "source_folder": "ENPH-05-06-25",
+      "ticker": "ENPH",
+      "underlying": "Enphase Energy",
+      "trade_datetime": "2025-06-03T12:07:52",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2026-01-16",
+            "strike": 45,
+            "type": "call",
+            "symbol_text": "16 JAN 26 45 C"
+          },
+          "quantity_contracts": 2000,
+          "price_per_share": 9.6,
+          "price_per_contract": 960,
+          "notional_value_usd": 1920000
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "The video classifies the January 16 45 calls as new opening buys after open interest increased sharply. It describes the trade as long bullish on ENPH, with risk from time decay.",
+        "payoff_timeline": "longer than three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            109.92,
+            166.88
+          ],
+          "note": "Transcript identifies June 3 12:07:52, January 16 45 calls, 2,000 contracts, $960 per contract, and $1.9M value."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            263.4,
+            357.12
+          ],
+          "note": "Transcript says open interest rose and the investor bought the calls."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "ENPH-05-06-25",
+      "ticker": "ENPH",
+      "trade_datetime": "2025-06-03T12:07:52",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2026-01-16",
+          "strike": 45,
+          "type": "call",
+          "symbol_text": "16 JAN 26 45 C"
+        },
+        "quantity_contracts": 2000,
+        "premium_paid_per_share": 9.6,
+        "premium_paid_per_contract": 960,
+        "notional_value_usd": 1920000
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-03",
+          "close": 43.75
+        },
+        "expiry_or_resolution_close": {
+          "date": "2026-01-16",
+          "close": 34.98,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2026-01-23",
+          "close": 39.46
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "LOSS",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 0,
+        "profit_loss_per_share": -9.6,
+        "return_percent": -100
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2026-01-16 $45 call at $9.6 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video classifies the January 16 45 calls as new opening buys after open interest increased sharply. It describes the trade as long bullish on ENPH, with risk from time decay.",
+        "performance_analysis": "ENPH closed at $43.75 on 2025-06-03 and at $34.98 on 2026-01-16 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $0 per share versus $9.6 premium, for $-9.6 per-share P&L and -100% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "GOOG-11-06-25": {
+    "pre-trade": {
+      "source_folder": "GOOG-11-06-25",
+      "ticker": "GOOG",
+      "underlying": "Alphabet",
+      "trade_datetime": "2025-06-10T10:02:52",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2025-12-19",
+            "strike": 190,
+            "type": "call",
+            "symbol_text": "19 DEC 25 190 C"
+          },
+          "quantity_contracts": 7500,
+          "price_per_share": 14.1,
+          "price_per_contract": 1410,
+          "notional_value_usd": 10575000
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "The video says three 2,500-contract prints in December 19 190 calls created 7,500 contracts. Open interest rose from 1,600 to about 11,000, so the trade is classified as a new bullish call buy.",
+        "payoff_timeline": "longer than three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            44.88,
+            108.8
+          ],
+          "note": "Transcript identifies June 10 10:02:52, December 19 190 calls, 7,500 contracts, and $10.5M cost."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            189.24,
+            249.2
+          ],
+          "note": "Transcript uses open interest to classify the trade as opening calls bought for $1,410 each."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "GOOG-11-06-25",
+      "ticker": "GOOG",
+      "trade_datetime": "2025-06-10T10:02:52",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-12-19",
+          "strike": 190,
+          "type": "call",
+          "symbol_text": "19 DEC 25 190 C"
+        },
+        "quantity_contracts": 7500,
+        "premium_paid_per_share": 14.1,
+        "premium_paid_per_contract": 1410,
+        "notional_value_usd": 10575000
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-10",
+          "close": 180.01
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-12-19",
+          "close": 308.61,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-12-26",
+          "close": 314.96
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "PROFIT",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 118.61,
+        "profit_loss_per_share": 104.51,
+        "return_percent": 741.21
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2025-12-19 $190 call at $14.1 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says three 2,500-contract prints in December 19 190 calls created 7,500 contracts. Open interest rose from 1,600 to about 11,000, so the trade is classified as a new bullish call buy.",
+        "performance_analysis": "GOOG closed at $180.01 on 2025-06-10 and at $308.61 on 2025-12-19 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $118.61 per share versus $14.1 premium, for $104.51 per-share P&L and 741.21% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "INFA-18-05-25": {
+    "pre-trade": {
+      "source_folder": "INFA-18-05-25",
+      "ticker": "INFA",
+      "underlying": "Informatica",
+      "trade_datetime": "2025-05-15T15:20:00",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2025-07-18",
+            "strike": 22.5,
+            "type": "call",
+            "symbol_text": "18 JUL 25 22.5 C"
+          },
+          "quantity_contracts": 11954,
+          "price_per_share": 0.35,
+          "price_per_contract": 35,
+          "notional_value_usd": 418390
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "The video says the July 18 22.5 calls were new opening buys because open interest rose from 287 to 12,241 contracts. It describes the position as long bullish on INFA.",
+        "payoff_timeline": "one to three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            78.24,
+            120.56
+          ],
+          "note": "Transcript identifies May 15 around 15:20, July 18 22.5 calls, and $35 per contract."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            149.28,
+            232.92
+          ],
+          "note": "Transcript calculates 11,954 new contracts and $418K total value."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "INFA-18-05-25",
+      "ticker": "INFA",
+      "trade_datetime": "2025-05-15T15:20:00",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-07-18",
+          "strike": 22.5,
+          "type": "call",
+          "symbol_text": "18 JUL 25 22.5 C"
+        },
+        "quantity_contracts": 11954,
+        "premium_paid_per_share": 0.35,
+        "premium_paid_per_contract": 35,
+        "notional_value_usd": 418390
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": null,
+        "expiry_or_resolution_close": null,
+        "last_available_close": null,
+        "strike_hit_during_payoff_window": null
+      },
+      "profitability": {
+        "verdict": "INCOMPLETE",
+        "status": "incomplete",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": null,
+        "profit_loss_per_share": null,
+        "return_percent": null
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2025-07-18 $22.5 call at $0.35 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says the July 18 22.5 calls were new opening buys because open interest rose from 287 to 12,241 contracts. It describes the position as long bullish on INFA.",
+        "performance_analysis": "Post-trade daily closes were not sufficient to measure INFA from trade date to expiry.",
+        "profit_loss_assessment": "The supported expiry payoff cannot be finalized from the available single-leg parameters and daily price history.",
+        "lessons_reflections": "Direction alone is not enough to grade this trade while 3 material limitations remain.",
+        "data_limitations": [
+          "Historical price data was unavailable: INFA: HTTP 404.",
+          "No trade-date or nearest daily close was available.",
+          "No expiry or last-available daily close was available."
+        ],
+        "confidence": "medium"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "INFA-26-05-25": {
+    "pre-trade": {
+      "source_folder": "INFA-26-05-25",
+      "ticker": "INFA",
+      "underlying": "Informatica",
+      "trade_datetime": "2025-05-15T15:20:00",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "prior_trade",
+          "instrument": {
+            "expiration_date": "2025-07-18",
+            "strike": 22.5,
+            "type": "call",
+            "symbol_text": "18 JUL 25 22.5 C"
+          },
+          "quantity_contracts": 11954,
+          "price_per_share": 0.35,
+          "price_per_contract": 35,
+          "notional_value_usd": 418390
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish"
+        ],
+        "summary": "This video is a follow-up on the prior INFA unusual call trade rather than a new trade. It says the July 18 22.5 calls originally bought for $35 per contract rose to roughly $180-$215 bid/ask after acquisition news, producing about 462% profit.",
+        "payoff_timeline": "one to three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            212.64,
+            243
+          ],
+          "note": "Transcript restates the July 18 22.5 calls, 11,954 contracts, and $35 per contract."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            247.16,
+            320.76
+          ],
+          "note": "Transcript gives current bid/ask and 462% profit analysis."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "INFA-26-05-25",
+      "ticker": "INFA",
+      "trade_datetime": "2025-05-15T15:20:00",
+      "measured_trade": {
+        "role": "prior_trade",
+        "instrument": {
+          "expiration_date": "2025-07-18",
+          "strike": 22.5,
+          "type": "call",
+          "symbol_text": "18 JUL 25 22.5 C"
+        },
+        "quantity_contracts": 11954,
+        "premium_paid_per_share": 0.35,
+        "premium_paid_per_contract": 35,
+        "notional_value_usd": 418390
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": null,
+        "expiry_or_resolution_close": null,
+        "last_available_close": null,
+        "strike_hit_during_payoff_window": null
+      },
+      "profitability": {
+        "verdict": "INCOMPLETE",
+        "status": "incomplete",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": null,
+        "profit_loss_per_share": null,
+        "return_percent": null
+      },
+      "analysis": {
+        "trade_setup": "Measured the prior_trade in 2025-07-18 $22.5 call at $0.35 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: This video is a follow-up on the prior INFA unusual call trade rather than a new trade. It says the July 18 22.5 calls originally bought for $35 per contract rose to roughly $180-$215 bid/ask after acquisition news, producing about 462% profit.",
+        "performance_analysis": "Post-trade daily closes were not sufficient to measure INFA from trade date to expiry.",
+        "profit_loss_assessment": "The supported expiry payoff cannot be finalized from the available single-leg parameters and daily price history.",
+        "lessons_reflections": "Direction alone is not enough to grade this trade while 4 material limitations remain.",
+        "data_limitations": [
+          "The pre-trade record has no supported open leg to measure.",
+          "Multiple open or hedging legs are present and the net payoff structure is not fully supported.",
+          "No trade-date or nearest daily close was available.",
+          "No expiry or last-available daily close was available."
+        ],
+        "confidence": "medium"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "JWN-20-05-25": {
+    "pre-trade": {
+      "source_folder": "JWN-20-05-25",
+      "ticker": "JWN",
+      "underlying": "Nordstrom",
+      "trade_datetime": "2025-05-19T10:44:01",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2025-06-20",
+            "strike": 25,
+            "type": "put",
+            "symbol_text": "20 JUN 25 25 P"
+          },
+          "quantity_contracts": 19448,
+          "price_per_share": 0.65,
+          "price_per_contract": 65,
+          "notional_value_usd": 1264120
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bearish",
+          "opening"
+        ],
+        "summary": "The video says the June 20 25 puts were new opening buys because open interest rose from one contract to about 28,000. It describes the position as short bearish on Nordstrom and profitable if the stock declines.",
+        "payoff_timeline": "a week to a month",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            59.8,
+            127.72
+          ],
+          "note": "Transcript identifies May 19 10:44:01, June 20 25 puts, 19,448 contracts, $65 per contract, and about $1.2M value."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            198.48,
+            288.08
+          ],
+          "note": "Transcript classifies the puts as new opening buys."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "JWN-20-05-25",
+      "ticker": "JWN",
+      "trade_datetime": "2025-05-19T10:44:01",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-06-20",
+          "strike": 25,
+          "type": "put",
+          "symbol_text": "20 JUN 25 25 P"
+        },
+        "quantity_contracts": 19448,
+        "premium_paid_per_share": 0.65,
+        "premium_paid_per_contract": 65,
+        "notional_value_usd": 1264120
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": null,
+        "expiry_or_resolution_close": null,
+        "last_available_close": null,
+        "strike_hit_during_payoff_window": null
+      },
+      "profitability": {
+        "verdict": "INCOMPLETE",
+        "status": "incomplete",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": null,
+        "profit_loss_per_share": null,
+        "return_percent": null
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2025-06-20 $25 put at $0.65 per share; profitability required it to finish below the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says the June 20 25 puts were new opening buys because open interest rose from one contract to about 28,000. It describes the position as short bearish on Nordstrom and profitable if the stock declines.",
+        "performance_analysis": "Post-trade daily closes were not sufficient to measure JWN from trade date to expiry.",
+        "profit_loss_assessment": "The supported expiry payoff cannot be finalized from the available single-leg parameters and daily price history.",
+        "lessons_reflections": "Direction alone is not enough to grade this trade while 3 material limitations remain.",
+        "data_limitations": [
+          "Historical price data was unavailable: JWN: HTTP 404.",
+          "No trade-date or nearest daily close was available.",
+          "No expiry or last-available daily close was available."
+        ],
+        "confidence": "medium"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "META-25-06-25": {
+    "pre-trade": {
+      "source_folder": "META-25-06-25",
+      "ticker": "META",
+      "underlying": "Meta Platforms",
+      "trade_datetime": "2025-06-23T14:26:51",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2025-07-18",
+            "strike": 705,
+            "type": "call",
+            "symbol_text": "18 JUL 25 705 C"
+          },
+          "quantity_contracts": 3105,
+          "price_per_share": 17.1,
+          "price_per_contract": 1710,
+          "notional_value_usd": 5309550
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "The video says open interest in the July 18 705 calls rose from 1,259 to 4,364, implying 3,105 new contracts. It classifies the trade as a long bullish call buy.",
+        "payoff_timeline": "a week to a month",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            57.92,
+            99.8
+          ],
+          "note": "Transcript identifies June 23 14:26:51, July 18 705 calls, and about $1,710 per contract."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            145.6,
+            228.16
+          ],
+          "note": "Transcript calculates 3,105 new contracts and about $5.3M value."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "META-25-06-25",
+      "ticker": "META",
+      "trade_datetime": "2025-06-23T14:26:51",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-07-18",
+          "strike": 705,
+          "type": "call",
+          "symbol_text": "18 JUL 25 705 C"
+        },
+        "quantity_contracts": 3105,
+        "premium_paid_per_share": 17.1,
+        "premium_paid_per_contract": 1710,
+        "notional_value_usd": 5309550
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-23",
+          "close": 698.53
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-07-18",
+          "close": 704.28,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-07-25",
+          "close": 712.68
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "LOSS",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 0,
+        "profit_loss_per_share": -17.1,
+        "return_percent": -100
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2025-07-18 $705 call at $17.1 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says open interest in the July 18 705 calls rose from 1,259 to 4,364, implying 3,105 new contracts. It classifies the trade as a long bullish call buy.",
+        "performance_analysis": "META closed at $698.53 on 2025-06-23 and at $704.28 on 2025-07-18 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $0 per share versus $17.1 premium, for $-17.1 per-share P&L and -100% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "MRVL-29-05-25": {
+    "pre-trade": {
+      "source_folder": "MRVL-29-05-25",
+      "ticker": "MRVL",
+      "underlying": "Marvell Technology",
+      "trade_datetime": "2025-05-29T14:15:32",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2025-06-13",
+            "strike": 70,
+            "type": "call",
+            "symbol_text": "13 JUN 25 70 C"
+          },
+          "quantity_contracts": 14999,
+          "price_per_share": 2.22,
+          "price_per_contract": 222,
+          "notional_value_usd": 3329778
+        },
+        {
+          "role": "hedge",
+          "instrument": {
+            "expiration_date": "2025-06-13",
+            "strike": 80,
+            "type": "call",
+            "symbol_text": "13 JUN 25 80 C"
+          },
+          "quantity_contracts": 14999,
+          "price_per_share": 0.55,
+          "price_per_contract": 55,
+          "notional_value_usd": 824945
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "The video describes a bullish call spread before earnings: buying June 13 70 calls and selling June 13 80 calls. It estimates a net cost of $167 per spread across 14,999 contracts, or about $2.5M.",
+        "payoff_timeline": "a week to a month",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            68,
+            127
+          ],
+          "note": "Transcript identifies May 29 14:15:32, June 13 70C/80C, 14,999 contracts, $222 long leg, $55 short leg, and $2.5M net cost."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            165,
+            220
+          ],
+          "note": "Transcript says both legs were new opening trades and bullish."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "MRVL-29-05-25",
+      "ticker": "MRVL",
+      "trade_datetime": "2025-05-29T14:15:32",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-06-13",
+          "strike": 70,
+          "type": "call",
+          "symbol_text": "13 JUN 25 70 C"
+        },
+        "quantity_contracts": 14999,
+        "premium_paid_per_share": 2.22,
+        "premium_paid_per_contract": 222,
+        "notional_value_usd": 3329778
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-05-29",
+          "close": 63.73
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-06-13",
+          "close": 67.19,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-06-20",
+          "close": 73.51
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "INCOMPLETE",
+        "status": "incomplete",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": null,
+        "profit_loss_per_share": null,
+        "return_percent": null
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2025-06-13 $70 call at $2.22 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video describes a bullish call spread before earnings: buying June 13 70 calls and selling June 13 80 calls. It estimates a net cost of $167 per spread across 14,999 contracts, or about $2.5M.",
+        "performance_analysis": "MRVL closed at $63.73 on 2025-05-29 and at $67.19 on 2025-06-13 for the expiry measurement.",
+        "profit_loss_assessment": "The supported expiry payoff cannot be finalized from the available single-leg parameters and daily price history.",
+        "lessons_reflections": "Direction alone is not enough to grade this trade while 1 material limitation remains.",
+        "data_limitations": [
+          "Multiple open or hedging legs are present and the net payoff structure is not fully supported."
+        ],
+        "confidence": "medium"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "NVDA-23-06-25": {
+    "pre-trade": {
+      "source_folder": "NVDA-23-06-25",
+      "ticker": "NVDA",
+      "underlying": "NVIDIA",
+      "trade_datetime": "2025-04-07",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "prior_trade",
+          "instrument": {
+            "expiration_date": "2025-06-20",
+            "strike": 85,
+            "type": "call",
+            "symbol_text": "20 JUN 25 85 C"
+          },
+          "quantity_contracts": 25000,
+          "price_per_share": 19,
+          "price_per_contract": 1900,
+          "notional_value_usd": 47500000
+        },
+        {
+          "role": "closing_trade",
+          "instrument": {
+            "expiration_date": "2025-06-20",
+            "strike": 85,
+            "type": "call",
+            "symbol_text": "20 JUN 25 85 C"
+          },
+          "quantity_contracts": null,
+          "price_per_share": 58,
+          "price_per_contract": 5800,
+          "notional_value_usd": null
+        },
+        {
+          "role": "rolled_to_trade",
+          "instrument": {
+            "expiration_date": "2025-09-19",
+            "strike": 125,
+            "type": "call",
+            "symbol_text": "19 SEP 25 125 C"
+          },
+          "quantity_contracts": 40000,
+          "price_per_share": null,
+          "price_per_contract": null,
+          "notional_value_usd": null
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "roll",
+          "exit"
+        ],
+        "summary": "This is a follow-up on an NVIDIA bullish call trade from April 7. The video says the June 20 85 calls expired deep in profit, some contracts were assigned, and the remaining position was rolled to September 19 125 calls for continued upside.",
+        "payoff_timeline": "one to three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            224.04,
+            235.52
+          ],
+          "note": "Transcript identifies the prior June 20 85 calls priced at $1,900."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            424.12,
+            543.56
+          ],
+          "note": "Transcript says 25,000 contracts were bought, the calls later traded near $5,800-$5,900, and the position was rolled to September 19 125 calls."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "NVDA-23-06-25",
+      "ticker": "NVDA",
+      "trade_datetime": "2025-04-07",
+      "measured_trade": {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 125,
+          "type": "call",
+          "symbol_text": "19 SEP 25 125 C"
+        },
+        "quantity_contracts": 40000,
+        "premium_paid_per_share": null,
+        "premium_paid_per_contract": null,
+        "notional_value_usd": null
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-04-07",
+          "close": 97.64
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-09-19",
+          "close": 176.67,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-09-26",
+          "close": 178.19
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "INCOMPLETE",
+        "status": "incomplete",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": null,
+        "profit_loss_per_share": null,
+        "return_percent": null
+      },
+      "analysis": {
+        "trade_setup": "Measured the rolled_to_trade in 2025-09-19 $125 call at an unknown premium; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: This is a follow-up on an NVIDIA bullish call trade from April 7. The video says the June 20 85 calls expired deep in profit, some contracts were assigned, and the remaining position was rolled to September 19 125 calls for continued upside.",
+        "performance_analysis": "NVDA closed at $97.64 on 2025-04-07 and at $176.67 on 2025-09-19 for the expiry measurement.",
+        "profit_loss_assessment": "The supported expiry payoff cannot be finalized from the available single-leg parameters and daily price history.",
+        "lessons_reflections": "Direction alone is not enough to grade this trade while 1 material limitation remains.",
+        "data_limitations": [
+          "The measured leg has no paid premium per share."
+        ],
+        "confidence": "medium"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "NVDA-28-05-25": {
+    "pre-trade": {
+      "source_folder": "NVDA-28-05-25",
+      "ticker": "ON",
+      "underlying": "ON Semiconductor",
+      "trade_datetime": "2025-05-28T10:05:00",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2025-09-19",
+            "strike": 44,
+            "type": "call",
+            "symbol_text": "19 SEP 25 44 C"
+          },
+          "quantity_contracts": 3000,
+          "price_per_share": 5.3,
+          "price_per_contract": 530,
+          "notional_value_usd": 1590000
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "Although the source folder is named NVDA, the transcript discusses ON Semiconductor. The video says the September 19 44 calls were new opening buys and describes the setup as long bullish ahead of NVIDIA earnings.",
+        "payoff_timeline": "one to three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            71.62,
+            117.82
+          ],
+          "note": "Transcript identifies 10:05, September 19 44 calls, 3,000 contracts, $530 per contract, and about $1.5M value."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            173.06,
+            193.62
+          ],
+          "note": "Transcript says the trade was new opening and bought."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "NVDA-28-05-25",
+      "ticker": "ON",
+      "trade_datetime": "2025-05-28T10:05:00",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 44,
+          "type": "call",
+          "symbol_text": "19 SEP 25 44 C"
+        },
+        "quantity_contracts": 3000,
+        "premium_paid_per_share": 5.3,
+        "premium_paid_per_contract": 530,
+        "notional_value_usd": 1590000
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-05-28",
+          "close": 42.85
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-09-19",
+          "close": 51.07,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-09-26",
+          "close": 50.16
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "PROFIT",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 7.07,
+        "profit_loss_per_share": 1.77,
+        "return_percent": 33.4
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2025-09-19 $44 call at $5.3 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: Although the source folder is named NVDA, the transcript discusses ON Semiconductor. The video says the September 19 44 calls were new opening buys and describes the setup as long bullish ahead of NVIDIA earnings.",
+        "performance_analysis": "ON closed at $42.85 on 2025-05-28 and at $51.07 on 2025-09-19 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $7.07 per share versus $5.3 premium, for $1.77 per-share P&L and 33.4% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "ORCL-25-06-25": {
+    "pre-trade": {
+      "source_folder": "ORCL-25-06-25",
+      "ticker": "ORCL",
+      "underlying": "Oracle",
+      "trade_datetime": "2025-06-23T10:45:31",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2025-10-17",
+            "strike": 180,
+            "type": "call",
+            "symbol_text": "17 OCT 25 180 C"
+          },
+          "quantity_contracts": 28846,
+          "price_per_share": 32.5,
+          "price_per_contract": 3250,
+          "notional_value_usd": 93749500
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "The video says the October 17 180 calls were new opening buys because current open interest was around 29,000 contracts versus about 1,200 previously. It describes the trade as long bullish on Oracle.",
+        "payoff_timeline": "one to three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            46.84,
+            98.6
+          ],
+          "note": "Transcript identifies June 23 10:45:31, October 17 180 calls, 28,846 contracts, $32.50 option price, and about $93M value."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            180.68,
+            229.24
+          ],
+          "note": "Transcript classifies the calls as new opening buys."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "ORCL-25-06-25",
+      "ticker": "ORCL",
+      "trade_datetime": "2025-06-23T10:45:31",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 180,
+          "type": "call",
+          "symbol_text": "17 OCT 25 180 C"
+        },
+        "quantity_contracts": 28846,
+        "premium_paid_per_share": 32.5,
+        "premium_paid_per_contract": 3250,
+        "notional_value_usd": 93749500
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-23",
+          "close": 207.04
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-10-17",
+          "close": 291.31,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-10-24",
+          "close": 283.33
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "PROFIT",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 111.31,
+        "profit_loss_per_share": 78.81,
+        "return_percent": 242.49
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2025-10-17 $180 call at $32.5 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says the October 17 180 calls were new opening buys because current open interest was around 29,000 contracts versus about 1,200 previously. It describes the trade as long bullish on Oracle.",
+        "performance_analysis": "ORCL closed at $207.04 on 2025-06-23 and at $291.31 on 2025-10-17 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $111.31 per share versus $32.5 premium, for $78.81 per-share P&L and 242.49% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "PLTR-18-06-25": {
+    "pre-trade": {
+      "source_folder": "PLTR-18-06-25",
+      "ticker": "PLTR",
+      "underlying": "Palantir",
+      "trade_datetime": "2025-06-16T11:25:22",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "closing_trade",
+          "instrument": {
+            "expiration_date": "2025-07-18",
+            "strike": 115,
+            "type": "call",
+            "symbol_text": "18 JUL 25 115 C"
+          },
+          "quantity_contracts": 42057,
+          "price_per_share": null,
+          "price_per_contract": null,
+          "notional_value_usd": null
+        },
+        {
+          "role": "rolled_to_trade",
+          "instrument": {
+            "expiration_date": "2025-07-18",
+            "strike": 140,
+            "type": "call",
+            "symbol_text": "18 JUL 25 140 C"
+          },
+          "quantity_contracts": 42057,
+          "price_per_share": 10.6,
+          "price_per_contract": 1060,
+          "notional_value_usd": 44580420
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "roll",
+          "exit"
+        ],
+        "summary": "The video says the investor closed July 18 115 calls to lock in gains and rolled into July 18 140 calls. The 140 calls are described as the new open bullish trade.",
+        "payoff_timeline": "a week to a month",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            137.72,
+            161.28
+          ],
+          "note": "Transcript identifies June 16 11:25:22, July 18 115C and 140C, and 42,057 contracts."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            203.2,
+            258.44
+          ],
+          "note": "Transcript says 115C was closed, 140C was opened, and calculates trade value."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "PLTR-18-06-25",
+      "ticker": "PLTR",
+      "trade_datetime": "2025-06-16T11:25:22",
+      "measured_trade": {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-07-18",
+          "strike": 140,
+          "type": "call",
+          "symbol_text": "18 JUL 25 140 C"
+        },
+        "quantity_contracts": 42057,
+        "premium_paid_per_share": 10.6,
+        "premium_paid_per_contract": 1060,
+        "notional_value_usd": 44580420
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-16",
+          "close": 141.41
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-07-18",
+          "close": 153.52,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-07-25",
+          "close": 158.8
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "PROFIT",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 13.52,
+        "profit_loss_per_share": 2.92,
+        "return_percent": 27.55
+      },
+      "analysis": {
+        "trade_setup": "Measured the rolled_to_trade in 2025-07-18 $140 call at $10.6 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says the investor closed July 18 115 calls to lock in gains and rolled into July 18 140 calls. The 140 calls are described as the new open bullish trade.",
+        "performance_analysis": "PLTR closed at $141.41 on 2025-06-16 and at $153.52 on 2025-07-18 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $13.52 per share versus $10.6 premium, for $2.92 per-share P&L and 27.55% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "QBTS-18-05-25": {
+    "pre-trade": {
+      "source_folder": "QBTS-18-05-25",
+      "ticker": "QBTS",
+      "underlying": "D-Wave Quantum",
+      "trade_datetime": "2025-05-15T09:32:52",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2025-06-13",
+            "strike": 11,
+            "type": "call",
+            "symbol_text": "13 JUN 25 11 C"
+          },
+          "quantity_contracts": 4443,
+          "price_per_share": 1.8,
+          "price_per_contract": 180,
+          "notional_value_usd": 799740
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "The video says the June 13 11 calls were new opening buys after open interest rose from 212 to about 6,000 contracts. It describes the position as long bullish on D-Wave Quantum.",
+        "payoff_timeline": "a week to a month",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            73.52,
+            141.6
+          ],
+          "note": "Transcript identifies May 15 09:32:52, June 13 11 calls, 4,443 contracts, $180 per contract, and about $799K value."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            208,
+            297.56
+          ],
+          "note": "Transcript classifies the calls as new opening buys."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "QBTS-18-05-25",
+      "ticker": "QBTS",
+      "trade_datetime": "2025-05-15T09:32:52",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-06-13",
+          "strike": 11,
+          "type": "call",
+          "symbol_text": "13 JUN 25 11 C"
+        },
+        "quantity_contracts": 4443,
+        "premium_paid_per_share": 1.8,
+        "premium_paid_per_contract": 180,
+        "notional_value_usd": 799740
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-05-15",
+          "close": 11.03
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-06-13",
+          "close": 15.17,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-06-20",
+          "close": 15.65
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "PROFIT",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 4.17,
+        "profit_loss_per_share": 2.37,
+        "return_percent": 131.67
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2025-06-13 $11 call at $1.8 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says the June 13 11 calls were new opening buys after open interest rose from 212 to about 6,000 contracts. It describes the position as long bullish on D-Wave Quantum.",
+        "performance_analysis": "QBTS closed at $11.03 on 2025-05-15 and at $15.17 on 2025-06-13 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $4.17 per share versus $1.8 premium, for $2.37 per-share P&L and 131.67% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "QBTS-24-05-25": {
+    "pre-trade": {
+      "source_folder": "QBTS-24-05-25",
+      "ticker": "QBTS",
+      "underlying": "D-Wave Quantum",
+      "trade_datetime": "2025-05-24",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "closing_trade",
+          "instrument": {
+            "expiration_date": "2025-06-13",
+            "strike": 11,
+            "type": "call",
+            "symbol_text": "13 JUN 25 11 C"
+          },
+          "quantity_contracts": null,
+          "price_per_share": 8.2,
+          "price_per_contract": 820,
+          "notional_value_usd": null
+        },
+        {
+          "role": "rolled_to_trade",
+          "instrument": {
+            "expiration_date": "2025-07-18",
+            "strike": 20,
+            "type": "call",
+            "symbol_text": "18 JUL 25 20 C"
+          },
+          "quantity_contracts": 12000,
+          "price_per_share": null,
+          "price_per_contract": null,
+          "notional_value_usd": null
+        },
+        {
+          "role": "prior_trade",
+          "instrument": {
+            "expiration_date": "2025-06-13",
+            "strike": 11,
+            "type": "call",
+            "symbol_text": "13 JUN 25 11 C"
+          },
+          "quantity_contracts": null,
+          "price_per_share": 1.8,
+          "price_per_contract": 180,
+          "notional_value_usd": null
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "roll",
+          "exit"
+        ],
+        "summary": "This follow-up says the prior June 13 11 calls rose from $180 to about $820-$850 per contract. The position was closed to lock profits and rolled into July 18 20 calls, described as a risk-managed bullish continuation trade.",
+        "payoff_timeline": "one to three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            247.12,
+            255.4
+          ],
+          "note": "Transcript identifies the original June 13 11 calls bought at $180."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            421.54,
+            540.34
+          ],
+          "note": "Transcript describes closing the 11C and rolling to July 18 20C, with a 12,000-contract volume spike."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "QBTS-24-05-25",
+      "ticker": "QBTS",
+      "trade_datetime": "2025-05-24",
+      "measured_trade": {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-07-18",
+          "strike": 20,
+          "type": "call",
+          "symbol_text": "18 JUL 25 20 C"
+        },
+        "quantity_contracts": 12000,
+        "premium_paid_per_share": null,
+        "premium_paid_per_contract": null,
+        "notional_value_usd": null
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-05-23",
+          "close": 18.8
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-07-18",
+          "close": 18.89,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-07-25",
+          "close": 18.87
+        },
+        "strike_hit_during_payoff_window": false
+      },
+      "profitability": {
+        "verdict": "INCOMPLETE",
+        "status": "incomplete",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": null,
+        "profit_loss_per_share": null,
+        "return_percent": null
+      },
+      "analysis": {
+        "trade_setup": "Measured the rolled_to_trade in 2025-07-18 $20 call at an unknown premium; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: This follow-up says the prior June 13 11 calls rose from $180 to about $820-$850 per contract. The position was closed to lock profits and rolled into July 18 20 calls, described as a risk-managed bullish continuation trade.",
+        "performance_analysis": "QBTS closed at $18.8 on 2025-05-23 and at $18.89 on 2025-07-18 for the expiry measurement.",
+        "profit_loss_assessment": "The supported expiry payoff cannot be finalized from the available single-leg parameters and daily price history.",
+        "lessons_reflections": "Direction alone is not enough to grade this trade while 1 material limitation remains.",
+        "data_limitations": [
+          "The measured leg has no paid premium per share."
+        ],
+        "confidence": "medium"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "RIOT-08-06-25": {
+    "pre-trade": {
+      "source_folder": "RIOT-08-06-25",
+      "ticker": "RIOT",
+      "underlying": "Riot Platforms",
+      "trade_datetime": "2025-06-05T10:59:23",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2025-12-19",
+            "strike": 13,
+            "type": "call",
+            "symbol_text": "19 DEC 25 13 C"
+          },
+          "quantity_contracts": 22579,
+          "price_per_share": 1.21,
+          "price_per_contract": 121,
+          "notional_value_usd": 2732059
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "The video says the December 19 13 calls were new opening buys because open interest was only 574 before rising to about 30,000. It describes the trade as long bullish on RIOT.",
+        "payoff_timeline": "longer than three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            81,
+            157
+          ],
+          "note": "Transcript identifies June 5 10:59:23, December 19 13 calls, 22,579 contracts, $121 per contract, and $2.7M value."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            221,
+            352
+          ],
+          "note": "Transcript classifies the calls as new opening buys."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "RIOT-08-06-25",
+      "ticker": "RIOT",
+      "trade_datetime": "2025-06-05T10:59:23",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-12-19",
+          "strike": 13,
+          "type": "call",
+          "symbol_text": "19 DEC 25 13 C"
+        },
+        "quantity_contracts": 22579,
+        "premium_paid_per_share": 1.21,
+        "premium_paid_per_contract": 121,
+        "notional_value_usd": 2732059
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-05",
+          "close": 8.99
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-12-19",
+          "close": 14.5,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-12-26",
+          "close": 13.44
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "PROFIT",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 1.5,
+        "profit_loss_per_share": 0.29,
+        "return_percent": 23.97
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2025-12-19 $13 call at $1.21 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says the December 19 13 calls were new opening buys because open interest was only 574 before rising to about 30,000. It describes the trade as long bullish on RIOT.",
+        "performance_analysis": "RIOT closed at $8.99 on 2025-06-05 and at $14.5 on 2025-12-19 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $1.5 per share versus $1.21 premium, for $0.29 per-share P&L and 23.97% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "RUN-22-05-25": {
+    "pre-trade": {
+      "source_folder": "RUN-22-05-25",
+      "ticker": "RUN",
+      "underlying": "Sunrun",
+      "trade_datetime": "2025-05-19T11:06:42",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "closing_trade",
+          "instrument": {
+            "expiration_date": "2025-06-20",
+            "strike": 9,
+            "type": "call",
+            "symbol_text": "20 JUN 25 9 C"
+          },
+          "quantity_contracts": null,
+          "price_per_share": 2.7,
+          "price_per_contract": 270,
+          "notional_value_usd": null
+        },
+        {
+          "role": "rolled_to_trade",
+          "instrument": {
+            "expiration_date": "2025-06-20",
+            "strike": 11,
+            "type": "call",
+            "symbol_text": "20 JUN 25 11 C"
+          },
+          "quantity_contracts": 81832,
+          "price_per_share": 1.44,
+          "price_per_contract": 144,
+          "notional_value_usd": 11783808
+        },
+        {
+          "role": "prior_trade",
+          "instrument": {
+            "expiration_date": "2025-06-20",
+            "strike": 9,
+            "type": "call",
+            "symbol_text": "20 JUN 25 9 C"
+          },
+          "quantity_contracts": 30000,
+          "price_per_share": 0.59,
+          "price_per_contract": 59,
+          "notional_value_usd": 1770000
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "roll",
+          "exit"
+        ],
+        "summary": "The video says the prior June 20 9 calls produced a large profit, then the investor closed those calls and rolled to June 20 11 calls. The 11 calls are treated as the new bullish open trade.",
+        "payoff_timeline": "a week to a month",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            68.96,
+            88.4
+          ],
+          "note": "Transcript identifies May 19 11:06:42 and June 20 11C/10C/9C activity."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            302.18,
+            370.26
+          ],
+          "note": "Transcript says the investor rolled from 9C to 11C and calculates about $11M for the new trade."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "RUN-22-05-25",
+      "ticker": "RUN",
+      "trade_datetime": "2025-05-19T11:06:42",
+      "measured_trade": {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-06-20",
+          "strike": 11,
+          "type": "call",
+          "symbol_text": "20 JUN 25 11 C"
+        },
+        "quantity_contracts": 81832,
+        "premium_paid_per_share": 1.44,
+        "premium_paid_per_contract": 144,
+        "notional_value_usd": 11783808
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-05-19",
+          "close": 11.29
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-06-20",
+          "close": 6.23,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-06-27",
+          "close": 7.43
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "LOSS",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 0,
+        "profit_loss_per_share": -1.44,
+        "return_percent": -100
+      },
+      "analysis": {
+        "trade_setup": "Measured the rolled_to_trade in 2025-06-20 $11 call at $1.44 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says the prior June 20 9 calls produced a large profit, then the investor closed those calls and rolled to June 20 11 calls. The 11 calls are treated as the new bullish open trade.",
+        "performance_analysis": "RUN closed at $11.29 on 2025-05-19 and at $6.23 on 2025-06-20 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $0 per share versus $1.44 premium, for $-1.44 per-share P&L and -100% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "SLAB-13-06-25": {
+    "pre-trade": {
+      "source_folder": "SLAB-13-06-25",
+      "ticker": "SLAB",
+      "underlying": "Silicon Laboratories",
+      "trade_datetime": "2025-06-12",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2025-07-18",
+            "strike": 150,
+            "type": "call",
+            "symbol_text": "18 JUL 25 150 C"
+          },
+          "quantity_contracts": 12000,
+          "price_per_share": 6,
+          "price_per_contract": 600,
+          "notional_value_usd": 7200000
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "The video says the July 18 150 calls were new opening buys because 12,000 contracts were open versus only 51 the prior day. It describes the trade as long bullish on Silicon Labs.",
+        "payoff_timeline": "a week to a month",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            53.44,
+            86.2
+          ],
+          "note": "Transcript identifies June 12, July 18 150 calls, and $600 per contract."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            168.52,
+            233.28
+          ],
+          "note": "Transcript states 12,000 new opening contracts and $7.2M total cost."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "SLAB-13-06-25",
+      "ticker": "SLAB",
+      "trade_datetime": "2025-06-12",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-07-18",
+          "strike": 150,
+          "type": "call",
+          "symbol_text": "18 JUL 25 150 C"
+        },
+        "quantity_contracts": 12000,
+        "premium_paid_per_share": 6,
+        "premium_paid_per_contract": 600,
+        "notional_value_usd": 7200000
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-12",
+          "close": 141.13
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-07-18",
+          "close": 149.63,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-07-25",
+          "close": 134.5
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "LOSS",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 0,
+        "profit_loss_per_share": -6,
+        "return_percent": -100
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2025-07-18 $150 call at $6 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says the July 18 150 calls were new opening buys because 12,000 contracts were open versus only 51 the prior day. It describes the trade as long bullish on Silicon Labs.",
+        "performance_analysis": "SLAB closed at $141.13 on 2025-06-12 and at $149.63 on 2025-07-18 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $0 per share versus $6 premium, for $-6 per-share P&L and -100% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "SLB-15-06-25": {
+    "pre-trade": {
+      "source_folder": "SLB-15-06-25",
+      "ticker": "BP",
+      "underlying": "BP",
+      "trade_datetime": "2025-06-13T12:24:48",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "closing_trade",
+          "instrument": {
+            "expiration_date": "2025-07-18",
+            "strike": 24,
+            "type": "call",
+            "symbol_text": "18 JUL 25 24 C"
+          },
+          "quantity_contracts": 7000,
+          "price_per_share": null,
+          "price_per_contract": null,
+          "notional_value_usd": null
+        },
+        {
+          "role": "rolled_to_trade",
+          "instrument": {
+            "expiration_date": "2025-09-19",
+            "strike": 33,
+            "type": "call",
+            "symbol_text": "19 SEP 25 33 C"
+          },
+          "quantity_contracts": 14000,
+          "price_per_share": 1.13,
+          "price_per_contract": 113,
+          "notional_value_usd": 1582000
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "roll",
+          "exit"
+        ],
+        "summary": "Although the source folder is named SLB, the transcript discusses BP. The video says July 18 24 calls were closed and rolled to September 19 33 calls, which are described as new opening bullish call buys tied to oil price strength.",
+        "payoff_timeline": "one to three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            143.24,
+            165.04
+          ],
+          "note": "Transcript identifies June 13 12:24:48, September 19 33C and July 18 24C."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            231.24,
+            288.28
+          ],
+          "note": "Transcript says the July calls were closed, September calls opened, and value was about $1.5M."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "SLB-15-06-25",
+      "ticker": "BP",
+      "trade_datetime": "2025-06-13T12:24:48",
+      "measured_trade": {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2025-09-19",
+          "strike": 33,
+          "type": "call",
+          "symbol_text": "19 SEP 25 33 C"
+        },
+        "quantity_contracts": 14000,
+        "premium_paid_per_share": 1.13,
+        "premium_paid_per_contract": 113,
+        "notional_value_usd": 1582000
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-13",
+          "close": 31.72
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-09-19",
+          "close": 34.12,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-09-26",
+          "close": 35.69
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "LOSS",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 1.12,
+        "profit_loss_per_share": -0.01,
+        "return_percent": -0.88
+      },
+      "analysis": {
+        "trade_setup": "Measured the rolled_to_trade in 2025-09-19 $33 call at $1.13 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: Although the source folder is named SLB, the transcript discusses BP. The video says July 18 24 calls were closed and rolled to September 19 33 calls, which are described as new opening bullish call buys tied to oil price strength.",
+        "performance_analysis": "BP closed at $31.72 on 2025-06-13 and at $34.12 on 2025-09-19 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $1.12 per share versus $1.13 premium, for $-0.01 per-share P&L and -0.88% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "TSLA19-05-26": {
+    "pre-trade": {
+      "source_folder": "TSLA19-05-26",
+      "ticker": "TSLA",
+      "underlying": "Tesla",
+      "trade_datetime": "2026-01-05T10:59:31",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "closing_trade",
+          "instrument": {
+            "expiration_date": "2026-01-16",
+            "strike": 470,
+            "type": "call",
+            "symbol_text": "16 JAN 26 470 C"
+          },
+          "quantity_contracts": 12458,
+          "price_per_share": null,
+          "price_per_contract": null,
+          "notional_value_usd": null
+        },
+        {
+          "role": "rolled_to_trade",
+          "instrument": {
+            "expiration_date": "2026-03-20",
+            "strike": 455,
+            "type": "call",
+            "symbol_text": "20 MAR 26 455 C"
+          },
+          "quantity_contracts": 12458,
+          "price_per_share": 41,
+          "price_per_contract": 4100,
+          "notional_value_usd": 51077800
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "roll",
+          "exit"
+        ],
+        "summary": "The video says the investor closed January 16 470 calls and rolled into March 20 455 calls. The March calls are treated as new opening bullish calls with positive delta.",
+        "payoff_timeline": "one to three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            51.7,
+            70.32
+          ],
+          "note": "Transcript identifies January 5 10:59:31, January 16 470C, March 20 455C, and 12,458 contracts."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            70.32,
+            115.78
+          ],
+          "note": "Transcript says the investor rolled to March 20 calls and calculates $51M."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "TSLA19-05-26",
+      "ticker": "TSLA",
+      "trade_datetime": "2026-01-05T10:59:31",
+      "measured_trade": {
+        "role": "rolled_to_trade",
+        "instrument": {
+          "expiration_date": "2026-03-20",
+          "strike": 455,
+          "type": "call",
+          "symbol_text": "20 MAR 26 455 C"
+        },
+        "quantity_contracts": 12458,
+        "premium_paid_per_share": 41,
+        "premium_paid_per_contract": 4100,
+        "notional_value_usd": 51077800
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2026-01-05",
+          "close": 451.67
+        },
+        "expiry_or_resolution_close": {
+          "date": "2026-03-20",
+          "close": 367.96,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2026-03-27",
+          "close": 361.83
+        },
+        "strike_hit_during_payoff_window": true
+      },
+      "profitability": {
+        "verdict": "LOSS",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 0,
+        "profit_loss_per_share": -41,
+        "return_percent": -100
+      },
+      "analysis": {
+        "trade_setup": "Measured the rolled_to_trade in 2026-03-20 $455 call at $41 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says the investor closed January 16 470 calls and rolled into March 20 455 calls. The March calls are treated as new opening bullish calls with positive delta.",
+        "performance_analysis": "TSLA closed at $451.67 on 2026-01-05 and at $367.96 on 2026-03-20 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $0 per share versus $41 premium, for $-41 per-share P&L and -100% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  },
+  "ZIM-09-06-25": {
+    "pre-trade": {
+      "source_folder": "ZIM-09-06-25",
+      "ticker": "ZIM",
+      "underlying": "ZIM Integrated Shipping Services",
+      "trade_datetime": "2025-06-06T09:58:11",
+      "timezone": null,
+      "trades": [
+        {
+          "role": "primary_open_trade",
+          "instrument": {
+            "expiration_date": "2025-10-17",
+            "strike": 22,
+            "type": "call",
+            "symbol_text": "17 OCT 25 22 C"
+          },
+          "quantity_contracts": 4000,
+          "price_per_share": 0.91,
+          "price_per_contract": 91,
+          "notional_value_usd": 364000
+        }
+      ],
+      "analysis": {
+        "trade_type": [
+          "bullish",
+          "opening"
+        ],
+        "summary": "The video says the October 17 22 calls were new opening buys because only about 181 open contracts existed versus 4,000 traded. It describes the trade as long bullish on ZIM.",
+        "payoff_timeline": "one to three months",
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            55,
+            109
+          ],
+          "note": "Transcript identifies June 6 09:58:11, October 17 22 calls, 4,000 contracts, $91 per contract, and $364K value."
+        },
+        {
+          "source": "transcript",
+          "time_range_seconds": [
+            140,
+            193
+          ],
+          "note": "Transcript classifies the calls as new opening buys."
+        }
+      ]
+    },
+    "post-trade": {
+      "source_folder": "ZIM-09-06-25",
+      "ticker": "ZIM",
+      "trade_datetime": "2025-06-06T09:58:11",
+      "measured_trade": {
+        "role": "primary_open_trade",
+        "instrument": {
+          "expiration_date": "2025-10-17",
+          "strike": 22,
+          "type": "call",
+          "symbol_text": "17 OCT 25 22 C"
+        },
+        "quantity_contracts": 4000,
+        "premium_paid_per_share": 0.91,
+        "premium_paid_per_contract": 91,
+        "notional_value_usd": 364000
+      },
+      "price_history": {
+        "provider": "Yahoo Finance chart API",
+        "trade_date_close": {
+          "date": "2025-06-06",
+          "close": 17.56
+        },
+        "expiry_or_resolution_close": {
+          "date": "2025-10-17",
+          "close": 13.45,
+          "is_final": true
+        },
+        "last_available_close": {
+          "date": "2025-10-24",
+          "close": 13.72
+        },
+        "strike_hit_during_payoff_window": false
+      },
+      "profitability": {
+        "verdict": "LOSS",
+        "status": "completed",
+        "basis": "expiry intrinsic value after premium paid",
+        "intrinsic_value_per_share": 0,
+        "profit_loss_per_share": -0.91,
+        "return_percent": -100
+      },
+      "analysis": {
+        "trade_setup": "Measured the primary_open_trade in 2025-10-17 $22 call at $0.91 per share; profitability required it to finish above the strike by more than the paid premium by expiry.",
+        "context_at_the_time": "The pre-trade record states: The video says the October 17 22 calls were new opening buys because only about 181 open contracts existed versus 4,000 traded. It describes the trade as long bullish on ZIM.",
+        "performance_analysis": "ZIM closed at $17.56 on 2025-06-06 and at $13.45 on 2025-10-17 for the expiry measurement.",
+        "profit_loss_assessment": "At the measured close, intrinsic value was $0 per share versus $0.91 premium, for $-0.91 per-share P&L and -100% return on premium.",
+        "lessons_reflections": "The unusual-volume signal still had to clear strike and premium at the payoff measurement date.",
+        "data_limitations": [],
+        "confidence": "high"
+      },
+      "evidence": [
+        {
+          "source": "price_history",
+          "provider": "Yahoo Finance chart API",
+          "note": "Daily OHLC rows supplied trade-date, payoff-window, and expiry or last-available close measurements."
+        },
+        {
+          "source": "pre-trade",
+          "note": "Measured trade fields and trade-date context came from the consolidated pre-trade record."
+        }
+      ]
+    }
+  }
+}
