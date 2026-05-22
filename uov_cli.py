@@ -20,9 +20,9 @@ def _run(script: str, *args: str) -> None:
 
 
 @app.command()
-def run(url: str = typer.Argument(..., help="YouTube playlist URL")):
-    """Run the full pipeline (download → extract → transcribe → frames → rename → consolidate → archive)."""
-    _run("run_pipeline.py", url)
+def ingest(url: str = typer.Argument(..., help="YouTube playlist URL")):
+    """Run the ingest pipeline (download → extract → transcribe → frames → rename → consolidate → archive)."""
+    _run("run_ingest.py", url)
 
 
 @app.command()

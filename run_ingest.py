@@ -51,7 +51,7 @@ def run_step(name: str, args: list, logfile) -> bool:
 
 
 if len(sys.argv) < 2:
-    print("Usage: python run_pipeline.py <playlist_url>")
+    print("Usage: python run_ingest.py <playlist_url>")
     sys.exit(1)
 
 playlist_url = sys.argv[1]
