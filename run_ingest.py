@@ -3,7 +3,6 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-VENV_PYTHON = Path(__file__).parent / "venv" / "bin" / "python"
 ROOT = Path(__file__).parent
 LOG_DIR = ROOT / "output" / "process_logs"
 LOG_DIR.mkdir(parents=True, exist_ok=True)
@@ -24,7 +23,7 @@ def log(msg: str, file=None) -> None:
 def run_step(name: str, args: list, logfile) -> bool:
     log(f"START — {name}", logfile)
     result = subprocess.run(
-        [str(VENV_PYTHON)] + args,
+        [sys.executable] + args,
         capture_output=True,
         text=True,
         cwd=ROOT,

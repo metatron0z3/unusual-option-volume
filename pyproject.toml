@@ -6,7 +6,16 @@ build-backend = "setuptools.build_meta"
 name = "uov"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = ["typer>=0.12"]
+dependencies = [
+    "faster-whisper",
+    "matplotlib",
+    "mplfinance",
+    "nbconvert",
+    "nbformat",
+    "typer>=0.12",
+    "yfinance",
+    "yt-dlp",
+]
 
 [tool.setuptools]
 py-modules = ["uov_cli"]

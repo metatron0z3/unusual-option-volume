@@ -6,12 +6,12 @@ import json
 AUDIO_DIR = Path(__file__).parent / "output" / "audio"
 Z2LLM_DIR = Path(__file__).parent / "z2LLM"
 
-model = WhisperModel("base", device="cpu", compute_type="int8")
-
 audio_files = list(AUDIO_DIR.glob("*.mp3"))
 if not audio_files:
     print("No mp3 files found in output/audio/")
     exit(1)
+
+model = WhisperModel("base", device="cpu", compute_type="int8")
 
 date_str = datetime.today().strftime("%d-%m-%Y")
 

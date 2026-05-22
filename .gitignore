@@ -1,6 +1,9 @@
 # macOS
 .DS_Store
 
+# Container/runtime caches
+.cache/
+
 # Video
 *.mp4
 *.mkv

@@ -1,0 +1,13 @@
+.cache/
+.git/
+.gitignore
+.pytest_cache/
+__pycache__/
+*.egg-info/
+*.ipynb
+*.py[cod]
+input/
+output/
+results/
+venv/
+z2LLM/

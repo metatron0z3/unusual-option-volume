@@ -1,0 +1,11 @@
+services:
+  cli:
+    build:
+      context: .
+    image: uov-cli:local
+    volumes:
+      - ./input:/app/input
+      - ./output:/app/output
+      - ./results:/app/results
+      - ./z2LLM:/app/z2LLM
+      - ./.cache/huggingface:/home/uov/.cache/huggingface

@@ -7,12 +7,11 @@ import typer
 app = typer.Typer(help="Unusual Option Volume pipeline CLI.")
 
 ROOT = Path(__file__).parent
-VENV_PYTHON = ROOT / "venv" / "bin" / "python"
 
 
 def _run(script: str, *args: str) -> None:
     result = subprocess.run(
-        [str(VENV_PYTHON), str(ROOT / script), *args],
+        [sys.executable, str(ROOT / script), *args],
         cwd=ROOT,
     )
     if result.returncode != 0:
