@@ -1,5 +1,6 @@
 import shutil
 import sys
+from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -10,12 +11,21 @@ ARCHIVE_ROOT = ROOT / "output" / "archive"
 
 
 def find_consolidated_date() -> str:
-    files = sorted(CONSOLIDATED_DIR.glob("consolidated-*.json"), reverse=True)
+    def consolidated_timestamp(path):
+        suffix = path.stem.removeprefix("consolidated-")
+        for fmt in ("%d-%m-%Y-%H%M%S", "%d-%m-%Y"):
+            try:
+                return datetime.strptime(suffix, fmt)
+            except ValueError:
+                continue
+        return datetime.min
+
+    files = sorted(CONSOLIDATED_DIR.glob("consolidated-*.json"), key=consolidated_timestamp)
     if not files:
         print("No consolidated file found.")
         sys.exit(1)
-    # Extract date from filename: consolidated-dd-mm-yyyy.json
-    return files[0].stem.replace("consolidated-", "")
+    # Extract the filename suffix from consolidated-dd-mm-yyyy[-hhmmss].json.
+    return files[-1].stem.replace("consolidated-", "")
 
 
 def archive() -> None:

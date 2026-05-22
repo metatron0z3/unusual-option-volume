@@ -1,8 +1,64 @@
 # Unusual Option Volume Pipeline
 
+## Install
+
+**Prerequisites:** Python 3.11+, `ffmpeg` on `PATH`.
+
+```bash
+python -m venv venv && source venv/bin/activate
+pip install yt-dlp faster-whisper nbformat yfinance mplfinance matplotlib nbconvert
+pip install -e .
+```
+
+The last step registers the `uov` command inside the venv.
+
+## Using `uov`
+
+Run the ingest pipeline:
+
+```bash
+uov ingest <youtube_playlist_url>
+```
+
+Or run individual steps:
+
+```bash
+uov download <youtube_playlist_url>   # download MP4s
+uov extract                           # extract audio
+uov transcribe                        # transcribe audio → JSON
+uov frames                            # extract video frames
+uov rename                            # rename folders to TICKER-DD-MM-YYYY
+uov consolidate                       # merge transcripts into one JSON
+uov archive                           # archive raw MP4s and MP3s
+uov notebook                          # build analysis notebook
+```
+
+```bash
+uov --help             # list all commands
+uov ingest --help      # help for a specific command
+```
+
+## Directory layout
+
+```
+input/          raw MP4 downloads
+output/
+  audio/        extracted MP3s
+  consolidated/ merged transcript JSON
+  process_logs/ pipeline run logs
+  archive/      post-run archival of MP4s and MP3s
+z2LLM/          per-video folders (transcript + frames + analysis JSON)
+results/        generated Jupyter notebooks
+prompts/        LLM analysis prompt
+```
+
+
+
 Turns a YouTube playlist of unusual-options-volume videos into structured trade data and a Jupyter analysis notebook.
 
 ## How it works
+
+`uov ingest` runs `run_ingest.py`, which orchestrates these steps:
 
 ```
 YouTube playlist
@@ -23,7 +79,7 @@ build_frames.py        — extracts 1 frame/5 s via ffmpeg → z2LLM/<name>/fram
 rename_folders.py      — renames folders to TICKER-DD-MM-YYYY
       │
       ▼
-consolidate.py         — merges all transcripts → output/consolidated/consolidated-<date>.json
+consolidate.py         — merges all transcripts → output/consolidated/consolidated-<date>-<time>.json
       │
       ▼
 archive.py             — moves raw MP4s and MP3s to output/archive/
@@ -42,55 +98,3 @@ python build_analysis_notebook.py
 ```
 
 The notebook is saved to `results/` and executed automatically.
-
-## Install
-
-**Prerequisites:** Python 3.11+, `ffmpeg` on `PATH`.
-
-```bash
-python -m venv venv && source venv/bin/activate
-pip install yt-dlp faster-whisper nbformat yfinance mplfinance matplotlib nbconvert
-pip install -e .
-```
-
-The last step registers the `uov` command inside the venv.
-
-## Using `uov`
-
-Run the full pipeline:
-
-```bash
-uov run <youtube_playlist_url>
-```
-
-Or run individual steps:
-
-```bash
-uov download <youtube_playlist_url>   # download MP4s
-uov extract                           # extract audio
-uov transcribe                        # transcribe audio → JSON
-uov frames                            # extract video frames
-uov rename                            # rename folders to TICKER-DD-MM-YYYY
-uov consolidate                       # merge transcripts into one JSON
-uov archive                           # archive raw MP4s and MP3s
-uov notebook                          # build analysis notebook
-```
-
-```bash
-uov --help          # list all commands
-uov run --help      # help for a specific command
-```
-
-## Directory layout
-
-```
-input/          raw MP4 downloads
-output/
-  audio/        extracted MP3s
-  consolidated/ merged transcript JSON
-  process_logs/ pipeline run logs
-  archive/      post-run archival of MP4s and MP3s
-z2LLM/          per-video folders (transcript + frames + analysis JSON)
-results/        generated Jupyter notebooks
-prompts/        LLM analysis prompt
-```

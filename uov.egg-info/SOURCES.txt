@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+uov_cli.py
+uov.egg-info/PKG-INFO
+uov.egg-info/SOURCES.txt
+uov.egg-info/dependency_links.txt
+uov.egg-info/entry_points.txt
+uov.egg-info/requires.txt
+uov.egg-info/top_level.txt

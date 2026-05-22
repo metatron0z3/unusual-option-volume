@@ -1,0 +1,582 @@
+[
+  {
+    "start": 0.0,
+    "end": 8.8,
+    "text": "We detected an unusual trade worth $3.6 million on Hewlett-Packard Enterprise stock ticker"
+  },
+  {
+    "start": 8.8,
+    "end": 15.38,
+    "text": "symbol HPE, but here's what makes this even more interesting. Hewlett-Packard Enterprise"
+  },
+  {
+    "start": 15.38,
+    "end": 22.96,
+    "text": "will report earnings in a few days on September 3 after the market closes, and so in this video"
+  },
+  {
+    "start": 22.96,
+    "end": 28.06,
+    "text": "we'll break down this unusual option activity to figure out whether this wealthy investor"
+  },
+  {
+    "start": 28.06,
+    "end": 34.22,
+    "text": "is bullish and buying, expecting the stock to move higher, or bearish and selling, expecting"
+  },
+  {
+    "start": 34.22,
+    "end": 39.58,
+    "text": "the stock to move lower. Because as we all know, the rich have more access to exclusive"
+  },
+  {
+    "start": 39.58,
+    "end": 45.74,
+    "text": "research and information, sometimes even leaked insider information, including potential"
+  },
+  {
+    "start": 45.74,
+    "end": 52.66,
+    "text": "access to earnings data before its public, giving them an edge to make better, smarter financial"
+  },
+  {
+    "start": 52.66,
+    "end": 58.58,
+    "text": "decisions. This is how smart money always stays one step ahead, well before the rest"
+  },
+  {
+    "start": 58.58,
+    "end": 64.9,
+    "text": "of the market catches on, no wonder the rich get richer. And so to level the playing field,"
+  },
+  {
+    "start": 64.9,
+    "end": 70.36,
+    "text": "let's dive into our analysis to gain insights from the rich so that our subscribers and"
+  },
+  {
+    "start": 70.36,
+    "end": 76.34,
+    "text": "members can profit from this deep knowledge too. Speaking of members, if you were in our"
+  },
+  {
+    "start": 76.34,
+    "end": 82.9,
+    "text": "membership earlier this year, on this day, April 11, you would know that we went long"
+  },
+  {
+    "start": 82.9,
+    "end": 89.06,
+    "text": "bullish on Hewlett-Packard Enterprise as one of our exclusive private trades that we shared"
+  },
+  {
+    "start": 89.06,
+    "end": 95.94,
+    "text": "with members only. That trade was very profitable because of our timing, buying near these stocks"
+  },
+  {
+    "start": 95.94,
+    "end": 105.38,
+    "text": "52 weeks low before it gained about 65%. But since we used call options, instead of just buying"
+  },
+  {
+    "start": 105.38,
+    "end": 111.94,
+    "text": "shares, our profits were even higher, thanks to the leverage that options provide to amplify"
+  },
+  {
+    "start": 111.94,
+    "end": 120.34,
+    "text": "returns, capturing even bigger gains. And so this was the video analysis from April 11th"
+  },
+  {
+    "start": 120.34,
+    "end": 127.54,
+    "text": "that we shared with members only, showing the data behind why we were going long bullish"
+  },
+  {
+    "start": 127.54,
+    "end": 133.54,
+    "text": "on Hewlett-Packard Enterprise. So if you want to see exactly how we did this,"
+  },
+  {
+    "start": 133.54,
+    "end": 139.94,
+    "text": "we'll put a link to this video up here. It's a good example of the kind of content you get inside"
+  },
+  {
+    "start": 139.94,
+    "end": 147.22,
+    "text": "the membership. Now, how much more profit did those call options deliver compared to just buying"
+  },
+  {
+    "start": 147.22,
+    "end": 155.06,
+    "text": "the stock? Well, you can see here, they were originally priced at about 160 per contract."
+  },
+  {
+    "start": 155.62,
+    "end": 161.7,
+    "text": "And remember, this shows options prices, so we either move the decimal two places to the right"
+  },
+  {
+    "start": 161.7,
+    "end": 168.82,
+    "text": "or multiply by 100 since each option contract controls 100 shares of stock. That means each of"
+  },
+  {
+    "start": 168.82,
+    "end": 178.9,
+    "text": "these September 19 options at the 15 strike calls initially cost $160. And so let's take a look at"
+  },
+  {
+    "start": 178.9,
+    "end": 186.58,
+    "text": "how much these options are worth now. As we can see here on the option chain for the same September"
+  },
+  {
+    "start": 186.58,
+    "end": 197.06,
+    "text": "19 options at the 15 strike calls, these contracts are currently worth between a bid price of $815"
+  },
+  {
+    "start": 197.06,
+    "end": 206.98,
+    "text": "to the ask price of $825. And remember, these options were going for a price of $160 each"
+  },
+  {
+    "start": 206.98,
+    "end": 213.46,
+    "text": "when we alerted our members. That's why our membership trade turned out to be so profitable."
+  },
+  {
+    "start": 214.1,
+    "end": 219.86,
+    "text": "So what was the return on investment on these options? Well, let's take a look at our original"
+  },
+  {
+    "start": 219.86,
+    "end": 228.1,
+    "text": "analysis using the risk profile graph focusing on those September 19 options at the 15 strike calls"
+  },
+  {
+    "start": 228.42,
+    "end": 237.54,
+    "text": "priced at $160 per contract. And so on this graph, the profit or loss shows up here. And the X"
+  },
+  {
+    "start": 237.54,
+    "end": 242.98,
+    "text": "axis represents the share price of the stock, which is currently trading over here. And the Y"
+  },
+  {
+    "start": 242.98,
+    "end": 249.7,
+    "text": "axis represents the amount of profit or loss. Keep in mind, this graph already factors in the cost"
+  },
+  {
+    "start": 249.7,
+    "end": 256.58,
+    "text": "of the trade. That's why you can see on the blue line at the options expiration that if the stock"
+  },
+  {
+    "start": 256.58,
+    "end": 265.54,
+    "text": "dropped down, it would be a negative $160 loss per contract. But instead, it's gone up to about"
+  },
+  {
+    "start": 265.62,
+    "end": 274.18,
+    "text": "here. So we have a profit of $660 per contract. And so to calculate the profit percentage,"
+  },
+  {
+    "start": 274.18,
+    "end": 283.46,
+    "text": "we take the profit of $660 and divide it by the initial cost of $160. And then multiply"
+  },
+  {
+    "start": 283.46,
+    "end": 293.06,
+    "text": "by 100 to express it as a percentage. And that gives us a return of 412% profit. And remember,"
+  },
+  {
+    "start": 293.14,
+    "end": 300.42,
+    "text": "the stock itself gained about 65%, but by using options instead of just buying shares,"
+  },
+  {
+    "start": 300.42,
+    "end": 308.26,
+    "text": "we turn that into over 400% profit. That's more than six times the stocks move. That's the power"
+  },
+  {
+    "start": 308.26,
+    "end": 315.38,
+    "text": "of options. And so this is yet another real-time example of how we keep winning using data-driven"
+  },
+  {
+    "start": 315.38,
+    "end": 321.38,
+    "text": "analysis and trading strategies that track the traits of wealthy investors. So if you want to get"
+  },
+  {
+    "start": 321.38,
+    "end": 327.86,
+    "text": "access to deep insights like this, visit our website. We'll put a link over here. And if you"
+  },
+  {
+    "start": 327.86,
+    "end": 333.7,
+    "text": "join the membership through our website instead of YouTube, you'll also receive additional trade"
+  },
+  {
+    "start": 333.7,
+    "end": 339.62,
+    "text": "alerts by email. So if you want more opportunities to profit, just head over to our website."
+  },
+  {
+    "start": 340.34,
+    "end": 346.9,
+    "text": "Now, if you're not a member and missed this trade, you might be wondering, is it too late to buy"
+  },
+  {
+    "start": 346.9,
+    "end": 354.18,
+    "text": "Hewlett-Packard Enterprise? So let's take a look at the new data to see if another opportunity"
+  },
+  {
+    "start": 354.18,
+    "end": 360.42,
+    "text": "is setting up, especially since earnings is right around the corner. As we can see here on the"
+  },
+  {
+    "start": 360.42,
+    "end": 368.42,
+    "text": "options time in sales tape, the most unusual trades happened on August 28th at 11.12 a.m."
+  },
+  {
+    "start": 369.06,
+    "end": 378.9,
+    "text": "and 11.53 a.m. and 11.05 a.m. for these November 21 options at the 25 strike calls."
+  },
+  {
+    "start": 379.78,
+    "end": 388.1,
+    "text": "One large transaction for 30,000 contracts was made along with two other transactions for the same"
+  },
+  {
+    "start": 388.1,
+    "end": 396.66,
+    "text": "options at roughly the same price of 106. Now, is this investor buying or selling these options"
+  },
+  {
+    "start": 396.66,
+    "end": 403.7,
+    "text": "at this price? This data can be confusing, especially when you see both green and red here,"
+  },
+  {
+    "start": 403.7,
+    "end": 410.02,
+    "text": "but keep in mind, the color does not mean the options were bought or sold. Many people assume"
+  },
+  {
+    "start": 410.02,
+    "end": 416.5,
+    "text": "green means buy and red means sell, but that's not always the case. There's a lot more data to"
+  },
+  {
+    "start": 416.5,
+    "end": 423.38,
+    "text": "analyze to actually determine whether an option was bought or sold. That's why we always verify the"
+  },
+  {
+    "start": 423.38,
+    "end": 430.18,
+    "text": "data at a deeper level because many other websites and scanners don't. They automatically report"
+  },
+  {
+    "start": 430.18,
+    "end": 436.98,
+    "text": "green as buy and red as sell, which leads to wrong results and losses for those following unusual"
+  },
+  {
+    "start": 436.98,
+    "end": 443.7,
+    "text": "option activity. And that is why our deeper analysis gives us more winning trades than other websites."
+  },
+  {
+    "start": 444.34,
+    "end": 450.58,
+    "text": "And in this case, our analysis confirmed it. These options were being bought by this wealthy"
+  },
+  {
+    "start": 450.58,
+    "end": 457.54,
+    "text": "investor at about 106 dollars per contract. So we can calculate the total cost this wealthy"
+  },
+  {
+    "start": 457.54,
+    "end": 463.38,
+    "text": "investor spent by multiplying the price per contract by the total number of contracts traded."
+  },
+  {
+    "start": 464.1,
+    "end": 473.14,
+    "text": "Since these trades were for the same options, we can add up the quantities. 30,000 plus 2,250"
+  },
+  {
+    "start": 473.78,
+    "end": 484.82,
+    "text": "plus 2,000, which equals 34,250 contracts in total. Next, we multiply the total contracts by the"
+  },
+  {
+    "start": 484.82,
+    "end": 494.1,
+    "text": "price per contract 106 dollars and we get a total trade cost of approximately 3.6 million dollars"
+  },
+  {
+    "start": 494.1,
+    "end": 500.1,
+    "text": "for this unusual option activity. But keep in mind, the earnings report is being released in just"
+  },
+  {
+    "start": 500.1,
+    "end": 506.66,
+    "text": "a few days. So this trade carries more risk than the selective trades we share inside our membership."
+  },
+  {
+    "start": 507.22,
+    "end": 512.98,
+    "text": "And so if you want to get access to the lower risk trades with a higher probability of profit,"
+  },
+  {
+    "start": 512.98,
+    "end": 519.38,
+    "text": "then go to our website. We'll put a link up here. Keep in mind that our members also get earlier"
+  },
+  {
+    "start": 519.38,
+    "end": 525.14,
+    "text": "access to trades like this before anyone else, even before we share it with the public."
+  },
+  {
+    "start": 525.22,
+    "end": 530.02,
+    "text": "So if you're tired of being late and want more time to act on these opportunities,"
+  },
+  {
+    "start": 530.02,
+    "end": 535.78,
+    "text": "just head over to our website where you can see in real time when and which stocks wealthy"
+  },
+  {
+    "start": 535.78,
+    "end": 541.46,
+    "text": "investors are trading on Wall Street so that you can have the same opportunities as the rich."
+  },
+  {
+    "start": 541.46,
+    "end": 547.86,
+    "text": "Because if the rich get richer, why shouldn't you? With that said, even though this trade"
+  },
+  {
+    "start": 547.86,
+    "end": 554.18,
+    "text": "carries higher risk, we still took it, but that's because we wrote our previous positions to lock"
+  },
+  {
+    "start": 554.18,
+    "end": 561.62,
+    "text": "in profits while simultaneously reducing exposure to manage risk ahead of the upcoming earnings report."
+  },
+  {
+    "start": 562.26,
+    "end": 568.26,
+    "text": "We're also taking this trade because it's unusual to see someone open such a large trade"
+  },
+  {
+    "start": 568.26,
+    "end": 574.74,
+    "text": "right before earnings. But how did we know these were new opening trades and not just closing trades?"
+  },
+  {
+    "start": 575.38,
+    "end": 581.54,
+    "text": "Well, let's check this data because if a wealthy investor is closing out contracts or trades,"
+  },
+  {
+    "start": 581.54,
+    "end": 586.5,
+    "text": "it could mean they're worried about that stock. So maybe it's not the right time for us to jump in."
+  },
+  {
+    "start": 587.06,
+    "end": 593.22,
+    "text": "On the flip side, if a wealthy investor is opening new contracts, it could signal an opportunity"
+  },
+  {
+    "start": 593.22,
+    "end": 600.26,
+    "text": "for us to start a new trade. So first, let's see how many open contracts existed before this"
+  },
+  {
+    "start": 600.26,
+    "end": 607.38,
+    "text": "unusual trade was made. This is the historical data from August 27, the day before this unusual"
+  },
+  {
+    "start": 607.38,
+    "end": 615.78,
+    "text": "option activity happened on August 28. And so looking at the November 21 options at the 25 strike"
+  },
+  {
+    "start": 615.78,
+    "end": 625.38,
+    "text": "calls, the open interest was only 685 open contracts. Now, if those 34,000 contracts that were"
+  },
+  {
+    "start": 625.38,
+    "end": 632.5,
+    "text": "just traded on August 28 are new opening contracts, then the open interest should now be more"
+  },
+  {
+    "start": 632.5,
+    "end": 639.86,
+    "text": "adding to these previously opened contracts. So let's check the updated data now on the option chain"
+  },
+  {
+    "start": 639.86,
+    "end": 647.94,
+    "text": "for these same November 21 options at the 25 strike calls. And we can see here that the open"
+  },
+  {
+    "start": 647.94,
+    "end": 657.78,
+    "text": "interest has now jumped to over 34,000 open contracts, a significant increase from just 600 open"
+  },
+  {
+    "start": 657.78,
+    "end": 666.26,
+    "text": "contracts previously. So this confirms that those 34,000 contracts were new opening trades because"
+  },
+  {
+    "start": 666.26,
+    "end": 674.02,
+    "text": "they were added to the open interest. That's why we also bought these 25 strike calls and got into"
+  },
+  {
+    "start": 674.02,
+    "end": 681.38,
+    "text": "the same position, marked as POS, which stands for our position. The green color indicates a"
+  },
+  {
+    "start": 681.38,
+    "end": 688.26,
+    "text": "buy position because based on our deep research across multiple variables and other datasets,"
+  },
+  {
+    "start": 688.26,
+    "end": 696.26,
+    "text": "this wealthy investor thought these 25 strike calls for about $106 each, which is the same price as"
+  },
+  {
+    "start": 696.26,
+    "end": 702.98,
+    "text": "we calculated and saw earlier on the options time in sales date. And so when we analyze this trade,"
+  },
+  {
+    "start": 702.98,
+    "end": 709.62,
+    "text": "you can see here on the risk profile graph. If the share price goes up, this trade becomes more"
+  },
+  {
+    "start": 709.62,
+    "end": 716.42,
+    "text": "positive, more profitable. But if the share price goes down, this trade becomes more negative,"
+  },
+  {
+    "start": 716.42,
+    "end": 722.66,
+    "text": "more loss. That's because it's going long bullish on Hewlett Packard enterprise stock."
+  },
+  {
+    "start": 723.46,
+    "end": 729.7,
+    "text": "We can also confirm that by checking the options Greeks. This trade has a positive delta,"
+  },
+  {
+    "start": 729.7,
+    "end": 735.54,
+    "text": "which means it's positioned long and bullish. If it was a short bearish trade, we would see a"
+  },
+  {
+    "start": 735.62,
+    "end": 741.94,
+    "text": "negative delta instead. But keep in mind the risk with this trade. It has a negative theta,"
+  },
+  {
+    "start": 741.94,
+    "end": 748.34,
+    "text": "which means it loses value over time due to time decay. And that is why you can see here,"
+  },
+  {
+    "start": 748.34,
+    "end": 754.02,
+    "text": "the purple line, which represents the current date, drops down lower to the blue line,"
+  },
+  {
+    "start": 754.02,
+    "end": 759.86,
+    "text": "which represents the options expiration date, as we approach it. Since these options lose value"
+  },
+  {
+    "start": 759.94,
+    "end": 766.1,
+    "text": "through time, the break even on this trade, where it meets the zero break even line over here,"
+  },
+  {
+    "start": 766.1,
+    "end": 773.06,
+    "text": "moves higher as time goes on. And so you can see here, even though the call options we bought"
+  },
+  {
+    "start": 773.06,
+    "end": 782.26,
+    "text": "have a strike price of $25, the stock needs to trade above $26 per share for this trade to be"
+  },
+  {
+    "start": 782.26,
+    "end": 789.62,
+    "text": "profitable at expiration. Because of this added risk, along with other factors, including earnings,"
+  },
+  {
+    "start": 789.62,
+    "end": 796.34,
+    "text": "we only took a small position in this trade. We don't invest a lot of capital into these higher"
+  },
+  {
+    "start": 796.34,
+    "end": 803.94,
+    "text": "risk trades. Instead, we focus most of our capital on lower risk, higher probability of profit trades."
+  },
+  {
+    "start": 803.94,
+    "end": 808.82,
+    "text": "The kind of trades we share on our website, we'll put a link to our website here where you can"
+  },
+  {
+    "start": 808.82,
+    "end": 815.3,
+    "text": "also learn more strategies to boost your profits. And if you want to see a real example of our"
+  },
+  {
+    "start": 815.3,
+    "end": 821.06,
+    "text": "past membership trade on Hewlett Packard Enterprise earlier this year, when we bought near the"
+  },
+  {
+    "start": 821.06,
+    "end": 832.34,
+    "text": "bottom, we'll link that here. Take care and have a wonderful day."
+  }
+]

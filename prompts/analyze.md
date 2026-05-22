@@ -1,8 +1,10 @@
 You are a financial analyst specialising in options markets and unusual volume activity.
 
-In the folder `/output/consolidated/` there is a file named `consolidated-<date>.json`. Load the most recently dated file in that folder. It contains a collection of objects, each representing an options trade identified through unusual volume activity in the options markets.  
+In the folder `/output/consolidated/` there are files named `consolidated-<date>-<time>.json`. Load the most recently dated file in that folder. It contains a collection of objects, each representing an options trade identified through unusual volume activity in the options markets.
 
-For each object in the file, perform the following analysis and compile the results into a single Jupyter notebook saved to `/results/analysis-<today's date dd-mm-yyyy>-<timestamp>.ipynb`.
+For each object in the file, perform the following analysis on the contents of the `"pre-trade"` object, compile the results and add a `"post-trade"` object after `"pre-trade"`
+
+The `"post-trade"` object's primary purpose is to determine ultimate option profitability for each measured open trade leg at expiry or its stated resolution date. Treat pre-trade context, news, and technical charts as supporting material. Do not substitute stock direction, strike touches, intraday option value, or unusual-volume conviction for the final profit/loss verdict.
 
 ---
 
@@ -21,31 +23,16 @@ Using `yfinance` (or equivalent), retrieve the historical OHLCV price data for t
 - **Pre-trade window:** 60 days before the trade date
 - **Aftermath window:** Start with the final 20 trading days before the trade date so the chart visibly overlaps the end of the pre-trade chart. Continue through at least 30 calendar days after the trade date, and extend through the expiry/expected payoff date when that is later and historical price data is available. If no expiry or payoff date is specified, use at least 90 days after the trade date when data is available.
 
-### 3. Pre-trade chart
-Generate a financial chart covering the 60-day pre-trade window showing:
-- Candlestick OHLC price action
-- 20-day and 50-day moving averages
-- Volume bars
-- A vertical marker indicating the date of the options trade
-- Title: `{TICKER} — Conditions at Time of Trade`
 
-### 4. Aftermath chart
-Generate a second financial chart covering the aftermath window showing:
-- Candlestick OHLC price action
-- Volume bars
-- The final portion of the pre-trade chart before the trade date so the entry context and subsequent move are visually continuous
-- At least one month of actual historical price action after the trade date whenever that data is available
-- A vertical marker indicating the date of the options trade
-- A horizontal line at the strike price (if available)
-- Shaded region indicating the expected payoff window only across dates where actual OHLCV data is plotted
-- A marker indicating the expiry/resolution date when it falls inside the plotted historical data window
-- Title: `{TICKER} — Aftermath`
-
-Do not render an empty, future-only, or illegible aftermath chart. The aftermath chart must be based on actual OHLCV rows and should use a practical visible range around the trade date. If the expiry is far in the future or no post-trade market data exists yet, plot the available overlap and post-trade history clearly and state the data limitation in the written analysis.
-
-### 5. Compute the profit/loss verdict (code cell)
+### 5. Compute the profit/loss verdict
 
 Before writing the analysis, compute the outcome in code. This verdict must drive the written analysis and the final summary table — do not guess or leave it as a placeholder.
+
+The default profitability basis is expiry/resolution intrinsic value after premium paid:
+- A trade is `PROFIT` only when the completed option or spread intrinsic value at expiry/resolution exceeds the premium paid for the measured open leg.
+- A stock move in the expected direction or a strike touch before expiry is not enough by itself.
+- If an option was rolled, evaluate the new open leg selected for analysis unless the consolidated object provides complete realized exit proceeds for a closed leg.
+- If a trade is still open, its resolution date is in the future, or required historical price data is unavailable, use `INCOMPLETE` instead of inferring a win.
 
 For each trade, compute:
 
@@ -92,29 +79,11 @@ State the verdict clearly: **PROFIT**, **LOSS**, **BREAKEVEN**, or **INCOMPLETE*
 **Lessons & Reflections**
 What does this trade teach us? Was the thesis sound but the timing off? Were there red flags that could have been spotted? What would you do differently?
 
----
 
-## Notebook structure
-
-Organise the notebook so that each trade occupies its own clearly labelled section, in the following order:
-
-1. Markdown cell: trade title — format: `{TICKER} — {trade_date} | {VERDICT}`  
-   (e.g. `NVDA — 2025-04-07 | ✅ PROFIT +205%` or `BIIB — 2025-05-16 | ❌ LOSS -100%`)
-2. Code cell: data retrieval
-3. Code cell: pre-trade chart
-4. Code cell: aftermath chart
-5. Code cell: profit/loss computation (step 5 above) — prints the verdict and key figures
-6. Markdown cell: full written analysis opening with the verdict callout (step 6 above)
-
-After all individual trade analyses, include a final **Summary** section with:
-
-- A **code cell** that collects the verdict variables computed in each trade's step-5 cell and builds a summary DataFrame with columns: Ticker, Trade Date, Direction, Instrument, Strike, Expiry, Premium Paid (USD), Price at Expiry, Intrinsic Value, P&L per Share, Return %, Verdict. Display this table.
-- A **code cell** that computes and prints the overall hit rate (% of completed trades that were profitable) and sorts trades by Return %.
-- A **markdown cell** with written commentary: overall hit rate, which sectors/setups performed best, any patterns in the wins vs. losses, and key takeaways.
 
 ---
 
 ## Output
-Save the completed notebook to `/results/analysis-<dd-mm-yyyy>-<timestamp>.ipynb`.
+Save the completed notebook to `/results/analysis-<dd-mm-yyyy>-<timestamp>.json`.
 Use `mplfinance` for candlestick charts and `yfinance` for price data.
 All charts should be rendered inline within the notebook.

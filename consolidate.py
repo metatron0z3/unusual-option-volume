@@ -7,7 +7,8 @@ OUTPUT_DIR = Path(__file__).parent / "output" / "consolidated"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 date_str = datetime.today().strftime("%d-%m-%Y")
-output_path = OUTPUT_DIR / f"consolidated-{date_str}.json"
+timestamp = datetime.now().strftime("%H%M%S")
+output_path = OUTPUT_DIR / f"consolidated-{date_str}-{timestamp}.json"
 
 consolidated = {}
 
