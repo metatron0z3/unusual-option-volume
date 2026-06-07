@@ -1,0 +1,39 @@
+{
+  "paths": {
+    "input_dir": "input",
+    "audio_dir": "output/audio",
+    "ingest_dir": "output/ingest",
+    "records_dir": "results/trades",
+    "charts_dir": "results/charts/pre_trade",
+    "quarantine_dir": "results/quarantine",
+    "prompt_dir": "prompts/uoa"
+  },
+  "youtube": {
+    "channel_id": "UC4L4qxvv46AYay28C7EyANg",
+    "channel_name": "Unusual Option Activity",
+    "channel_url": "https://www.youtube.com/channel/UC4L4qxvv46AYay28C7EyANg",
+    "download_archive": "output/ingest/downloaded.txt",
+    "cookies_from_browser": null,
+    "cookiefile": null
+  },
+  "frames": {
+    "interval_seconds": 5
+  },
+  "transcription": {
+    "provider": "faster_whisper",
+    "model": "base",
+    "device": "cpu",
+    "compute_type": "int8"
+  },
+  "analysis": {
+    "provider": "openai",
+    "model": "gpt-4.1-mini",
+    "prompt_version": "uoa-initial-trade-v1"
+  },
+  "charts": {
+    "windows": {
+      "six_weeks_days": 42,
+      "three_months_days": 92
+    }
+  }
+}

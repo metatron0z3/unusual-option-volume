@@ -3,6 +3,7 @@
 
 # Container/runtime caches
 .cache/
+.env
 
 # Video
 *.mp4

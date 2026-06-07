@@ -9,9 +9,12 @@ requires-python = ">=3.11"
 dependencies = [
     "faster-whisper",
     "matplotlib",
+    "mcp>=1.0",
     "mplfinance",
     "nbconvert",
     "nbformat",
+    "openai>=1.0",
+    "pandas",
     "typer>=0.12",
     "yfinance",
     "yt-dlp",
@@ -19,6 +22,8 @@ dependencies = [
 
 [tool.setuptools]
 py-modules = ["uov_cli"]
+packages = ["uov_mcp", "uov_mcp.analyzers"]
 
 [project.scripts]
 uov = "uov_cli:app"
+uov-mcp = "uov_mcp.server:main"
