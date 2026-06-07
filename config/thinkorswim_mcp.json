@@ -1,0 +1,22 @@
+{
+  "server": {
+    "name": "thinkorswim",
+    "repo_path": "/Users/maurice/Documents/Code/mcp/thinkorswim_mcp",
+    "command": "uv",
+    "args": ["run", "python", "-m", "tos_mcp.server"],
+    "cwd": "/Users/maurice/Documents/Code/mcp/thinkorswim_mcp"
+  },
+  "uoa_contract": {
+    "request_manifest_dir": "results/thinkorswim_requests",
+    "import_dir": "results/thinkorswim_lifecycle",
+    "validation_dir": "results/trade_validation",
+    "expected_tools": [
+      "uoa_register_trade_batch",
+      "uoa_collect_trade_validation_data",
+      "uoa_export_trade_validation_data",
+      "uoa_collect_trade_lifecycle",
+      "uoa_get_trade_lifecycle",
+      "uoa_export_trade_lifecycle_batch"
+    ]
+  }
+}

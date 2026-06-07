@@ -6,11 +6,25 @@
 
 ```bash
 python -m venv venv && source venv/bin/activate
-pip install yt-dlp faster-whisper nbformat yfinance mplfinance matplotlib nbconvert
 pip install -e .
 ```
 
 The last step registers the `uov` command inside the venv.
+
+## Docker CLI workflow
+
+The local container workflow builds a CPU-first CLI image. Generated artifacts stay visible on the host through bind mounts for `input/`, `output/`, `z2LLM/`, and `results/`.
+
+```bash
+docker compose build cli
+docker compose run --rm cli uov --help
+docker compose run --rm cli uov ingest <youtube_playlist_url>
+docker compose run --rm cli uov notebook
+```
+
+The image includes `ffmpeg` for video/audio processing and uses `faster-whisper` with the current CPU `int8` transcription settings. The Compose service also mounts `./.cache/huggingface` so repeated transcription runs can reuse downloaded model files.
+
+This image is for the CLI pipeline. A future option-data webpage should be added as a separate Compose service after its web runtime and data interface are defined.
 
 ## Using `uov`
 

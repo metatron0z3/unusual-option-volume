@@ -6,10 +6,24 @@ build-backend = "setuptools.build_meta"
 name = "uov"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = ["typer>=0.12"]
+dependencies = [
+    "faster-whisper",
+    "matplotlib",
+    "mcp>=1.0",
+    "mplfinance",
+    "nbconvert",
+    "nbformat",
+    "openai>=1.0",
+    "pandas",
+    "typer>=0.12",
+    "yfinance",
+    "yt-dlp",
+]
 
 [tool.setuptools]
 py-modules = ["uov_cli"]
+packages = ["uov_mcp", "uov_mcp.analyzers"]
 
 [project.scripts]
 uov = "uov_cli:app"
+uov-mcp = "uov_mcp.server:main"
